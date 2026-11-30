@@ -150,6 +150,12 @@ If mode is omitted, `.env` `AGENT_CONFIG` is used.
 
 ## Core concepts: retrieval modes
 
+> ⚠️ **Important:** `semantic_only` and `lexical_semantic` require a built semantic index.  
+> Run `./build_index.sh` first (see [Advanced: rebuild corpus and semantic index](#advanced-rebuild-corpus-and-semantic-index)).
+>
+> ℹ️ **Catalog tools usage:** `read_catalog` is used only when catalog files are available in
+> `data/corpus/prepared/corpus_catalog/` (especially `corpus_catalog_index.json`).
+
 ### Lexical-only
 
 - Keyword/BM25-style retrieval over prepared documents.
@@ -222,6 +228,12 @@ General form:
 ```bash
 ./launch_campaign.sh <mode> [--questions ...] [--reference ...] [--tries ...] [--concurrency ...] [--track-level full|minimal] [--output ...]
 ```
+
+> ⚠️ **Important:** Before running `semantic_only` or `lexical_semantic`, build the semantic index:
+>
+> ```bash
+> ./build_index.sh
+> ```
 
 Examples:
 
@@ -308,6 +320,8 @@ PYTHONPATH=src ./.venv_rag_hotpotqa/bin/python -m preprocess.corpus_catalog
 ```
 
 Output: `data/corpus/prepared/corpus_catalog`
+
+This step enables catalog tools (for example `read_catalog`) used by retrieval modes.
 
 ### D) Build semantic vector index
 

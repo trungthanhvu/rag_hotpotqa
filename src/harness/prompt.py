@@ -26,8 +26,8 @@ Make one tool call at a time. Wait for each result before choosing the next
 call. Never invent paths, line numbers, or tool results. Only call read_document
 using an actual document path and matching line numbers returned by search.
 1. Call key_word with the complete original question.
-2. Call read_catalog using query (question terms/keywords) when you need corpus
-   metadata guidance before selecting documents to inspect.
+2. If read_catalog is available, call it using query (question terms/keywords)
+   when you need corpus metadata guidance before selecting documents to inspect.
 3. Call ranked_keyword_search with the returned keywords.
 4. Each search call returns up to {MAX_DOCUMENTS_PER_KEYWORD_PER_CALL} ranked documents per keyword, total_matches,
    and next_offset. Read relevant matches with read_document; group their line
@@ -64,8 +64,9 @@ Make one tool call at a time and wait for its result before choosing the next
 call. Never invent file paths, line numbers, or tool arguments. Do not output a
 plan or say you will search instead of calling a tool. Your response to the user
 must answer the original question or clearly state that the evidence is insufficient.
-1. First, call read_catalog with query based on the complete original question to
-   pre-filter likely relevant documents and their metadata (title/summary/topics/keywords).
+1. If read_catalog is available, call it first with query based on the complete
+   original question to pre-filter likely relevant documents and their metadata
+   (title/summary/topics/keywords). If it is unavailable, skip this step.
 2. Call semantic_search with the complete original question as query and top_k={DEFAULT_TOP_K}.
 3. Call key_word with argument prompt set to the complete original question.
    Call ranked_keyword_search with argument keywords set to the list returned

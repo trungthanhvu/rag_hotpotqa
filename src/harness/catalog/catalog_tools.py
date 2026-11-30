@@ -46,6 +46,23 @@ def _part_files(selected_part: int | None) -> list[Path]:
     return files
 
 
+def catalog_is_available() -> bool:
+    """Return True when the catalog index exists and all listed part files are present."""
+    if not CATALOG_INDEX.is_file():
+        return False
+    try:
+        index = json.loads(CATALOG_INDEX.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return False
+    split = index.get("catalog_split_index")
+    if not isinstance(split, dict):
+        return False
+    parts = split.get("parts")
+    if not isinstance(parts, list) or not parts or not all(isinstance(item, str) for item in parts):
+        return False
+    return all((CATALOG_DIR / name).is_file() for name in parts)
+
+
 def read_catalog(
     file_path: str | None = None,
     query: str | None = None,
