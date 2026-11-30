@@ -190,3 +190,7 @@ By default, this writes `evaluation/campaign/report_<timestamp>.md`.
 - Campaign tools: [evaluation/](./evaluation)
 - Judge: [judge/](./judge)
 - Tests: [tests/](./tests)
+
+## 12) License
+
+This project is licensed under the [MIT License](./LICENSE).
