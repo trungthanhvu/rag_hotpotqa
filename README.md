@@ -1,23 +1,108 @@
 # rag-hotpotqa
 
-Evaluate **lexical**, **semantic**, and **hybrid** retrieval agents on HotpotQA-style questions using local Ollama models.
+Benchmark **lexical**, **semantic**, and **hybrid** retrieval for HotpotQA-style multi-hop QA using local Ollama models.
 
-This project contains:
-- a retrieval agent harness in [src/harness/](./src/harness)
-- a corpus preparation pipeline in [src/preprocess/](./src/preprocess)
-- campaign runner and analytics tools in [evaluation/](./evaluation)
-- LLM judge scoring in [judge/](./judge)
+---
 
-## 1) Prerequisites
+## Table of contents
+
+1. [Overview](#overview)
+2. [Project structure schema](#project-structure-schema)
+3. [Quick start (first successful run)](#quick-start-first-successful-run)
+4. [Core concepts: retrieval modes](#core-concepts-retrieval-modes)
+5. [Data and corpus pipeline](#data-and-corpus-pipeline)
+6. [Evaluation campaigns](#evaluation-campaigns)
+7. [Configuration reference](#configuration-reference)
+8. [Advanced: rebuild corpus and semantic index](#advanced-rebuild-corpus-and-semantic-index)
+9. [Troubleshooting](#troubleshooting)
+10. [License](#license)
+
+---
+
+## Overview
+
+### Goal
+
+Compare retrieval strategies with reproducible metrics on HotpotQA-style multi-hop questions.
+
+### Default models
+
+- `llama3.1:8b` for agent/judge/reranker
+- `bge-m3` for embeddings
+
+### Main metrics
+
+- retrieval/read/citation recall
+- latency
+- tool usage and token usage
+- judged answer quality
+
+### End-to-end flow
+
+```text
+HotpotQA fullwiki parquet
+        ↓
+raw markdown (question/context)
+        ↓
+prepared deduplicated corpus
+        ↓
+semantic index (semantic/hybrid modes)
+        ↓
+campaign execution
+        ↓
+responses + scores + judge report
+```
+
+---
+
+## Project structure schema
+
+```text
+rag_hotpotqa/
+├── .env_example
+├── run_agent.sh
+├── launch_campaign.sh
+├── build_index.sh
+├── src/
+│   ├── harness/
+│   │   └── configs/
+│   │       ├── lexical_only.yaml
+│   │       ├── semantic_only.yaml
+│   │       └── lexical_semantic.yaml
+│   └── preprocess/
+├── data/
+│   ├── corpus/
+│   │   ├── raw/
+│   │   │   ├── parquet/
+│   │   │   └── markdown/
+│   │   └── prepared/
+│   ├── reference/
+│   └── vector_store/
+├── evaluation/
+│   ├── golden_qa20.yaml
+│   ├── golden_qa.yaml
+│   ├── golden_qa1000.yaml
+│   ├── launch_campaign.py
+│   ├── campaign_metrics.py
+│   └── analyze_campagns.py
+├── judge/
+│   └── judge.py
+└── tests/
+```
+
+---
+
+## Quick start (first successful run)
+
+Use this section to validate your environment in minutes.
+
+### 1) Prerequisites
 
 - Python **3.12+**
 - [`uv`](https://docs.astral.sh/uv/)
-- [`ollama`](https://ollama.com/) running locally
-- Required local models (defaults):
-  - `llama3.1:8b` (agent/judge/reranker)
-  - `bge-m3` (embeddings)
+- [`ollama`](https://ollama.com/)
 
-## 2) Setup
+### 2) Setup
 
 From project root:
 
@@ -26,85 +111,111 @@ cp .env_example .env
 uv sync
 ```
 
-The shell scripts run in the project virtual environment: `.venv_rag_hotpotqa`.
+The scripts use `.venv_rag_hotpotqa` as the project environment.
 
-## 3) Configuration
-
-Main runtime configuration is in [.env](./.env) (copy from [.env_example](./.env_example)).
-
-Important variables:
-- `ADK_MODEL` (default: `ollama_chat/llama3.1:8b`)
-- `OLLAMA_HOST` (default: `http://127.0.0.1:11434`)
-- `AGENT_CONFIG` (default mode config file)
-- `EMBEDDING_MODEL` (default: `bge-m3`)
-- `SEMANTIC_INDEX_DIR` (default: `data/vector_store`)
-
-Agent mode configs:
-- [src/harness/configs/lexical_only.yaml](./src/harness/configs/lexical_only.yaml)
-- [src/harness/configs/semantic_only.yaml](./src/harness/configs/semantic_only.yaml)
-- [src/harness/configs/lexical_semantic.yaml](./src/harness/configs/lexical_semantic.yaml)
-
-## 4) Corpus preparation pipeline (optional if data already prepared)
-
-If you already have prepared corpus files in `data/corpus/prepared`, you can skip to section 5.
-
-### Step A — Parquet -> question markdown
+### 3) Pull required models (one-time)
 
 ```bash
-PYTHONPATH=src ./.venv_rag_hotpotqa/bin/python -m preprocess.parquet_to_markdown
+ollama pull llama3.1:8b
+ollama pull bge-m3
 ```
 
-Defaults:
-- input: `data/corpus/raw/parquet`
-- output: `data/corpus/raw/markdown`
-
-### Step B — Extract unique context documents
+### 4) Start Ollama (terminal 1)
 
 ```bash
-PYTHONPATH=src ./.venv_rag_hotpotqa/bin/python -m preprocess.extract_contexts
+ollama serve
 ```
 
-Defaults:
-- input: `data/corpus/raw/markdown`
-- output: `data/corpus/prepared`
-
-### Step C — Build corpus catalog metadata (recommended)
-
-```bash
-PYTHONPATH=src ./.venv_rag_hotpotqa/bin/python -m preprocess.corpus_catalog
-```
-
-Produces catalog parts and index in `data/corpus/prepared/corpus_catalog`.
-
-### Step D — Build semantic vector index (required for semantic/hybrid modes)
-
-```bash
-./build_index.sh
-```
-
-Pass-through options are supported:
-
-```bash
-./build_index.sh --folder validation
-./build_index.sh --help
-```
-
-## 5) Run the interactive agent
+### 5) Run the interactive agent
 
 ```bash
 ./run_agent.sh lexical_only
 ```
 
 Valid modes:
+
 - `lexical_only`
 - `semantic_only`
 - `lexical_semantic`
 
-If mode is omitted, `.env` `AGENT_CONFIG` (or default lexical config) is used.
+If mode is omitted, `.env` `AGENT_CONFIG` is used.
 
-## 6) Run evaluation campaigns
+### 6) (Optional) Run tests
 
-Campaign runner script: [launch_campaign.sh](./launch_campaign.sh)
+```bash
+./.venv_rag_hotpotqa/bin/python -m pytest
+```
+
+---
+
+## Core concepts: retrieval modes
+
+### Lexical-only
+
+- Keyword/BM25-style retrieval over prepared documents.
+- Best when question terms closely match corpus wording.
+- Typical trade-off: may miss paraphrases and synonyms.
+
+### Semantic-only
+
+- Embedding/vector similarity retrieval from semantic index.
+- Best for meaning-based matches and paraphrased wording.
+- Typical trade-off: can retrieve related but less precise passages.
+
+### Hybrid (lexical + semantic)
+
+- Combines lexical and semantic evidence, with optional reranking.
+- Usually most robust for multi-hop questions.
+- Typical trade-off: more compute and latency.
+
+---
+
+## Data and corpus pipeline
+
+### Corpus source
+
+HotpotQA fullwiki dataset (Hugging Face):
+
+https://huggingface.co/datasets/hotpotqa/hotpot_qa/tree/main/fullwiki
+
+### Local data flow in this project
+
+- `data/corpus/raw/parquet` → raw source files
+- `data/corpus/raw/markdown` → intermediate markdown
+- `data/corpus/prepared` → deduplicated retrieval corpus
+
+### Evaluation subsets included
+
+- `evaluation/golden_qa20.yaml` (sanity subset)
+- `evaluation/golden_qa.yaml` (default subset)
+- `evaluation/golden_qa1000.yaml` (larger benchmark subset)
+
+Gold references are in `data/reference/`.
+
+---
+
+## Evaluation campaigns
+
+### Recommended parallel workflow (campaigns only)
+
+Use two terminals:
+
+- **Terminal 1 (Ollama server)**
+  ```bash
+  OLLAMA_NUM_PARALLEL=8 ollama serve
+  ```
+- **Terminal 2 (campaign runner)**
+  ```bash
+  ./launch_campaign.sh lexical_semantic --concurrency 8
+  ```
+
+Tips:
+
+- Keep `OLLAMA_NUM_PARALLEL` and `--concurrency` at similar values.
+- Increase/decrease both according to available CPU/RAM.
+- If you run multiple campaigns at once, use unique `--output` folders.
+
+### Run campaigns
 
 General form:
 
@@ -112,46 +223,29 @@ General form:
 ./launch_campaign.sh <mode> [--questions ...] [--reference ...] [--tries ...] [--concurrency ...] [--track-level full|minimal] [--output ...]
 ```
 
-### Common examples
+Examples:
 
 ```bash
-# Default dataset (evaluation/golden_qa.yaml)
+# Default benchmark subset
 ./launch_campaign.sh lexical_only
 
-# QA20 lexical only
+# Small sanity subset (20 questions)
 ./launch_campaign.sh lexical_only \
   --questions evaluation/golden_qa20.yaml \
   --reference data/reference/golden_qa20.yaml
 
-# Semantic mode with custom output folder
+# Semantic mode with explicit output folder
 ./launch_campaign.sh semantic_only \
   --output evaluation/campaign/campaign_YYYYMMDD_semantic_only
 ```
 
-Outputs are written to `evaluation/campaign/<campaign_name>/`:
-- `campaign.yaml` (run metadata + status)
-- `responses.jsonl` (answers + errors + token/call metrics)
-- `scores.jsonl` (document retrieval/read/citation recall)
-- `tracks/` (per-question execution traces)
-
-## 7) Judge campaign quality
-
-Judge script: [judge/judge.py](./judge/judge.py)
+### Judge a campaign
 
 ```bash
 ./.venv_rag_hotpotqa/bin/python judge/judge.py evaluation/campaign/<campaign_folder>
 ```
 
-This writes `judge.yaml` in the campaign folder with criterion scores:
-- faithfulness
-- correctness
-- relevance
-- completeness
-- citation_grounding
-
-## 8) Compare campaigns and generate a report
-
-Analyzer script: [evaluation/analyze_campagns.py](./evaluation/analyze_campagns.py)
+### Compare campaigns
 
 ```bash
 ./.venv_rag_hotpotqa/bin/python evaluation/analyze_campagns.py \
@@ -159,38 +253,95 @@ Analyzer script: [evaluation/analyze_campagns.py](./evaluation/analyze_campagns.
   evaluation/campaign/<campaign_b>
 ```
 
-By default, this writes `evaluation/campaign/report_<timestamp>.md`.
+### Campaign outputs and reports
 
-## 9) Run tests
+Each campaign creates `evaluation/campaign/<campaign_name>/` with:
+
+- `campaign.yaml` (metadata + status)
+- `responses.jsonl` (answers, errors, token/call metrics)
+- `scores.jsonl` (retrieval/read/citation recall metrics)
+- `tracks/` (per-question traces)
+- `judge.yaml` (added after running judge)
+
+---
+
+## Configuration reference
+
+Main config file: `.env` (copy from `.env_example`).
+
+Important variables:
+
+- `ADK_MODEL` (default: `ollama_chat/llama3.1:8b`)
+- `OLLAMA_HOST` (default: `http://127.0.0.1:11434`)
+- `AGENT_CONFIG` (default mode config)
+- `EMBEDDING_MODEL` (default: `bge-m3`)
+- `SEMANTIC_INDEX_DIR` (default: `data/vector_store`)
+
+Mode config files:
+
+- `src/harness/configs/lexical_only.yaml`
+- `src/harness/configs/semantic_only.yaml`
+- `src/harness/configs/lexical_semantic.yaml`
+
+---
+
+## Advanced: rebuild corpus and semantic index
+
+Skip this section if `data/corpus/prepared` and semantic index already exist.
+
+### A) Parquet -> markdown
 
 ```bash
-./.venv_rag_hotpotqa/bin/python -m pytest
+PYTHONPATH=src ./.venv_rag_hotpotqa/bin/python -m preprocess.parquet_to_markdown
 ```
 
-## 10) Troubleshooting
+### B) Extract unique context documents
 
-- **`Cannot connect to host 127.0.0.1:11434`**
+```bash
+PYTHONPATH=src ./.venv_rag_hotpotqa/bin/python -m preprocess.extract_contexts
+```
+
+### C) Build corpus catalog
+
+```bash
+PYTHONPATH=src ./.venv_rag_hotpotqa/bin/python -m preprocess.corpus_catalog
+```
+
+Output: `data/corpus/prepared/corpus_catalog`
+
+### D) Build semantic vector index
+
+```bash
+./build_index.sh
+```
+
+Helpful options:
+
+```bash
+./build_index.sh --folder validation
+./build_index.sh --help
+```
+
+---
+
+## Troubleshooting
+
+- **Cannot connect to `127.0.0.1:11434`**
   - Start Ollama: `ollama serve`
-  - Verify: `ollama list`
-  - Ensure `.env` has correct `OLLAMA_HOST`
+  - Verify server: `ollama list`
+  - Check `.env` `OLLAMA_HOST`
 
-- **Campaign fails at startup because output exists**
-  - `--output` must be a new folder path
+- **Campaign output folder already exists**
+  - Use a new `--output` folder path
 
-- **Semantic mode fails due missing index/manifest**
-  - Rebuild index: `./build_index.sh`
+- **Semantic mode fails (missing index/manifest)**
+  - Rebuild with `./build_index.sh`
 
 - **Model not found**
-  - Pull required model(s), then retry (`ollama pull llama3.1:8b`, `ollama pull bge-m3`)
+  - Pull models: `ollama pull llama3.1:8b` and `ollama pull bge-m3`
 
-## 11) Project map
+---
 
-- Harness: [src/harness/](./src/harness)
-- Preprocess pipeline: [src/preprocess/](./src/preprocess)
-- Campaign tools: [evaluation/](./evaluation)
-- Judge: [judge/](./judge)
-- Tests: [tests/](./tests)
-
-## 12) License
+## License
 
 This project is licensed under the [MIT License](./LICENSE).
