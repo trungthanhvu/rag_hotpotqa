@@ -1,0 +1,8 @@
+.venv_rag_hotpotqa/
+.env
+__pycache__/
+*.py[cod]
+.DS_Store
+data/
+evaluation/campaign/*
+!evaluation/campaign/.gitkeep

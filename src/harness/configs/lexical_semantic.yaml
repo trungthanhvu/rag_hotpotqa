@@ -1,0 +1,13 @@
+# Search the prepared corpus by keyword and the semantic vector index.
+description: Lexical and semantic search over prepared documents and their vector index
+search_mode: lexical_semantic
+max_tool_calls: 25          # Maximum tool calls per user question
+tools:
+  - semantic_search
+  - key_word
+  - ranked_keyword_search
+  - read_catalog
+  - read_document
+  - rephrase_prompt
+  - similar_word
+  - cross_encoder_rerank

@@ -1,0 +1,11 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run hybrid agent question",
+			"type": "shell",
+			"command": "printf 'Were Scott Derrickson and Ed Wood of the same nationality?\\nexit\\n' | UV_NO_SYNC=1 UV_OFFLINE=1 ./run_agent.sh lexical_semantic",
+			"isBackground": false
+		}
+	]
+}

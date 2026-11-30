@@ -1,0 +1,15 @@
+[project]
+name = "rag-hotpotqa"
+version = "0.1.0"
+description = "Evaluate lexical, semantic, and hybrid RAG-agent approaches on HotpotQA."
+requires-python = ">=3.12"
+dependencies = [
+    "google-adk>=2.15.0",
+    "litellm>=1.75.0",
+    "numpy>=1.26",
+    "pyarrow>=20.0.0",
+    "pyyaml>=6.0",
+]
+
+[tool.uv]
+package = false
