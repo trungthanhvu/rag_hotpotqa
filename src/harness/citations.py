@@ -155,6 +155,12 @@ def _is_context_overflow(error: RuntimeError) -> bool:
     return "exceeds the available context size" in message or "exceed_context_size_error" in message
 
 
+def _is_timeout_error(error: TimeoutError) -> bool:
+    """Detect timeout failures from socket/HTTP wrappers."""
+    message = str(error).casefold()
+    return "timed out" in message or "timeout" in message
+
+
 def _shrink_passages(passages: list[dict[str, Any]]) -> list[dict[str, Any]] | None:
     """Return a smaller citation payload or None when no further shrinking is possible."""
     if not passages:
@@ -249,6 +255,17 @@ class CitationGuard:
                 }
                 callback_context.state.setdefault(CITATION_WARNINGS_KEY, []).append(warning)
                 logger.warning("Citation context-overflow fallback for invocation %s: %s",
+                               callback_context.invocation_id, error)
+                return None
+            except TimeoutError as error:
+                if attempt + 1 < _CITATION_MODEL_ATTEMPTS and _is_timeout_error(error):
+                    continue
+                warning = {
+                    "type": "citation_generation_error",
+                    "message": "Citation generation timed out; using model answer without citation rewrite.",
+                }
+                callback_context.state.setdefault(CITATION_WARNINGS_KEY, []).append(warning)
+                logger.warning("Citation timeout fallback for invocation %s: %s",
                                callback_context.invocation_id, error)
                 return None
             except ValueError as error:

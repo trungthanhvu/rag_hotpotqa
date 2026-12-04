@@ -138,6 +138,17 @@ class CitationTests(unittest.IsolatedAsyncioTestCase):
             "message": "Unable to generate structured cited answer; using model answer without citation rewrite.",
         }])
 
+    async def test_citation_timeout_falls_back_to_original_answer(self):
+        self.add_semantic()
+        with patch("harness.citations._ollama_json", side_effect=TimeoutError("timed out")) as model:
+            response = await self.guard.after_model(self.context, self.response)
+        self.assertIsNone(response)
+        self.assertEqual(model.call_count, 4)
+        self.assertEqual(self.context.state[CITATION_WARNINGS_KEY], [{
+            "type": "citation_generation_error",
+            "message": "Citation generation timed out; using model answer without citation rewrite.",
+        }])
+
     async def test_context_overflow_retries_with_smaller_passages(self):
         self.guard.after_tool(self.ranked, {}, self.context, {
             "matches": {

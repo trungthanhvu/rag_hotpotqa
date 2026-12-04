@@ -12,6 +12,8 @@ from google.adk.tools import BaseTool, ToolContext
 from .lexical_tools.lexical_tools import LexicalInputError
 
 logger = logging.getLogger(__name__)
+HYBRID_MAX_SEMANTIC_TOP_K = 3
+HYBRID_MAX_KEYWORDS = 4
 
 
 def _search_matches(tool_context: ToolContext) -> dict[str, list[dict[str, Any]]]:
@@ -42,6 +44,7 @@ def normalize_read_arguments(
     """Resolve path/lines aliases only against this invocation's search results."""
     if tool.name != "read_document":
         return None
+
     def valid_keyword_lines(value: Any) -> bool:
         if not isinstance(value, dict) or not value:
             return False
@@ -156,6 +159,53 @@ def normalize_read_arguments(
         args.pop("path", None)
         args.pop("lines", None)
         args.pop("paths", None)
+    return None
+
+
+def normalize_hybrid_arguments(
+    tool: BaseTool, args: dict[str, Any], tool_context: ToolContext
+) -> None:
+    """Reduce expensive hybrid tool payloads that often trigger long model stalls."""
+    del tool_context
+    if tool.name == "semantic_search":
+        top_k = args.get("top_k")
+        if isinstance(top_k, str) and top_k.isascii() and top_k.isdecimal():
+            top_k = int(top_k)
+        if isinstance(top_k, bool) or not isinstance(top_k, int):
+            args["top_k"] = HYBRID_MAX_SEMANTIC_TOP_K
+        elif top_k > HYBRID_MAX_SEMANTIC_TOP_K:
+            args["top_k"] = HYBRID_MAX_SEMANTIC_TOP_K
+        return None
+    if tool.name != "ranked_keyword_search":
+        return None
+    for key in ("keywords", "q", "query"):
+        value = args.get(key)
+        if isinstance(value, str):
+            try:
+                parsed = ast.literal_eval(value)
+            except (ValueError, SyntaxError):
+                continue
+            if isinstance(parsed, list):
+                value = parsed
+            else:
+                continue
+        if not isinstance(value, list):
+            continue
+        limited: list[str] = []
+        seen: set[str] = set()
+        for item in value:
+            if not isinstance(item, str):
+                continue
+            normalized = item.casefold()
+            if normalized in seen:
+                continue
+            limited.append(item)
+            seen.add(normalized)
+            if len(limited) >= HYBRID_MAX_KEYWORDS:
+                break
+        if limited:
+            args[key] = limited
+            break
     return None
 
 

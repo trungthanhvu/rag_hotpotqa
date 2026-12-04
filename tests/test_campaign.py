@@ -22,7 +22,7 @@ from evaluation.campaign_metrics import document_recall, reranker_calls, usage_a
 from evaluation import launch_campaign
 from evaluation.launch_campaign import DEFAULT_REFERENCE, load_questions, load_references, run_campaign
 from harness.citations import CITATION_WARNINGS_KEY, CitationGuard
-from test_lexical_tools import ScriptedModel, tool_call
+from helpers import ScriptedModel, tool_call
 
 
 class CampaignTests(unittest.TestCase):
@@ -203,7 +203,10 @@ class CampaignTests(unittest.TestCase):
                 clock.now.return_value = datetime(2026, 11, 26, tzinfo=timezone.utc)
                 self.assertEqual(launch_campaign.main(), 0)
                 self.assertEqual(execute.call_args.args[2], expected.resolve())
-                self.assertEqual(execute.call_args.args[-3], 8)
+                self.assertEqual(
+                    execute.call_args.args[-3],
+                    launch_campaign.LEXICAL_ONLY_DEFAULT_CONCURRENCY,
+                )
                 self.assertEqual(execute.call_args.args[-2:], ("full", 1))
                 self.assertTrue(expected.is_dir())
                 marker = expected / "existing.txt"

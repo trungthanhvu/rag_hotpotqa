@@ -11,7 +11,7 @@ from google.adk.runners import InMemoryRunner
 from google.genai import types
 
 from harness.config import PROJECT_ROOT
-from test_lexical_tools import ScriptedModel, tool_call
+from helpers import ScriptedModel, tool_call
 
 
 class HybridAgentTests(unittest.IsolatedAsyncioTestCase):

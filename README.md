@@ -162,6 +162,7 @@ This mode relies on exact lexical evidence and paragraph-level grounding.
    - Produces literal terms (entities, nouns, key anchors) to drive exact matching.
 2. **Ranked lexical retrieval**
    - Calls `ranked_keyword_search` with those keywords.
+   - Ranks matching documents with BM25 (`rank_bm25.BM25Okapi`) per keyword.
    - Returns, for each keyword:
      - documents containing it
      - matching line numbers
@@ -207,8 +208,8 @@ This is the hybrid mode: semantic recall + lexical precision + forced context co
 
 1. **Parallel evidence collection (sequential tool calls)**
    - Extract keywords (`key_word`).
-   - Retrieve semantic candidates (`semantic_search`).
-   - Retrieve lexical matches (`ranked_keyword_search`) and read grounded paragraphs (`read_document`).
+   - Retrieve semantic candidates (`semantic_search`, capped to top_k ≤ 3 in hybrid mode).
+   - Retrieve lexical matches (`ranked_keyword_search`) ranked per keyword by BM25 (`rank_bm25.BM25Okapi`) and read grounded paragraphs (`read_document`).
 2. **Candidate pooling**
    - Build one candidate set from:
      - semantic passages

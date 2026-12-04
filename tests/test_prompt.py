@@ -4,6 +4,7 @@ import unittest
 from inspect import signature
 
 from harness.prompt import (
+    HYBRID_SEMANTIC_TOP_K,
     LEXICAL_SEARCH_ONLY_INSTRUCTIONS,
     LEXICAL_SEMANTIC_INSTRUCTIONS,
     SEMANTIC_SEARCH_ONLY_INSTRUCTIONS,
@@ -38,7 +39,8 @@ class PromptTests(unittest.TestCase):
         instructions = LEXICAL_SEARCH_ONLY_INSTRUCTIONS
         self.assertIn("do not call semantic_search", instructions)
         self.assertIn(f"returns up to {MAX_DOCUMENTS_PER_KEYWORD_PER_CALL}", instructions)
-        self.assertIn("ranked documents per keyword", instructions)
+        self.assertIn("ranked documents per", instructions)
+        self.assertIn("BM25 score", instructions)
         self.assertIn("documents that contain it", instructions)
         self.assertIn("matching line numbers", instructions)
         self.assertIn("cross_encoder_rerank", instructions)
@@ -59,7 +61,8 @@ class PromptTests(unittest.TestCase):
 
     def test_hybrid_instructions_combine_both_kinds_of_evidence(self):
         instructions = LEXICAL_SEMANTIC_INSTRUCTIONS
-        self.assertIn(f"top_k={DEFAULT_TOP_K}", instructions)
+        self.assertIn(f"top_k no greater than {HYBRID_SEMANTIC_TOP_K}", instructions)
+        self.assertIn("BM25 score", instructions)
         self.assertIn("Collect candidate paragraphs from semantic_search and read_document", instructions)
         self.assertIn("Deduplicate candidates by (path, normalized_text)", instructions)
         self.assertIn("If needed, call cross_encoder_rerank", instructions)

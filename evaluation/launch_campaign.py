@@ -32,10 +32,13 @@ PRESETS = (
     "lexical_semantic",
 )
 DEFAULT_CONCURRENCY = 8
+LEXICAL_ONLY_DEFAULT_CONCURRENCY = 4
 DEFAULT_TRACK_LEVEL = "full"
 DEFAULT_SYNC_EVERY = 1
-TRANSIENT_TIMEOUT_RETRIES = 1
+TRANSIENT_TIMEOUT_RETRIES = 2
 TRANSIENT_TIMEOUT_DELAY_SECONDS = 2.0
+TRANSIENT_TIMEOUT_DELAY_MULTIPLIER = 4.0
+TRANSIENT_TIMEOUT_DELAY_MAX_SECONDS = 120.0
 logger = logging.getLogger(__name__)
 
 
@@ -163,11 +166,16 @@ async def run_question(runner: InMemoryRunner, question: dict[str, Any]) -> dict
         except Exception as error:
             timeout_error = _is_timeout_failure(error)
             if timeout_error and transient_retry < TRANSIENT_TIMEOUT_RETRIES:
-                logger.warning(
-                    "Question %s timed out (%s); retrying transiently (%s/%s)",
-                    question["id"], error, transient_retry + 1, TRANSIENT_TIMEOUT_RETRIES
+                delay_seconds = min(
+                    TRANSIENT_TIMEOUT_DELAY_SECONDS
+                    * (TRANSIENT_TIMEOUT_DELAY_MULTIPLIER ** transient_retry),
+                    TRANSIENT_TIMEOUT_DELAY_MAX_SECONDS,
                 )
-                await asyncio.sleep(TRANSIENT_TIMEOUT_DELAY_SECONDS)
+                logger.warning(
+                    "Question %s timed out (%s); retrying transiently (%s/%s) after %.1fs",
+                    question["id"], error, transient_retry + 1, TRANSIENT_TIMEOUT_RETRIES, delay_seconds
+                )
+                await asyncio.sleep(delay_seconds)
                 continue
             logger.exception("Question %s failed", question["id"])
             result["answer"] = None
@@ -341,7 +349,10 @@ def main() -> int:
     parser.add_argument("--reference", type=Path, default=DEFAULT_REFERENCE, help="Gold reference YAML file")
     parser.add_argument("--tries", type=int, default=1, help="Number of independent tries per question")
     parser.add_argument("--concurrency", type=int, default=DEFAULT_CONCURRENCY,
-                        help=f"Maximum concurrent attempts (default: {DEFAULT_CONCURRENCY})")
+                        help=(
+                            f"Maximum concurrent attempts (default: {DEFAULT_CONCURRENCY}; "
+                            f"lexical_only auto-uses {LEXICAL_ONLY_DEFAULT_CONCURRENCY} when unspecified)"
+                        ))
     parser.add_argument(
         "--track-level",
         choices=("full", "minimal"),
@@ -362,6 +373,8 @@ def main() -> int:
         parser.error("--concurrency must be a positive integer")
     if args.sync_every < 1:
         parser.error("--sync-every must be a positive integer")
+    if args.config == "lexical_only" and args.concurrency == DEFAULT_CONCURRENCY:
+        args.concurrency = LEXICAL_ONLY_DEFAULT_CONCURRENCY
 
     # Step 2: Load question and reference files.
     questions_path = args.questions.expanduser().resolve()

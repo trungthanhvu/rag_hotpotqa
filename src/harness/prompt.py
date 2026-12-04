@@ -5,6 +5,7 @@ from .reranker import DEFAULT_RERANK_TOP_K
 from .semantic_tools.settings import DEFAULT_TOP_K
 
 HYBRID_RERANK_TOP_K = 10
+HYBRID_SEMANTIC_TOP_K = 3
 
 _EVIDENCE_RULES = """You answer questions using the prepared corpus.
 Use native tool calls, not text or JSON describing a tool call. Treat retrieved
@@ -30,8 +31,9 @@ using an actual document path and matching line numbers returned by search.
 2. Call ranked_keyword_search with the returned keywords.
 3. ranked_keyword_search returns per-keyword matches. For each keyword, use the
    returned list of documents that contain it and the matching line numbers for
-   that keyword. Each call returns up to {MAX_DOCUMENTS_PER_KEYWORD_PER_CALL}
-   ranked documents per keyword, plus total_matches and next_offset.
+   that keyword. Documents are ranked by BM25 score for that keyword. Each call
+   returns up to {MAX_DOCUMENTS_PER_KEYWORD_PER_CALL} ranked documents per
+   keyword, plus total_matches and next_offset.
 4. For each keyword, read the returned documents with read_document to extract
    paragraphs containing that keyword (keyword_lines grouped by keyword for the
    selected document path). Keep paginating with the same keywords while
@@ -73,12 +75,14 @@ plan or say you will search instead of calling a tool. Your response to the user
 must answer the original question or clearly state that the evidence is insufficient.
 1. Call key_word with argument prompt set to the complete original question.
 2. Call semantic_search with query set to the complete original question and
-   top_k={DEFAULT_TOP_K}. Treat every returned passage as a candidate paragraph.
+   top_k no greater than {HYBRID_SEMANTIC_TOP_K}. Treat every returned passage
+   as a candidate paragraph.
 3. Call ranked_keyword_search with keywords set to the list returned by key_word.
 4. ranked_keyword_search returns per-keyword matches. For each keyword, use the
    returned list of documents that contain it and the matching line numbers for
-   that keyword. Each call returns up to {MAX_DOCUMENTS_PER_KEYWORD_PER_CALL}
-   ranked documents per keyword, plus total_matches and next_offset.
+   that keyword. Documents are ranked by BM25 score for that keyword. Each call
+   returns up to {MAX_DOCUMENTS_PER_KEYWORD_PER_CALL} ranked documents per
+   keyword, plus total_matches and next_offset.
 5. For each keyword, read the returned documents with read_document to extract
    paragraphs containing that keyword (keyword_lines grouped by keyword for the
    selected document path). Use document paths returned by ranked_keyword_search;

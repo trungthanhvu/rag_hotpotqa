@@ -9,6 +9,7 @@ dependencies = [
     "numpy>=1.26",
     "pyarrow>=20.0.0",
     "pyyaml>=6.0",
+    "rank-bm25>=0.2.2",
 ]
 
 [tool.uv]
