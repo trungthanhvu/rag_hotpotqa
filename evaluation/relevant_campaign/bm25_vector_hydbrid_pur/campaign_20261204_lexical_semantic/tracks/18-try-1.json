@@ -1,0 +1,283 @@
+{
+  "question_id": 18,
+  "try": 1,
+  "session_id": "978c9ea9-6aa4-4ae3-b3a9-560b1a9a9c8d",
+  "latency_s": 299.612,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_322p86cz",
+              "args": {
+                "keywords": "['Metropolitan Life Insurance Company Tower', '432 Park Avenue']",
+                "offset": "0",
+                "q": "Which building, the Metropolitan Life Insurance Company Tower or the 432 Park Avenue building, has two addresses?",
+                "query": "['Metropolitan Life Insurance Company Tower', '432 Park Avenue']"
+              },
+              "name": "ranked_keyword_search"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 79,
+        "prompt_token_count": 1277,
+        "total_token_count": 1356
+      },
+      "invocation_id": "e-7b448114-5738-4e64-99f2-58840c0433de",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "c9e5c792-7ea4-4482-ad7f-5b94abe94543",
+      "timestamp": 1796404060.427687
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_322p86cz",
+              "name": "ranked_keyword_search",
+              "response": {
+                "query": "Metropolitan Life Insurance Company Tower 432 Park Avenue",
+                "keywords": [
+                  "metropolitan",
+                  "life",
+                  "insurance",
+                  "company",
+                  "tower",
+                  "432",
+                  "park",
+                  "avenue"
+                ],
+                "matches": [
+                  {
+                    "path": "validation/e6/e6f7ac84984efbb49626f4b1371607897969e32c28eda63e779a6e94fd2b3fb5.md",
+                    "title": "Metropolitan Life Insurance Company Tower",
+                    "score": 46.0652373733645,
+                    "keyword_lines": {
+                      "metropolitan": [
+                        1,
+                        3
+                      ],
+                      "life": [
+                        1,
+                        3
+                      ],
+                      "insurance": [
+                        1,
+                        3
+                      ],
+                      "company": [
+                        1,
+                        3
+                      ],
+                      "tower": [
+                        1,
+                        3
+                      ],
+                      "park": [
+                        3
+                      ],
+                      "avenue": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Metropolitan Life Insurance Company Tower",
+                      "The Metropolitan Life Insurance Company Tower, colloquially known as the Met Life Tower, is a landmark skyscraper located on Madison Avenue near the intersection with East 23rd Street, across from Madison Square Park in Manhattan, New York City. Designed by the architectural firm of Napoleon LeBrun & Sons and built by the Hedden Construction Company, the tower is modeled after the Campanile in Venice, Italy. The hotel located in the clock tower portion of the building has the address 5 Madison Avenue, while the office building covering the rest of the block, occupied primarily by Credit Suisse, is referred to as 1 Madison Avenue."
+                    ]
+                  },
+                  {
+                    "path": "validation/57/572a3cbefc9c5107df3272622deff0d9469e95af3c3c531928284cf27745f361.md",
+                    "title": "Lyceum Theatre (Park Avenue South)",
+                    "score": 37.12537144049752,
+                    "keyword_lines": {
+                      "metropolitan": [
+                        3
+                      ],
+                      "life": [
+                        3
+                      ],
+                      "insurance": [
+                        3
+                      ],
+                      "company": [
+                        3
+                      ],
+                      "tower": [
+                        3
+                      ],
+                      "park": [
+                        1,
+                        3
+                      ],
+                      "avenue": [
+                        1,
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Lyceum Theatre (Park Avenue South)",
+                      "The Lyceum Theatre was a theatre in New York City located on Fourth Avenue, now Park Avenue South, between 23rd and 24th Streets in Manhattan. It was built in 1885 and operated until 1902, when it was torn down to make way for the Metropolitan Life Insurance Company Tower. It was replaced by a new Lyceum Theatre on 45th Street. For most of its existence, the theatre was home to Daniel Frohman’s Lyceum Theatre Stock Company, which presented many important plays and actors of the day."
+                    ]
+                  },
+                  {
+                    "path": "validation/07/071b1a9b4e03b94308b72e98ef7a27a25b78685ab5d56e4f8b18df5995515b15.md",
+                    "title": "New York Life Building",
+                    "score": 33.49427764627879,
+                    "keyword_lines": {
+                      "life": [
+                        1,
+                        3
+                      ],
+                      "insurance": [
+                        3
+                      ],
+                      "company": [
+                        3
+                      ],
+                      "park": [
+                        3
+                      ],
+                      "avenue": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# New York Life Building",
+                      "The New York Life Insurance Building, New York, located at 51 Madison Avenue, Manhattan, New York City, across from Madison Square Park, is the headquarters of the New York Life Insurance Company."
+                    ]
+                  },
+                  {
+                    "path": "validation/50/50efdd0e1a6b4df9cde4d853c0770bb93107270ad29227af3b26b0e2e52c3a2e.md",
+                    "title": "John Hancock Center",
+                    "score": 30.525383324657046,
+                    "keyword_lines": {
+                      "life": [
+                        3
+                      ],
+                      "insurance": [
+                        3
+                      ],
+                      "company": [
+                        3
+                      ],
+                      "tower": [
+                        3
+                      ],
+                      "432": [
+                        3
+                      ],
+                      "park": [
+                        3
+                      ],
+                      "avenue": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "The John Hancock Center is a 100-story, 1,128-foot (343.7 m) supertall skyscraper at 875 North Michigan Avenue, Chicago, Illinois, United States. It was constructed under the supervision of Skidmore, Owings and Merrill, with chief designer Bruce Graham and structural engineer Fazlur Khan. When the building topped out on May 6, 1968, it was the second tallest building in the world and the tallest outside of New York City. It is currently the fourth-tallest building in Chicago and the eighth-tallest in the United States, after One World Trade Center, the Willis Tower, 432 Park Avenue, the Trump Tower Chicago, the Empire State Building, the Bank of America Tower, and the Aon Center. When measured to the top of its antenna masts, it stands at 1500 ft . The building is home to offices and restaurants, as well as about 700 condominiums, and contains the third highest residence in the world, after the Burj Khalifa in Dubai and the Trump Tower in Chicago. The building was named for John Hancock Mutual Life Insurance Company, a developer and original tenant of the building."
+                    ]
+                  },
+                  {
+                    "path": "validation/d5/d5205bd8381c5605976390f82365d68f55a90353fa38ee42208287a36a5b0a12.md",
+                    "title": "Hedden Construction Company",
+                    "score": 30.21062412139029,
+                    "keyword_lines": {
+                      "metropolitan": [
+                        3
+                      ],
+                      "life": [
+                        3
+                      ],
+                      "insurance": [
+                        3
+                      ],
+                      "company": [
+                        1,
+                        3
+                      ],
+                      "tower": [
+                        3
+                      ],
+                      "avenue": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Hedden Construction Company",
+                      "Some of the finest buildings in New Jersey, New York City, and other large eastern cities were built by the Hedden Construction Company, one of the largest construction companies operating in Newark in the very early 1900s. Among the most notable is the Metropolitan Life Insurance Company Tower located at One Madison Avenue in New York, NY. The tower was the world's tallest building from 1909 to 1913 and home to the Hedden Construction Company's main offices located on the 36th and 37th floors. During this prosperous period over $40,000,000 in construction contracts and payments were collected by the firm."
+                    ]
+                  }
+                ],
+                "total_matches": 9814,
+                "next_offset": 5
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-7b448114-5738-4e64-99f2-58840c0433de",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "d790afe1-8e1b-44b5-887e-655ee5c366ee",
+      "timestamp": 1796404065.5060859
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The Metropolitan Life Insurance Company Tower has two addresses.\n\nPassage 2: The hotel located in the clock tower portion of the building has the address 5 Madison Avenue, while the office building covering the rest of the block, occupied primarily by Credit Suisse, is referred to as 1 Madison Avenue. (id: 2, text: \"The hotel located in the clock tower portion of the building has the address 5 Madison Avenue, while the office building covering the rest of the block, occupied primarily by Credit Suisse, is referred to as 1 Madison Avenue.\") Passage 9: Among the most notable is the Metropolitan Life Insurance Company Tower located at One Madison Avenue in New York, NY. (id: 9, text: \"Among the most notable is the Metropolitan Life Insurance Company Tower located at One Madison Avenue in New York, NY.\")\n\nSources:\n- Metropolitan Life Insurance Company Tower — validation/e6/e6f7ac84984efbb49626f4b1371607897969e32c28eda63e779a6e94fd2b3fb5.md\n  \"The hotel located in the clock tower portion of the building has the address 5 Madison Avenue, while the office building covering the rest of the block, occupied primarily by Credit Suisse, is referred to as 1 Madison Avenue.\"\n  Paragraph:\n    The Metropolitan Life Insurance Company Tower, colloquially known as the Met Life Tower, is a landmark skyscraper located on Madison Avenue near the intersection with East 23rd Street, across from Madison Square Park in Manhattan, New York City. Designed by the architectural firm of Napoleon LeBrun & Sons and built by the Hedden Construction Company, the tower is modeled after the Campanile in Venice, Italy. The hotel located in the clock tower portion of the building has the address 5 Madison Avenue, while the office building covering the rest of the block, occupied primarily by Credit Suisse, is referred to as 1 Madison Avenue.\n- Hedden Construction Company — validation/d5/d5205bd8381c5605976390f82365d68f55a90353fa38ee42208287a36a5b0a12.md\n  \"Among the most notable is the Metropolitan Life Insurance Company Tower located at One Madison Avenue in New York, NY.\"\n  Paragraph:\n    Some of the finest buildings in New Jersey, New York City, and other large eastern cities were built by the Hedden Construction Company, one of the largest construction companies operating in Newark in the very early 1900s. Among the most notable is the Metropolitan Life Insurance Company Tower located at One Madison Avenue in New York, NY. The tower was the world's tallest building from 1909 to 1913 and home to the Hedden Construction Company's main offices located on the 36th and 37th floors. During this prosperous period over $40,000,000 in construction contracts and payments were collected by the firm."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 21,
+        "prompt_token_count": 2197,
+        "total_token_count": 2218
+      },
+      "invocation_id": "e-7b448114-5738-4e64-99f2-58840c0433de",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "4ec12529-a2ad-4124-82f6-1c44ae140caf",
+      "timestamp": 1796404287.122745
+    }
+  ]
+}

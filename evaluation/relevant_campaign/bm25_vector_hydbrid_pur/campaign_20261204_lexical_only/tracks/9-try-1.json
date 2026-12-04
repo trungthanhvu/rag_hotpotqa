@@ -1,0 +1,273 @@
+{
+  "question_id": 9,
+  "try": 1,
+  "session_id": "07f4cfdc-e177-4702-a01e-2f58764b7a88",
+  "latency_s": 277.053,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_e187e7in",
+              "args": {
+                "keywords": "['airport', 'Coos Country Airport District', 'Southwest Oregon Regional Airport', 'Lawton–Fort Sill Regional Airport']",
+                "offset": "0",
+                "q": "null",
+                "query": "Which airport is operated by the Coos Country Airport District, Southwest Oregon Regional Airport or Lawton–Fort Sill Regional Airport?"
+              },
+              "name": "ranked_keyword_search"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 87,
+        "prompt_token_count": 1042,
+        "total_token_count": 1129
+      },
+      "invocation_id": "e-6b61f128-8193-43e9-a871-bba4ce06cd8b",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "350537ed-ba76-430a-b7e4-9ba0cca11cf2",
+      "timestamp": 1796401700.0700428
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_e187e7in",
+              "name": "ranked_keyword_search",
+              "response": {
+                "query": "Which airport is operated by the Coos Country Airport District, Southwest Oregon Regional Airport or Lawton–Fort Sill Regional Airport?",
+                "keywords": [
+                  "airport",
+                  "operated",
+                  "coos",
+                  "country",
+                  "district",
+                  "southwest",
+                  "oregon",
+                  "regional",
+                  "lawton",
+                  "fort"
+                ],
+                "matches": [
+                  {
+                    "path": "validation/62/6251270e9046b45380e72651cede3594c58d992704e451e524707c651ea3785d.md",
+                    "title": "Southwest Oregon Regional Airport",
+                    "score": 110.54781257552197,
+                    "keyword_lines": {
+                      "airport": [
+                        1,
+                        3
+                      ],
+                      "operated": [
+                        3
+                      ],
+                      "coos": [
+                        3
+                      ],
+                      "district": [
+                        3
+                      ],
+                      "southwest": [
+                        1,
+                        3
+                      ],
+                      "oregon": [
+                        1,
+                        3
+                      ],
+                      "regional": [
+                        1,
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Southwest Oregon Regional Airport",
+                      "Southwest Oregon Regional Airport (IATA: OTH, ICAO: KOTH, FAA LID: OTH) , formerly North Bend Municipal Airport, is a public airport in North Bend, Coos County, Oregon. It is operated by the Coos County Airport District."
+                    ]
+                  },
+                  {
+                    "path": "validation/68/6871dc3ddabf8e8803bea74f0c4687b6bce45d1904cc312076f396c340da36c1.md",
+                    "title": "Lawton–Fort Sill Regional Airport",
+                    "score": 96.31931772457703,
+                    "keyword_lines": {
+                      "airport": [
+                        1,
+                        3
+                      ],
+                      "regional": [
+                        1,
+                        3
+                      ],
+                      "lawton": [
+                        1,
+                        3
+                      ],
+                      "fort": [
+                        1,
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Lawton–Fort Sill Regional Airport",
+                      "Lawton–Fort Sill Regional Airport (IATA: LAW, ICAO: KLAW, FAA LID: LAW) is a city owned airport two miles south of Lawton, in Comanche County, Oklahoma. It is used for military aviation from nearby Fort Sill and Sheppard Air Force Base and is served by American Eagle. Allegiant Air runs occasional charters to various destinations in the western United States."
+                    ]
+                  },
+                  {
+                    "path": "validation/3e/3eede16fc2cd2776b2f5a612eab4d2ce403048c5ab4dc156ee0d5a552ce94dd9.md",
+                    "title": "Rogue Valley International–Medford Airport",
+                    "score": 77.86965237627396,
+                    "keyword_lines": {
+                      "airport": [
+                        1,
+                        3
+                      ],
+                      "operated": [
+                        3
+                      ],
+                      "southwest": [
+                        3
+                      ],
+                      "oregon": [
+                        3
+                      ],
+                      "regional": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Rogue Valley International–Medford Airport",
+                      "Rogue Valley International–Medford Airport (IATA: MFR, ICAO: KMFR, FAA LID: MFR) is a regional public airport three miles north of downtown Medford, in Jackson County, Oregon. Owned and operated by Jackson County's Aviation Authority, the airport serves southwest Oregon and was an international airport from 1994 to 2003."
+                    ]
+                  },
+                  {
+                    "path": "validation/fb/fb33a13108b139c2ffd9829fa9072b98401282154d337bf21791f668f044b0ec.md",
+                    "title": "Killeen–Fort Hood Regional Airport",
+                    "score": 76.08734953957305,
+                    "keyword_lines": {
+                      "airport": [
+                        1,
+                        3
+                      ],
+                      "district": [
+                        3
+                      ],
+                      "southwest": [
+                        3
+                      ],
+                      "regional": [
+                        1,
+                        3
+                      ],
+                      "fort": [
+                        1,
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Killeen–Fort Hood Regional Airport",
+                      "Killeen–Fort Hood Regional Airport (IATA: GRK, ICAO: KGRK, FAA LID: GRK) is a small military/commercial joint-use airport that operates alongside Robert Gray Army Airfield. The airport is based inside the south end of the Fort Hood Military Reservation (known as West Fort Hood), six nautical miles (7 mi, 11 km) southwest of the central business district of Killeen, Texas, in unincorporated Bell County. The commercial side replaced the old Killeen Municipal Airport (now Skylark Field), which was unable to expand."
+                    ]
+                  },
+                  {
+                    "path": "validation/24/2403a9985469ea9c91616086d283d69194aefd88ef4294c43087f67493188424.md",
+                    "title": "Stafford Regional Airport",
+                    "score": 75.43974383735237,
+                    "keyword_lines": {
+                      "airport": [
+                        1,
+                        3
+                      ],
+                      "operated": [
+                        3
+                      ],
+                      "district": [
+                        3
+                      ],
+                      "southwest": [
+                        3
+                      ],
+                      "regional": [
+                        1,
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Stafford Regional Airport",
+                      "Stafford Regional Airport (ICAO: KRMN, FAA LID: RMN) is a public airport located three miles (5 km) southwest of the central business district of Stafford, the county seat of Stafford County, Virginia, United States. The airport is southwest of the intersection of Route 630 and U.S. Route 1 near Interstate 95, approximately 40 mi south of Washington, D.C. and 60 mi north of Richmond. It is owned and operated by the Stafford Regional Airport Authority, an independent body of representatives from Stafford and Prince William Counties and the City of Fredericksburg."
+                    ]
+                  }
+                ],
+                "total_matches": 8724,
+                "next_offset": 5
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-6b61f128-8193-43e9-a871-bba4ce06cd8b",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "9a587207-7484-4857-86fd-945897cd1301",
+      "timestamp": 1796401706.0787861
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Southwest Oregon Regional Airport\n\nPassage 2 states that Southwest Oregon Regional Airport is operated by the Coos County Airport District. Passage 2: [2] \"Southwest Oregon Regional Airport (IATA: OTH, ICAO: KOTH, FAA LID: OTH) , formerly North Bend Municipal Airport, is a public airport in North Bend, Coos County, Oregon. It is operated by the Coos County Airport District.\" Passage 4 states that Lawton–Fort Sill Regional Airport is a city-owned airport in Oklahoma, and Passage 10 states that Stafford Regional Airport is a public airport in Virginia, neither of which are operated by the Coos County Airport District. Passage 4: [4] \"Lawton–Fort Sill Regional Airport (IATA: LAW, ICAO: KLAW, FAA LID: LAW) is a city owned airport two miles south of Lawton, in Comanche County, Oklahoma.\" Passage 10: [10] \"Stafford Regional Airport (ICAO: KRMN, FAA LID: RMN) is a public airport located three miles (5 km) southwest of the central business district of Stafford, the county seat of Stafford County, Virginia, United States.\" Therefore, the answer is Southwest Oregon Regional Airport.\n\nSources:\n- Southwest Oregon Regional Airport — validation/62/6251270e9046b45380e72651cede3594c58d992704e451e524707c651ea3785d.md\n  \"It is operated by the Coos County Airport District.\"\n  Paragraph:\n    Southwest Oregon Regional Airport (IATA: OTH, ICAO: KOTH, FAA LID: OTH) , formerly North Bend Municipal Airport, is a public airport in North Bend, Coos County, Oregon. It is operated by the Coos County Airport District."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 18,
+        "prompt_token_count": 1922,
+        "total_token_count": 1940
+      },
+      "invocation_id": "e-6b61f128-8193-43e9-a871-bba4ce06cd8b",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "0325f961-55a7-4be1-916e-a568db02c163",
+      "timestamp": 1796401886.086067
+    }
+  ]
+}

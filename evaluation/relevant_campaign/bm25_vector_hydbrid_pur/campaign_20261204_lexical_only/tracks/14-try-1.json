@@ -1,0 +1,247 @@
+{
+  "question_id": 14,
+  "try": 1,
+  "session_id": "b98b4f57-2b07-435f-b40e-ffd687b22907",
+  "latency_s": 286.575,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_mdkgzaf2",
+              "args": {
+                "keywords": "['Sacramento Deep Water Ship Channel', 'Contra Costa Canal']",
+                "offset": "0",
+                "q": "Was the Sacramento Deep Water Ship Channel or the Contra Costa Canal completed in an earlier year?",
+                "query": "Was the Sacramento Deep Water Ship Channel or the Contra Costa Canal completed in an earlier year?"
+              },
+              "name": "ranked_keyword_search"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 84,
+        "prompt_token_count": 1035,
+        "total_token_count": 1119
+      },
+      "invocation_id": "e-b0e6ee4a-8b13-4b41-8f98-9f3e99b7f8f9",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "32de60f0-f663-49bc-9dad-cc5084f4d18f",
+      "timestamp": 1796401955.2830038
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_mdkgzaf2",
+              "name": "ranked_keyword_search",
+              "response": {
+                "query": "Was the Sacramento Deep Water Ship Channel or the Contra Costa Canal completed in an earlier year?",
+                "keywords": [
+                  "sacramento",
+                  "deep",
+                  "water",
+                  "ship",
+                  "channel",
+                  "contra",
+                  "costa",
+                  "canal",
+                  "completed",
+                  "earlier"
+                ],
+                "matches": [
+                  {
+                    "path": "validation/df/df057c9b4b6aa50ec52ea99394c6c8674f32c81c93c88e7718982d0f162f0400.md",
+                    "title": "Sacramento Deep Water Ship Channel",
+                    "score": 79.72060450995869,
+                    "keyword_lines": {
+                      "sacramento": [
+                        1,
+                        3
+                      ],
+                      "deep": [
+                        1,
+                        3
+                      ],
+                      "water": [
+                        1,
+                        3
+                      ],
+                      "ship": [
+                        1,
+                        3
+                      ],
+                      "channel": [
+                        1,
+                        3
+                      ],
+                      "canal": [
+                        3
+                      ],
+                      "completed": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Sacramento Deep Water Ship Channel",
+                      "The Sacramento Deep Water Ship Channel (also known as Sacramento River Deep Water Ship Channel or SRDWSC) is a canal from the Port of Sacramento in West Sacramento, California to the Sacramento River, which flows into San Francisco Bay. It was completed by the United States Army Corps of Engineers in 1963. The channel is about 30 feet (9 m) deep, 200 feet (61 m) wide and 43 miles (69 km) long."
+                    ]
+                  },
+                  {
+                    "path": "validation/ed/ed0302c0ec634aba0c837441adc26cafeb376179a548d9cc3c14f992ac3708fa.md",
+                    "title": "Contra Costa Water District",
+                    "score": 54.91272760764722,
+                    "keyword_lines": {
+                      "water": [
+                        1,
+                        3
+                      ],
+                      "contra": [
+                        1,
+                        3
+                      ],
+                      "costa": [
+                        1,
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Contra Costa Water District",
+                      "The Contra Costa Water District (CCWD) is an agency that was created in 1936 to supply water for consumers in eastern Contra Costa, California. It is now one of the largest water districts in California, serving about 500,000 people in Central and Eastern Contra Costa County."
+                    ]
+                  },
+                  {
+                    "path": "validation/e1/e12d858f0948ca0265b2975c68520c9d5590b6d56870b673c7765cd7a55b7965.md",
+                    "title": "Contra Costa Canal",
+                    "score": 50.14674989030554,
+                    "keyword_lines": {
+                      "contra": [
+                        1,
+                        3
+                      ],
+                      "costa": [
+                        1,
+                        3
+                      ],
+                      "canal": [
+                        1,
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Contra Costa Canal",
+                      "The Contra Costa Canal is a 47 mi aqueduct in the U.S. state of California. Its construction began in 1937, with delayed completion until 1948 due to World War II shortages in labor and materials. A portion of the canal's right of way has been developed as the Contra Costa Canal Regional Trail, a biking and walking trail, and is managed by the East Bay Regional Park District."
+                    ]
+                  },
+                  {
+                    "path": "validation/72/72b54f5f39f71633cdb2e45b016debc35bec49b419e88d34a8d237abc5159fc3.md",
+                    "title": "Contra Costa Centre, California",
+                    "score": 46.191812422979794,
+                    "keyword_lines": {
+                      "contra": [
+                        1,
+                        3
+                      ],
+                      "costa": [
+                        1,
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Contra Costa Centre, California",
+                      "Contra Costa Centre is a census-designated place in Contra Costa County, California. Contra Costa Centre sits at an elevation of 92 feet (28 m). The 2010 United States census reported Contra Costa Centre's population was 5,364. Contra Costa Centre is served by the Pleasant Hill / Contra Costa Centre BART station."
+                    ]
+                  },
+                  {
+                    "path": "validation/45/45129dfcbdd63fcdff51d8f814d44def9e214d883895f0267d7b973f1f464813.md",
+                    "title": "Contra Costa Times",
+                    "score": 43.48682869165411,
+                    "keyword_lines": {
+                      "contra": [
+                        1,
+                        3
+                      ],
+                      "costa": [
+                        1,
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Contra Costa Times",
+                      "The Contra Costa Times was a daily newspaper based in Walnut Creek, California, U.S.. The paper served Contra Costa and eastern Alameda counties, in the eastern part of the San Francisco Bay Area. The \"Times\" also published four other editions under different titles (\"West County Times\", \"East County Times\", \"San Ramon Valley Times\", and \"Valley Times\") with essentially the same content, serving distinct communities within its circulation area. In 2007 the Contra Costa Times was merged with Alameda News Group to form a new entity called Bay Area News Group-East Bay (BANG-EB), which is in turn owned by MediaNews Group."
+                    ]
+                  }
+                ],
+                "total_matches": 10213,
+                "next_offset": 5
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-b0e6ee4a-8b13-4b41-8f98-9f3e99b7f8f9",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "cf2d6ab5-531d-45e6-835d-cb2489bccb6b",
+      "timestamp": 1796401958.6506271
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The Contra Costa Canal\n\nPassage 6 states that the Contra Costa Canal was completed in 1948, while passage 2 states that the Sacramento Deep Water Ship Channel was completed in 1963. Therefore, the Contra Costa Canal was completed in an earlier year. Passage 6, id 6, text: \"Its construction began in 1937, with delayed completion until 1948 due to World War II shortages in labor and materials.\" Passage 2, id 2, text: \"It was completed by the United States Army Corps of Engineers in 1963.\"\n\nSources:\n- Contra Costa Canal — validation/e1/e12d858f0948ca0265b2975c68520c9d5590b6d56870b673c7765cd7a55b7965.md\n  \"Its construction began in 1937, with delayed completion until 1948 due to World War II shortages in labor and materials.\"\n  Paragraph:\n    The Contra Costa Canal is a 47 mi aqueduct in the U.S. state of California. Its construction began in 1937, with delayed completion until 1948 due to World War II shortages in labor and materials. A portion of the canal's right of way has been developed as the Contra Costa Canal Regional Trail, a biking and walking trail, and is managed by the East Bay Regional Park District.\n- Sacramento Deep Water Ship Channel — validation/df/df057c9b4b6aa50ec52ea99394c6c8674f32c81c93c88e7718982d0f162f0400.md\n  \"It was completed by the United States Army Corps of Engineers in 1963.\"\n  Paragraph:\n    The Sacramento Deep Water Ship Channel (also known as Sacramento River Deep Water Ship Channel or SRDWSC) is a canal from the Port of Sacramento in West Sacramento, California to the Sacramento River, which flows into San Francisco Bay. It was completed by the United States Army Corps of Engineers in 1963. The channel is about 30 feet (9 m) deep, 200 feet (61 m) wide and 43 miles (69 km) long."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 252,
+        "prompt_token_count": 1807,
+        "total_token_count": 2059
+      },
+      "invocation_id": "e-b0e6ee4a-8b13-4b41-8f98-9f3e99b7f8f9",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "bd9dc38d-51de-4a7d-94d4-06971388d00f",
+      "timestamp": 1796402170.032848
+    }
+  ]
+}

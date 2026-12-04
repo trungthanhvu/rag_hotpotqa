@@ -1,0 +1,164 @@
+{
+  "question_id": 20,
+  "try": 1,
+  "session_id": "8aa3f627-1b98-44cd-b8e1-901f4b86eb1f",
+  "latency_s": 206.319,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_of2xqkng",
+              "args": {
+                "query": "Which football club appeared in the 2015 FA Community Shield Cup, as well as, the 2014–15 Premier League championship?",
+                "top_k": "5"
+              },
+              "name": "semantic_search"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 50,
+        "prompt_token_count": 706,
+        "total_token_count": 756
+      },
+      "invocation_id": "e-be5e577e-6970-4862-bfca-9a67a076bbc1",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "9751bbc9-8903-4586-b544-4ca00f4b7394",
+      "timestamp": 1796400879.0251992
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_of2xqkng",
+              "name": "semantic_search",
+              "response": {
+                "result": [
+                  {
+                    "chunk_id": "validation/2b/2bfbd7e4d0487da1682b730ae8d9e7057ef956859a5400dac5df0f7563a61565.md#p1-c1",
+                    "text": "2015 FA Community Shield\n\nThe 2015 FA Community Shield (also known as the 2015 FA Community Shield supported by McDonald's for sponsorship reasons) was the 93rd FA Community Shield, an annual English football match played between the winners of the previous season's Premier League and FA Cup. The match was contested by Arsenal, the 2014–15 FA Cup winners, and Chelsea, champions of the 2014–15 Premier League. It was held at Wembley Stadium on 2 August 2015. Watched by a crowd of 85,437 and a television audience of over a million, Arsenal won the match 1–0.",
+                    "metadata": {
+                      "source": "validation/2b/2bfbd7e4d0487da1682b730ae8d9e7057ef956859a5400dac5df0f7563a61565.md",
+                      "title": "2015 FA Community Shield",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.7536617517471313
+                  },
+                  {
+                    "chunk_id": "validation/d3/d3b83870eccf947fd46c89daa983f0d8768daac36868b29d5ce97c6510bf2208.md#p1-c1",
+                    "text": "2014 FA Community Shield\n\nThe 2014 FA Community Shield was the 92nd FA Community Shield, an annual English football match played between the winners of the previous season's Premier League and FA Cup. The game was played between Arsenal, who beat Hull City in the final of the 2013–14 FA Cup, and Manchester City, champions of the 2013–14 Premier League. Watched by a crowd of 71,523 at Wembley Stadium in London, Arsenal won the match 3–0.",
+                    "metadata": {
+                      "source": "validation/d3/d3b83870eccf947fd46c89daa983f0d8768daac36868b29d5ce97c6510bf2208.md",
+                      "title": "2014 FA Community Shield",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.6767624616622925
+                  },
+                  {
+                    "chunk_id": "validation/1c/1c0f988e3aaaf9fbba4ec107520c21ba22513881bab09a79bd5f20dbdf9815f8.md#p1-c1",
+                    "text": "2016 FA Community Shield\n\nThe 2016 FA Community Shield (also known as the 2016 FA Community Shield supported by McDonald's for sponsorship reasons) was the 94th FA Community Shield, an annual English football match played between the winners of the previous season's Premier League and FA Cup. The match was contested by 2015–16 FA Cup winners Manchester United, and Leicester City, champions of the 2015–16 Premier League. It was held at Wembley Stadium a week before the Premier League season kicked off. Manchester United won the match 2–1 with goals from Jesse Lingard and Zlatan Ibrahimović, either side of a goal from Leicester striker Jamie Vardy.",
+                    "metadata": {
+                      "source": "validation/1c/1c0f988e3aaaf9fbba4ec107520c21ba22513881bab09a79bd5f20dbdf9815f8.md",
+                      "title": "2016 FA Community Shield",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.6707981824874878
+                  },
+                  {
+                    "chunk_id": "validation/09/094daae3a578646fa5125cd3e2ea6eb11a3aab1bf1711fdc4ea07a5813da7031.md#p1-c1",
+                    "text": "2017 FA Community Shield\n\nThe 2017 Football Association Community Shield was the 95th FA Community Shield, an annual football match played between the winners of the previous season's Premier League and FA Cup competitions. It was held at Wembley Stadium on 6 August 2017. The match was played between Chelsea, champions of the 2016–17 Premier League and Arsenal, who beat their opponents to win the 2017 FA Cup Final. Watched by a crowd of 83,325, Arsenal won the Shield 4–1 on penalties, after the match finished 1–1 after 90 minutes. The shoot-out was notable as the ABBA system was trialled for the first time in English football; the format sees teams take back-to-back penalties rather than alternating.",
+                    "metadata": {
+                      "source": "validation/09/094daae3a578646fa5125cd3e2ea6eb11a3aab1bf1711fdc4ea07a5813da7031.md",
+                      "title": "2017 FA Community Shield",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.630657970905304
+                  },
+                  {
+                    "chunk_id": "validation/62/62201dffb191e33a5ce26fe9853e9a0b25578b34589be44be4b7bc8f76b4ca67.md#p1-c1",
+                    "text": "2005 FA Community Shield\n\nThe 2005 FA Community Shield was the 83rd staging of the FA Community Shield, an annual football match contested by the reigning champions of the Premier League and the holders of the FA Cup. It was held at the Millennium Stadium in Cardiff on 7 August 2005. The game was played between Chelsea, champions of the 2004–05 Premier League and Arsenal, who beat Manchester United on penalties to win the 2005 FA Cup Final. Chelsea won the match 2–1 in front of a crowd of 58,014.",
+                    "metadata": {
+                      "source": "validation/62/62201dffb191e33a5ce26fe9853e9a0b25578b34589be44be4b7bc8f76b4ca67.md",
+                      "title": "2005 FA Community Shield",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.6126444935798645
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-be5e577e-6970-4862-bfca-9a67a076bbc1",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "edda3c43-abcf-4d72-acc2-faa568f51921",
+      "timestamp": 1796400879.2475252
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Arsenal\n\nThe 2015 FA Community Shield was contested by Arsenal, the 2014–15 FA Cup winners, and Chelsea, champions of the 2014–15 Premier League (Passage 1, id: 1). Additionally, Arsenal won the 2014 FA Community Shield (Passage 2, id: 2). Therefore, the evidence is sufficient to conclude that Arsenal appeared in the 2015 FA Community Shield Cup, as well as, the 2014–15 Premier League championship. Passage 1, id: 1: \"The match was contested by Arsenal, the 2014–15 FA Cup winners, and Chelsea, champions of the 2014–15 Premier League.\" Passage 2, id: 2: \"The game was played between Arsenal, who beat Hull City in the final of the 2013–14 FA Cup, and Manchester City, champions of the 2013–14 Premier League.\"\"} }\n\nSources:\n- 2015 FA Community Shield — validation/2b/2bfbd7e4d0487da1682b730ae8d9e7057ef956859a5400dac5df0f7563a61565.md\n  \"The match was contested by Arsenal, the 2014–15 FA Cup winners, and Chelsea, champions of the 2014–15 Premier League.\"\n  Paragraph:\n    2015 FA Community Shield\n    \n    The 2015 FA Community Shield (also known as the 2015 FA Community Shield supported by McDonald's for sponsorship reasons) was the 93rd FA Community Shield, an annual English football match played between the winners of the previous season's Premier League and FA Cup. The match was contested by Arsenal, the 2014–15 FA Cup winners, and Chelsea, champions of the 2014–15 Premier League. It was held at Wembley Stadium on 2 August 2015. Watched by a crowd of 85,437 and a television audience of over a million, Arsenal won the match 1–0.\n- 2014 FA Community Shield — validation/d3/d3b83870eccf947fd46c89daa983f0d8768daac36868b29d5ce97c6510bf2208.md\n  \"The game was played between Arsenal, who beat Hull City in the final of the 2013–14 FA Cup, and Manchester City, champions of the 2013–14 Premier League.\"\n  Paragraph:\n    2014 FA Community Shield\n    \n    The 2014 FA Community Shield was the 92nd FA Community Shield, an annual English football match played between the winners of the previous season's Premier League and FA Cup. The game was played between Arsenal, who beat Hull City in the final of the 2013–14 FA Cup, and Manchester City, champions of the 2013–14 Premier League. Watched by a crowd of 71,523 at Wembley Stadium in London, Arsenal won the match 3–0."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 32,
+        "prompt_token_count": 1844,
+        "total_token_count": 1876
+      },
+      "invocation_id": "e-be5e577e-6970-4862-bfca-9a67a076bbc1",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "950a3ba3-8c8b-4045-a8b7-5f966fd5f6b8",
+      "timestamp": 1796401045.546301
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "question_id": 18,
+  "try": 1,
+  "session_id": "a63fa949-f46f-4753-9e85-ab4e20e6968c",
+  "latency_s": 193.79,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_xazvtp0y",
+              "args": {
+                "query": "Which building, the Metropolitan Life Insurance Company Tower or the 432 Park Avenue building, has two addresses?",
+                "top_k": "5"
+              },
+              "name": "semantic_search"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 43,
+        "prompt_token_count": 699,
+        "total_token_count": 742
+      },
+      "invocation_id": "e-02d2c73a-80e2-45b4-ab87-8cbe46196b5a",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "458415b0-9dcf-4460-9d47-b332b42f640f",
+      "timestamp": 1796400876.976848
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_xazvtp0y",
+              "name": "semantic_search",
+              "response": {
+                "result": [
+                  {
+                    "chunk_id": "validation/b4/b4495c849104cc565e2bf1b090ecf92175796cf2b60ea8185c1609d7429db298.md#p1-c1",
+                    "text": "432 Park Avenue\n\n432 Park Avenue is a residential skyscraper in New York City that overlooks Central Park. Originally proposed to be 1300 ft in 2011, the structure topped out at 1396 ft . It was developed by CIM Group and features 104 condominium apartments. Construction began in 2012 and was completed on December 23, 2015.",
+                    "metadata": {
+                      "source": "validation/b4/b4495c849104cc565e2bf1b090ecf92175796cf2b60ea8185c1609d7429db298.md",
+                      "title": "432 Park Avenue",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.641994833946228
+                  },
+                  {
+                    "chunk_id": "validation/e6/e6f7ac84984efbb49626f4b1371607897969e32c28eda63e779a6e94fd2b3fb5.md#p1-c1",
+                    "text": "Metropolitan Life Insurance Company Tower\n\nThe Metropolitan Life Insurance Company Tower, colloquially known as the Met Life Tower, is a landmark skyscraper located on Madison Avenue near the intersection with East 23rd Street, across from Madison Square Park in Manhattan, New York City. Designed by the architectural firm of Napoleon LeBrun & Sons and built by the Hedden Construction Company, the tower is modeled after the Campanile in Venice, Italy. The hotel located in the clock tower portion of the building has the address 5 Madison Avenue, while the office building covering the rest of the block, occupied primarily by Credit Suisse, is referred to as 1 Madison Avenue.",
+                    "metadata": {
+                      "source": "validation/e6/e6f7ac84984efbb49626f4b1371607897969e32c28eda63e779a6e94fd2b3fb5.md",
+                      "title": "Metropolitan Life Insurance Company Tower",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.6408427953720093
+                  },
+                  {
+                    "chunk_id": "validation/18/1856fd1524b4fae953ff580e1904ae98a70f759c815157a67ab4c17b9f8cbbe8.md#p1-c1",
+                    "text": "270 Park Avenue\n\n270 Park Avenue (also known as the JPMorgan Chase Tower and formerly the Union Carbide Building) is a high-rise office building located in Midtown Manhattan, New York City. It was designed by Natalie de Blois for Skidmore, Owings & Merrill.",
+                    "metadata": {
+                      "source": "validation/18/1856fd1524b4fae953ff580e1904ae98a70f759c815157a67ab4c17b9f8cbbe8.md",
+                      "title": "270 Park Avenue",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.5931127667427063
+                  },
+                  {
+                    "chunk_id": "validation/07/071b1a9b4e03b94308b72e98ef7a27a25b78685ab5d56e4f8b18df5995515b15.md#p1-c1",
+                    "text": "New York Life Building\n\nThe New York Life Insurance Building, New York, located at 51 Madison Avenue, Manhattan, New York City, across from Madison Square Park, is the headquarters of the New York Life Insurance Company.",
+                    "metadata": {
+                      "source": "validation/07/071b1a9b4e03b94308b72e98ef7a27a25b78685ab5d56e4f8b18df5995515b15.md",
+                      "title": "New York Life Building",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.5724717974662781
+                  },
+                  {
+                    "chunk_id": "validation/b7/b7ee707d1f46c26417a1b018c66faaa50d02383009fef0c40172ded5de668db3.md#p1-c1",
+                    "text": "Manhattan Life Insurance Building\n\nThe Manhattan Life Insurance Building was a 348 ft tower at 64-66 Broadway in New York City completed in 1894 to the designs of the architects of Kimball & Thompson and slightly extended north in 1904 making its new address 64-70 Broadway. It was the first skyscraper to pass 100 m in Manhattan.",
+                    "metadata": {
+                      "source": "validation/b7/b7ee707d1f46c26417a1b018c66faaa50d02383009fef0c40172ded5de668db3.md",
+                      "title": "Manhattan Life Insurance Building",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.5511271953582764
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-02d2c73a-80e2-45b4-ab87-8cbe46196b5a",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "5f38b363-e763-4f13-8554-023abb6f8f2d",
+      "timestamp": 1796400879.012084
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The Metropolitan Life Insurance Company Tower\n\nThe Metropolitan Life Insurance Company Tower has two addresses: 5 Madison Avenue and 1 Madison Avenue (Passage 2). The 432 Park Avenue building has only one address (Passage 1). Therefore, the Metropolitan Life Insurance Company Tower has two addresses.\n\nSources:\n- Metropolitan Life Insurance Company Tower — validation/e6/e6f7ac84984efbb49626f4b1371607897969e32c28eda63e779a6e94fd2b3fb5.md\n  \"The hotel located in the clock tower portion of the building has the address 5 Madison Avenue, while the office building covering the rest of the block, occupied primarily by Credit Suisse, is referred to as 1 Madison Avenue.\"\n  Paragraph:\n    Metropolitan Life Insurance Company Tower\n    \n    The Metropolitan Life Insurance Company Tower, colloquially known as the Met Life Tower, is a landmark skyscraper located on Madison Avenue near the intersection with East 23rd Street, across from Madison Square Park in Manhattan, New York City. Designed by the architectural firm of Napoleon LeBrun & Sons and built by the Hedden Construction Company, the tower is modeled after the Campanile in Venice, Italy. The hotel located in the clock tower portion of the building has the address 5 Madison Avenue, while the office building covering the rest of the block, occupied primarily by Credit Suisse, is referred to as 1 Madison Avenue."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 29,
+        "prompt_token_count": 1543,
+        "total_token_count": 1572
+      },
+      "invocation_id": "e-02d2c73a-80e2-45b4-ab87-8cbe46196b5a",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "446198a5-9637-4c2f-aa04-b1160bfa3777",
+      "timestamp": 1796401021.937956
+    }
+  ]
+}

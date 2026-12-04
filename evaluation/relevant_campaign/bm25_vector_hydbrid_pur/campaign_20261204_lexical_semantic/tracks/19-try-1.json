@@ -1,0 +1,220 @@
+{
+  "question_id": 19,
+  "try": 1,
+  "session_id": "1af5143b-468a-425d-a387-750d2b38ef5b",
+  "latency_s": 291.992,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_dfs0clla",
+              "args": {
+                "keywords": "['Red Bend Catholic College', '800 students', '7,560 population', 'central west region', 'south Wales', 'Australia']",
+                "offset": "None",
+                "q": "None",
+                "query": "Red Bend Catholic College contributes 800 students of the 7,560 population of what central west region of south Wales, Australia town?"
+              },
+              "name": "ranked_keyword_search"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 89,
+        "prompt_token_count": 1283,
+        "total_token_count": 1372
+      },
+      "invocation_id": "e-169ec1a5-696b-4266-901f-e83480e9aa55",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "05929569-9848-44c3-9877-37414c2db9bf",
+      "timestamp": 1796404065.507901
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_dfs0clla",
+              "name": "ranked_keyword_search",
+              "response": {
+                "query": "Red Bend Catholic College contributes 800 students of the 7,560 population of what central west region of south Wales, Australia town?",
+                "keywords": [
+                  "red",
+                  "bend",
+                  "catholic",
+                  "college",
+                  "contributes",
+                  "800",
+                  "students",
+                  "7",
+                  "560",
+                  "population"
+                ],
+                "matches": [
+                  {
+                    "path": "validation/4a/4a9d68bcea27022b9b8ed23e41d180d1883763c96e685212d64d8982a8fb5cea.md",
+                    "title": "Red Bend Catholic College",
+                    "score": 91.92047229996405,
+                    "keyword_lines": {
+                      "red": [
+                        1,
+                        3
+                      ],
+                      "bend": [
+                        1,
+                        3
+                      ],
+                      "catholic": [
+                        1,
+                        3
+                      ],
+                      "college": [
+                        1,
+                        3
+                      ],
+                      "800": [
+                        3
+                      ],
+                      "students": [
+                        3
+                      ],
+                      "7": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Red Bend Catholic College",
+                      "Red Bend Catholic College is a Roman Catholic secondary, day and boarding co-educational school run by the Marist Brothers located in Forbes in the Central West region of New South Wales, Australia. Established in 1926, the College has enrolled approximately 800 students from Year 7 to Year 12."
+                    ]
+                  },
+                  {
+                    "path": "validation/90/905dcca32578433d5b941260bc18552a9604869485582538c68513e582b66ace.md",
+                    "title": "Forbes, New South Wales",
+                    "score": 74.26096029811104,
+                    "keyword_lines": {
+                      "7": [
+                        3
+                      ],
+                      "560": [
+                        3
+                      ],
+                      "population": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "Forbes is a town in the Central West region of New South Wales, Australia, located on the Newell Highway between Parkes and West Wyalong. At the 2011 census , Forbes had a population of 7,560. Forbes is probably named after Sir Francis Forbes, first Chief Justice of NSW."
+                    ]
+                  },
+                  {
+                    "path": "validation/e1/e1cc73bb1fbbef6f6095936ca98b76ad3763d0deda9612a2592d94c4b42ace03.md",
+                    "title": "West Wyalong",
+                    "score": 55.33598092891671,
+                    "keyword_lines": {
+                      "7": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "West Wyalong is a town in New South Wales, Australia, which is the main town of the Bland Shire, located in the Central West region of New South Wales. It is located 467 km west of Sydney. It is located on the crossroads of the Newell Highway between Melbourne and Brisbane, and the Mid-Western Highway between Sydney and Adelaide. It is situated 262 m above sea level."
+                    ]
+                  },
+                  {
+                    "path": "validation/27/270c8802f90c3f93069373b8a6aac324d59af52294de2b203a5ccbaa87709c63.md",
+                    "title": "Alstonville, New South Wales",
+                    "score": 54.828723560237954,
+                    "keyword_lines": {
+                      "population": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "Alstonville (2011 population: 5,648) is a town in northern New South Wales, Australia, part of the region known as the Northern Rivers. Alstonville is on the Bruxner Highway between the town of Ballina (13 km to the east) and city of Lismore (19 km to the west). The village of Wollongbar is 4 km to the west of Alstonville. Alstonville is the service centre of the area known as the Alstonville Plateau."
+                    ]
+                  },
+                  {
+                    "path": "validation/4c/4ca75c2ff8e1a85fa43d59ffa723fddc6e4794c1e2b24ea6f85e8e32149c48b7.md",
+                    "title": "Wollongbar, New South Wales",
+                    "score": 53.86359100926892,
+                    "keyword_lines": {
+                      "population": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "Wollongbar is a town (2011 population: 2,396) in the Northern Rivers region of New South Wales, Australia. The town is located on the Bruxner Highway between the towns of Lismore and Alstonville."
+                    ]
+                  }
+                ],
+                "total_matches": 39459,
+                "next_offset": 5
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-169ec1a5-696b-4266-901f-e83480e9aa55",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "fc743df6-5709-47bb-9e38-5a0ba4736343",
+      "timestamp": 1796404068.983178
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Forbes\n\nThe passage with id 3 states that Forbes is a town in the Central West region of New South Wales, Australia, with a population of 7,560 at the 2011 census. Passage 2 states that Red Bend Catholic College is located in Forbes in the Central West region of New South Wales, Australia. Therefore, the town with a population of 7,560 in the Central West region of south Wales, Australia, where Red Bend Catholic College is located, is Forbes.\n\nSources:\n- Forbes, New South Wales — validation/90/905dcca32578433d5b941260bc18552a9604869485582538c68513e582b66ace.md\n  \"Forbes is a town in the Central West region of New South Wales, Australia, located on the Newell Highway between Parkes and West Wyalong. At the 2011 census , Forbes had a population of 7,560.\"\n  Paragraph:\n    Forbes is a town in the Central West region of New South Wales, Australia, located on the Newell Highway between Parkes and West Wyalong. At the 2011 census , Forbes had a population of 7,560. Forbes is probably named after Sir Francis Forbes, first Chief Justice of NSW.\n- Red Bend Catholic College — validation/4a/4a9d68bcea27022b9b8ed23e41d180d1883763c96e685212d64d8982a8fb5cea.md\n  \"Red Bend Catholic College is a Roman Catholic secondary, day and boarding co-educational school run by the Marist Brothers located in Forbes in the Central West region of New South Wales, Australia.\"\n  Paragraph:\n    Red Bend Catholic College is a Roman Catholic secondary, day and boarding co-educational school run by the Marist Brothers located in Forbes in the Central West region of New South Wales, Australia. Established in 1926, the College has enrolled approximately 800 students from Year 7 to Year 12."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 28,
+        "prompt_token_count": 1795,
+        "total_token_count": 1823
+      },
+      "invocation_id": "e-169ec1a5-696b-4266-901f-e83480e9aa55",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "b829db93-0091-4273-b540-a1007dba00d2",
+      "timestamp": 1796404279.502165
+    }
+  ]
+}

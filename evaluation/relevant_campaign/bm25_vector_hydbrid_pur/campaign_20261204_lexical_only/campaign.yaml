@@ -1,0 +1,27 @@
+status: completed
+started_at: '2026-12-04T16:17:54.296504+00:00'
+corpus: /Users/thavu4/Library/CloudStorage/OneDrive-PublicisGroupe/Bureau/V_Data/IA_PROJECTS/rag_hotpotqa/data/corpus/prepared
+index: null
+dataset:
+  file: /Users/thavu4/Library/CloudStorage/OneDrive-PublicisGroupe/Bureau/V_Data/IA_PROJECTS/rag_hotpotqa/evaluation/golden_qa20_ter.yaml
+  sha256: e58c752030809ba01e9eb26183b731bacd412ce8c3e2d8d71bbcbd71c7e130ec
+  reference: /Users/thavu4/Library/CloudStorage/OneDrive-PublicisGroupe/Bureau/V_Data/IA_PROJECTS/rag_hotpotqa/data/reference/golden_qa20_ter.yaml
+  reference_sha256: 82cf0040ff4e765746c75992f203f691d7c0732491b7fee41e9a47b186b6cdca
+  question_count: 20
+configuration:
+  name: lexical_only
+  description: Lexical search over prepared documents without a vector index
+  tools:
+  - ranked_keyword_search
+  - read_document
+  - rephrase_prompt
+  - cross_encoder_rerank
+  tool_call_budget: 16
+  model: ollama_chat/llama3.1:8b
+  temperature: 0.0
+number_of_tries: 1
+concurrency: 4
+track_level: full
+sync_every: 1
+token_accounting: ADK events only; direct Ollama calls and embeddings excluded
+completed_at: '2026-12-04T16:41:59.981308+00:00'

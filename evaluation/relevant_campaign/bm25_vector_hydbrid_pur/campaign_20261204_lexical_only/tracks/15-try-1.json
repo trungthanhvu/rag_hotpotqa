@@ -1,0 +1,278 @@
+{
+  "question_id": 15,
+  "try": 1,
+  "session_id": "f7ddfc7d-5d03-4be8-af29-05f04c3fa2e5",
+  "latency_s": 267.041,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_cnuyv0nk",
+              "args": {
+                "keywords": "['public', 'universities']",
+                "offset": "0",
+                "q": "Are Ural Federal University and California State Polytechnic University, Pomona both public universities?",
+                "query": "['public', 'universities', 'Ural Federal University', 'California State Polytechnic University, Pomona']"
+              },
+              "name": "ranked_keyword_search"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 84,
+        "prompt_token_count": 1035,
+        "total_token_count": 1119
+      },
+      "invocation_id": "e-6b8b987e-7215-4661-ad47-18131cfae3f5",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "04cafcc7-2474-40fc-a1f0-6884a85e75c5",
+      "timestamp": 1796401948.311625
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_cnuyv0nk",
+              "name": "ranked_keyword_search",
+              "response": {
+                "query": "public universities Ural Federal University California State Polytechnic University, Pomona",
+                "keywords": [
+                  "public",
+                  "universities",
+                  "ural",
+                  "federal",
+                  "university",
+                  "california",
+                  "state",
+                  "polytechnic",
+                  "pomona"
+                ],
+                "matches": [
+                  {
+                    "path": "validation/64/642d94664174434d81bea0b6ee2d07d8ca2b6040c321be788db5ec2c036d3ecc.md",
+                    "title": "California State Polytechnic University, Pomona",
+                    "score": 59.24879839715233,
+                    "keyword_lines": {
+                      "public": [
+                        3
+                      ],
+                      "university": [
+                        1,
+                        3
+                      ],
+                      "california": [
+                        1,
+                        3
+                      ],
+                      "state": [
+                        1,
+                        3
+                      ],
+                      "polytechnic": [
+                        1,
+                        3
+                      ],
+                      "pomona": [
+                        1,
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# California State Polytechnic University, Pomona",
+                      "California State Polytechnic University, Pomona (CPP, Cal Poly Pomona, or Cal Poly) is a public polytechnic university located in Pomona, California, United States. It is one of two polytechnics in the California State University system."
+                    ]
+                  },
+                  {
+                    "path": "validation/7b/7b0cc72180d4102a99fa1c958ff7d5256aac19a22cb6e58d6bc155be878a473c.md",
+                    "title": "Julian A. McPhee",
+                    "score": 46.75105722720022,
+                    "keyword_lines": {
+                      "university": [
+                        3
+                      ],
+                      "california": [
+                        3
+                      ],
+                      "state": [
+                        3
+                      ],
+                      "polytechnic": [
+                        3
+                      ],
+                      "pomona": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "Julian Aeneas McPhee (February 7, 1896 – November 10, 1967) was the sixth university president of California Polytechnic State University, San Luis Obispo (Cal Poly SLO) from 1933 to 1966 and the first president of California State Polytechnic University, Pomona (Cal Poly Pomona) from 1938 to 1966."
+                    ]
+                  },
+                  {
+                    "path": "validation/c6/c63f677e00daba1c5c7e9bb67d01b17bae93b1c47938dd23fec06a9231f8fb83.md",
+                    "title": "Cal Poly Pomona College of Engineering",
+                    "score": 46.64130831491717,
+                    "keyword_lines": {
+                      "public": [
+                        3
+                      ],
+                      "universities": [
+                        3
+                      ],
+                      "university": [
+                        3
+                      ],
+                      "california": [
+                        3
+                      ],
+                      "state": [
+                        3
+                      ],
+                      "polytechnic": [
+                        3
+                      ],
+                      "pomona": [
+                        1,
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Cal Poly Pomona College of Engineering",
+                      "The Cal Poly Pomona College of Engineering is the engineering college at California State Polytechnic University, Pomona (Cal Poly Pomona or Cal Poly) located in Pomona, California, United States. Well known for its \"learn by doing\" philosophy, the college's motto is: \"\"making imagination real\"\". Cal Poly has one of the top engineering college among public schools in California and, with over 5,600 students (as of fall 2015), it is also the largest engineering college in Southern California, the second largest college of engineering in the California State University system, and the seventeenth largest engineering college in the United States. In the 2017 \"U.S. News & World Report\" the College of Engineering is ranked the 5th best undergraduate program among public universities (11th overall) in the West for Master's-granting universities, and \"has one of the top ranked engineering programs, and graduates roughly 1 of every 14 engineers in the state of California.\""
+                    ]
+                  },
+                  {
+                    "path": "validation/6b/6badc9aa3bed87fb6b8cff124c7f4cca10e2d998b3c7ccaa8686dcae18948e5c.md",
+                    "title": "California Polytechnic State University",
+                    "score": 45.7848493680906,
+                    "keyword_lines": {
+                      "public": [
+                        3
+                      ],
+                      "universities": [
+                        3
+                      ],
+                      "university": [
+                        1,
+                        3
+                      ],
+                      "california": [
+                        1,
+                        3
+                      ],
+                      "state": [
+                        1,
+                        3
+                      ],
+                      "polytechnic": [
+                        1,
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# California Polytechnic State University",
+                      "California Polytechnic State University, also known as California Polytechnic State University, San Luis Obispo, Cal Poly San Luis Obispo, or Cal Poly, is a public university located in San Luis Obispo, California, United States. Founded in 1901 as a vocational high school, it is currently one of only two polytechnic universities in the 23-member California State University system. With six colleges, the university offers 64 bachelor's degrees, 32 master's degrees, and 7 teaching credentials. The university does not grant doctoral degrees."
+                    ]
+                  },
+                  {
+                    "path": "validation/b8/b839638e7856b48cae854910da4e2ddf9a99dd3d06e657bac854f4bc8a80c83c.md",
+                    "title": "Cal Poly Pomona University Library",
+                    "score": 44.810952895784695,
+                    "keyword_lines": {
+                      "university": [
+                        1,
+                        3
+                      ],
+                      "california": [
+                        3
+                      ],
+                      "state": [
+                        3
+                      ],
+                      "polytechnic": [
+                        3
+                      ],
+                      "pomona": [
+                        1,
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Cal Poly Pomona University Library",
+                      "The Cal Poly Pomona University Library is the main library on the campus of California State Polytechnic University, Pomona (Cal Poly Pomona). It has in its collection 670,580 books; 6,883 serial subscriptions and 10,417 audiovisual materials."
+                    ]
+                  }
+                ],
+                "total_matches": 19722,
+                "next_offset": 5
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-6b8b987e-7215-4661-ad47-18131cfae3f5",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "296e0cb3-ea38-4c8d-b97e-607a218dd664",
+      "timestamp": 1796401955.280846
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "sufficient\n\nThe passages establish that California State Polytechnic University, Pomona is a public university. Passage 2 states,\n\nSources:\n- California State Polytechnic University, Pomona — validation/64/642d94664174434d81bea0b6ee2d07d8ca2b6040c321be788db5ec2c036d3ecc.md\n  \"California State Polytechnic University, Pomona (CPP, Cal Poly Pomona, or Cal Poly) is a public polytechnic university located in Pomona, California, United States.\"\n  Paragraph:\n    California State Polytechnic University, Pomona (CPP, Cal Poly Pomona, or Cal Poly) is a public polytechnic university located in Pomona, California, United States. It is one of two polytechnics in the California State University system."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 223,
+        "prompt_token_count": 1978,
+        "total_token_count": 2201
+      },
+      "invocation_id": "e-6b8b987e-7215-4661-ad47-18131cfae3f5",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "2cc11b64-94a9-4fee-9d51-12c5f8b0aa09",
+      "timestamp": 1796402153.130832
+    }
+  ]
+}

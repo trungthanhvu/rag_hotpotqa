@@ -1,0 +1,225 @@
+{
+  "question_id": 2,
+  "try": 1,
+  "session_id": "20d650ce-eb9b-4196-8e4d-a4f0e7133f0d",
+  "latency_s": 264.004,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_7bex519c",
+              "args": {
+                "q": "Which group of people nicknamed the US Army's regiment 'Buffalo Soldiers' in which Thomas Shaw won the Medal of Honor during the Indian Wars?",
+                "query": "Which group of people nicknamed the US Army's regiment 'Buffalo Soldiers' in which Thomas Shaw won the Medal of Honor during the Indian Wars?",
+                "keywords": "['US Army', 'regiment', 'Buffalo Soldiers', 'Thomas Shaw', 'Medal of Honor', 'Indian Wars']",
+                "offset": "0"
+              },
+              "name": "ranked_keyword_search"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 119,
+        "prompt_token_count": 1062,
+        "total_token_count": 1181
+      },
+      "invocation_id": "e-89ad6f43-36b6-4d7a-b100-19ebc74a29c8",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "204bf53b-1569-49e8-8590-11f46bb27429",
+      "timestamp": 1796401156.554658
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_7bex519c",
+              "name": "ranked_keyword_search",
+              "response": {
+                "query": "Which group of people nicknamed the US Army's regiment 'Buffalo Soldiers' in which Thomas Shaw won the Medal of Honor during the Indian Wars?",
+                "keywords": [
+                  "group",
+                  "people",
+                  "nicknamed",
+                  "army's",
+                  "regiment",
+                  "buffalo",
+                  "soldiers",
+                  "thomas",
+                  "shaw",
+                  "won"
+                ],
+                "matches": [
+                  {
+                    "path": "validation/6d/6d83e80500a5fea58697a6a76061759b9e20863e3f6f454cc1cb8c45022ee0e2.md",
+                    "title": "Thomas Shaw (Medal of Honor)",
+                    "score": 84.39585271053545,
+                    "keyword_lines": {
+                      "buffalo": [
+                        3
+                      ],
+                      "thomas": [
+                        1,
+                        3
+                      ],
+                      "shaw": [
+                        1,
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Thomas Shaw (Medal of Honor)",
+                      "Thomas Shaw (1846 – June 23, 1895) was a Buffalo Soldier in the United States Army and a recipient of America's highest military decoration – the Medal of Honor – for his actions in the Indian Wars of the western United States."
+                    ]
+                  },
+                  {
+                    "path": "validation/59/59872a4de2ac862f71ed2edc902d66a8478fecc45d193d336d8ec4a2ba5b1319.md",
+                    "title": "Buffalo Soldier",
+                    "score": 63.49739556534422,
+                    "keyword_lines": {
+                      "regiment": [
+                        3
+                      ],
+                      "buffalo": [
+                        1,
+                        3
+                      ],
+                      "soldiers": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Buffalo Soldier",
+                      "Buffalo Soldiers originally were members of the 10th Cavalry Regiment of the United States Army, formed on September 21, 1866, at Fort Leavenworth, Kansas. This nickname was given to the \"Negro Cavalry\" by the Native American tribes they fought in the Indian Wars. The term eventually became synonymous with all of the African American regiments formed in 1866:"
+                    ]
+                  },
+                  {
+                    "path": "validation/4b/4b77c62c16afb169475e330fcbe907f4213e713f0ed457ca86bb739baa3c416a.md",
+                    "title": "25th Infantry Regiment (United States)",
+                    "score": 63.042608772625066,
+                    "keyword_lines": {
+                      "regiment": [
+                        1,
+                        3
+                      ],
+                      "buffalo": [
+                        3
+                      ],
+                      "soldiers": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# 25th Infantry Regiment (United States)",
+                      "The Twenty-fifth United States Infantry Regiment was one of the racially segregated units of the United States Army known as Buffalo Soldiers. The 25th served from 1866 to 1946, seeing action in the American Indian Wars, Spanish–American War, Philippine–American War and World War II."
+                    ]
+                  },
+                  {
+                    "path": "validation/9c/9c32adaae0c06725fd6899d9e5fe30d7675acc466239d8f9cbfe88e2b7f4c0a3.md",
+                    "title": "Battle of Ambos Nogales",
+                    "score": 60.49396887461576,
+                    "keyword_lines": {
+                      "regiment": [
+                        3
+                      ],
+                      "buffalo": [
+                        3
+                      ],
+                      "soldiers": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "The Battle of Ambos Nogales (The Battle of Both Nogales), or as it is known in Mexico La batalla del 27 de agosto (The Battle of 27 August), was an engagement fought on 27 August 1918 between Mexican forces and elements of US Army troops of the 35th Infantry Regiment, who were reinforced by the Buffalo Soldiers of the 10th Cavalry Regiment, and commanded by Lt. Col. Frederick J. Herman. The American soldiers and militia forces were stationed in Nogales, Arizona, and the Mexican soldiers and armed Mexican militia were in Nogales, Sonora. This battle was notable for being a significant confrontation between US and Mexican forces during the Border War which took place in the context of the Mexican Revolution and the First World War."
+                    ]
+                  },
+                  {
+                    "path": "validation/19/19dffff46ab7151ba9f00c6c4f3e74d5baa16c90fc66e340f14ef41a897c4ba9.md",
+                    "title": "Camp Schwab",
+                    "score": 58.751796109375334,
+                    "keyword_lines": {
+                      "nicknamed": [
+                        3
+                      ],
+                      "regiment": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "Camp Schwab, nicknamed Man Camp , is a United States Marine Corps camp located in northeastern Okinawa Prefecture, Japan, that is currently home to the 4th Marine Regiment and other elements of the 28,000 American servicemen based on the island. The Camp was dedicated in 1959, in honor of Medal of Honor recipient Albert E. Schwab, who was killed in action during the Battle of Okinawa."
+                    ]
+                  }
+                ],
+                "total_matches": 12062,
+                "next_offset": 5
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-89ad6f43-36b6-4d7a-b100-19ebc74a29c8",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "a70a8999-c4cd-4fa9-9996-fa1e804d9f31",
+      "timestamp": 1796401159.9140851
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "African American regiments\n\nPassage 4 states that the term \"Buffalo Soldiers\" was given to the \"Negro Cavalry\" by the Native American tribes they fought in the Indian Wars. Passage 4 also states that the term eventually became synonymous with all of the African American regiments formed in 1866. Passage 2 states that Thomas Shaw was a Buffalo Soldier in the United States Army and a recipient of the Medal of Honor for his actions in the Indian Wars. Therefore, the group of people who nicknamed the US Army's regiment \"Buffalo Soldiers\" in which Thomas Shaw won the Medal of Honor during the Indian Wars were African American regiments. Passage 4, id: 4, path: \"validation/59/59872a4de2ac862f71ed2edc902d66a8478fecc45d193d336d8ec4a2ba5b1319.md\", title: \"Buffalo Soldier\", text: \"This nickname was given to the \"Negro Cavalry\" by the Native American tribes they fought in the Indian Wars. The term eventually became synonymous with all of the African American regiments formed in 1866:\". Passage 2, id: 2, path: \"validation/6d/6d83e80500a5fea58697a6a76061759b9e20863e3f6f454cc1cb8c45022ee0e2.md\", title: \"Thomas Shaw (Medal of Honor)\", text: \"Thomas Shaw (1846 – June 23, 1895) was a Buffalo Soldier in the United States Army and a recipient of America's highest military decoration – the Medal of Honor – for his actions in the Indian Wars of the western United States.\".\n\nSources:\n- Buffalo Soldier — validation/59/59872a4de2ac862f71ed2edc902d66a8478fecc45d193d336d8ec4a2ba5b1319.md\n  \"This nickname was given to the \"Negro Cavalry\" by the Native American tribes they fought in the Indian Wars. The term eventually became synonymous with all of the African American regiments formed in 1866:\"\n  Paragraph:\n    Buffalo Soldiers originally were members of the 10th Cavalry Regiment of the United States Army, formed on September 21, 1866, at Fort Leavenworth, Kansas. This nickname was given to the \"Negro Cavalry\" by the Native American tribes they fought in the Indian Wars. The term eventually became synonymous with all of the African American regiments formed in 1866:\n- Thomas Shaw (Medal of Honor) — validation/6d/6d83e80500a5fea58697a6a76061759b9e20863e3f6f454cc1cb8c45022ee0e2.md\n  \"Thomas Shaw (1846 – June 23, 1895) was a Buffalo Soldier in the United States Army and a recipient of America's highest military decoration – the Medal of Honor – for his actions in the Indian Wars of the western United States.\"\n  Paragraph:\n    Thomas Shaw (1846 – June 23, 1895) was a Buffalo Soldier in the United States Army and a recipient of America's highest military decoration – the Medal of Honor – for his actions in the Indian Wars of the western United States."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 29,
+        "prompt_token_count": 1835,
+        "total_token_count": 1864
+      },
+      "invocation_id": "e-89ad6f43-36b6-4d7a-b100-19ebc74a29c8",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "0e9c3f75-71db-4442-b32e-bb6688d38ef2",
+      "timestamp": 1796401338.525397
+    }
+  ]
+}

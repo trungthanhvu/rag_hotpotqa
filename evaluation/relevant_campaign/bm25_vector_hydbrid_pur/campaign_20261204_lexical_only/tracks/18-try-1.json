@@ -1,0 +1,290 @@
+{
+  "question_id": 18,
+  "try": 1,
+  "session_id": "65188fb9-ffde-487b-aaae-0ebf6578c606",
+  "latency_s": 258.164,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_c680wvzh",
+              "args": {
+                "keywords": "['Metropolitan Life Insurance Company Tower', '432 Park Avenue', 'addresses']",
+                "offset": "0",
+                "q": "Which building, the Metropolitan Life Insurance Company Tower or the 432 Park Avenue building, has two addresses?",
+                "query": "['Which building, the Metropolitan Life Insurance Company Tower or the 432 Park Avenue building, has two addresses?']"
+              },
+              "name": "ranked_keyword_search"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 92,
+        "prompt_token_count": 1037,
+        "total_token_count": 1129
+      },
+      "invocation_id": "e-d42f416e-5092-4d5c-aeed-581e91b684c5",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "ed0e12ce-99dd-4828-861c-b0f807a57ab0",
+      "timestamp": 1796402237.81313
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_c680wvzh",
+              "name": "ranked_keyword_search",
+              "response": {
+                "query": "Which building, the Metropolitan Life Insurance Company Tower or the 432 Park Avenue building, has two addresses?",
+                "keywords": [
+                  "building",
+                  "metropolitan",
+                  "life",
+                  "insurance",
+                  "company",
+                  "tower",
+                  "432",
+                  "park",
+                  "avenue",
+                  "two"
+                ],
+                "matches": [
+                  {
+                    "path": "validation/e6/e6f7ac84984efbb49626f4b1371607897969e32c28eda63e779a6e94fd2b3fb5.md",
+                    "title": "Metropolitan Life Insurance Company Tower",
+                    "score": 69.52599517382195,
+                    "keyword_lines": {
+                      "building": [
+                        3
+                      ],
+                      "metropolitan": [
+                        1,
+                        3
+                      ],
+                      "life": [
+                        1,
+                        3
+                      ],
+                      "insurance": [
+                        1,
+                        3
+                      ],
+                      "company": [
+                        1,
+                        3
+                      ],
+                      "tower": [
+                        1,
+                        3
+                      ],
+                      "park": [
+                        3
+                      ],
+                      "avenue": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Metropolitan Life Insurance Company Tower",
+                      "The Metropolitan Life Insurance Company Tower, colloquially known as the Met Life Tower, is a landmark skyscraper located on Madison Avenue near the intersection with East 23rd Street, across from Madison Square Park in Manhattan, New York City. Designed by the architectural firm of Napoleon LeBrun & Sons and built by the Hedden Construction Company, the tower is modeled after the Campanile in Venice, Italy. The hotel located in the clock tower portion of the building has the address 5 Madison Avenue, while the office building covering the rest of the block, occupied primarily by Credit Suisse, is referred to as 1 Madison Avenue."
+                    ]
+                  },
+                  {
+                    "path": "validation/07/071b1a9b4e03b94308b72e98ef7a27a25b78685ab5d56e4f8b18df5995515b15.md",
+                    "title": "New York Life Building",
+                    "score": 57.50040618989145,
+                    "keyword_lines": {
+                      "building": [
+                        1,
+                        3
+                      ],
+                      "life": [
+                        1,
+                        3
+                      ],
+                      "insurance": [
+                        3
+                      ],
+                      "company": [
+                        3
+                      ],
+                      "park": [
+                        3
+                      ],
+                      "avenue": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# New York Life Building",
+                      "The New York Life Insurance Building, New York, located at 51 Madison Avenue, Manhattan, New York City, across from Madison Square Park, is the headquarters of the New York Life Insurance Company."
+                    ]
+                  },
+                  {
+                    "path": "validation/50/50efdd0e1a6b4df9cde4d853c0770bb93107270ad29227af3b26b0e2e52c3a2e.md",
+                    "title": "John Hancock Center",
+                    "score": 56.221234009604004,
+                    "keyword_lines": {
+                      "building": [
+                        3
+                      ],
+                      "life": [
+                        3
+                      ],
+                      "insurance": [
+                        3
+                      ],
+                      "company": [
+                        3
+                      ],
+                      "tower": [
+                        3
+                      ],
+                      "432": [
+                        3
+                      ],
+                      "park": [
+                        3
+                      ],
+                      "avenue": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "The John Hancock Center is a 100-story, 1,128-foot (343.7 m) supertall skyscraper at 875 North Michigan Avenue, Chicago, Illinois, United States. It was constructed under the supervision of Skidmore, Owings and Merrill, with chief designer Bruce Graham and structural engineer Fazlur Khan. When the building topped out on May 6, 1968, it was the second tallest building in the world and the tallest outside of New York City. It is currently the fourth-tallest building in Chicago and the eighth-tallest in the United States, after One World Trade Center, the Willis Tower, 432 Park Avenue, the Trump Tower Chicago, the Empire State Building, the Bank of America Tower, and the Aon Center. When measured to the top of its antenna masts, it stands at 1500 ft . The building is home to offices and restaurants, as well as about 700 condominiums, and contains the third highest residence in the world, after the Burj Khalifa in Dubai and the Trump Tower in Chicago. The building was named for John Hancock Mutual Life Insurance Company, a developer and original tenant of the building."
+                    ]
+                  },
+                  {
+                    "path": "validation/ee/ee179d27de999d22372c3c96bc1ff29c36026519e6f6cb6beaf83be39be6b8ca.md",
+                    "title": "Metropolitan Life North Building",
+                    "score": 54.6645508801539,
+                    "keyword_lines": {
+                      "building": [
+                        1,
+                        3
+                      ],
+                      "metropolitan": [
+                        1,
+                        3
+                      ],
+                      "life": [
+                        1,
+                        3
+                      ],
+                      "tower": [
+                        3
+                      ],
+                      "park": [
+                        3
+                      ],
+                      "avenue": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Metropolitan Life North Building",
+                      "The Metropolitan Life North Building, now known as Eleven Madison, is a 30-story art deco skyscraper on Madison Square Park in Manhattan, New York City, at 11-25 Madison Avenue. The building is bordered by East 24th Street, Madison Avenue, East 25th Street and Park Avenue South, and is connected by an elevated walkway to the Met Life Tower just south of it. The North Building was built on the site of Richard Upjohn's original Madison Square Presbyterian Church. The second church, designed by Stanford White of McKim, Mead and White was built in 1906, across 24th street on land conveyed by Metropolitan Life. As part of the Metropolitan Life Home Office Complex, the North Building was added to the National Register of Historic Places on January 19, 1996."
+                    ]
+                  },
+                  {
+                    "path": "validation/c6/c6049182b2a58bb5bf8cac15cb6903060c19c0b8310a10cb6297662d7bf16b6b.md",
+                    "title": "Princess Tower",
+                    "score": 53.608873268674216,
+                    "keyword_lines": {
+                      "building": [
+                        3
+                      ],
+                      "tower": [
+                        1,
+                        3
+                      ],
+                      "432": [
+                        3
+                      ],
+                      "park": [
+                        3
+                      ],
+                      "avenue": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Princess Tower",
+                      "The Princess Tower (Arabic: برج الأميرة‎ ‎ ) is a 101 story, 413.4 m tall residential-only skyscraper located in the Marina district of Dubai, UAE. Princess Tower is currently the second tallest building in Dubai, after the Burj Khalifa, and the 24th tallest building in the world. Princess Tower was the tallest residential building in the world from 2012 to 2015, when it was overtaken by 432 Park Avenue in New York City."
+                    ]
+                  }
+                ],
+                "total_matches": 18508,
+                "next_offset": 5
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-d42f416e-5092-4d5c-aeed-581e91b684c5",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "53befb54-2a61-42e8-9066-c075b28e2116",
+      "timestamp": 1796402243.247278
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The Metropolitan Life Insurance Company Tower has two addresses.\n\nPassage 2: The hotel located in the clock tower portion of the building has the address 5 Madison Avenue, while the office building covering the rest of the block, occupied primarily by Credit Suisse, is referred to as 1 Madison Avenue. (id: 2, text: \"The hotel located in the clock tower portion of the building has the address 5 Madison Avenue, while the office building covering the rest of the block, occupied primarily by Credit Suisse, is referred to as 1 Madison Avenue.\")\n\nSources:\n- Metropolitan Life Insurance Company Tower — validation/e6/e6f7ac84984efbb49626f4b1371607897969e32c28eda63e779a6e94fd2b3fb5.md\n  \"The hotel located in the clock tower portion of the building has the address 5 Madison Avenue, while the office building covering the rest of the block, occupied primarily by Credit Suisse, is referred to as 1 Madison Avenue.\"\n  Paragraph:\n    The Metropolitan Life Insurance Company Tower, colloquially known as the Met Life Tower, is a landmark skyscraper located on Madison Avenue near the intersection with East 23rd Street, across from Madison Square Park in Manhattan, New York City. Designed by the architectural firm of Napoleon LeBrun & Sons and built by the Hedden Construction Company, the tower is modeled after the Campanile in Venice, Italy. The hotel located in the clock tower portion of the building has the address 5 Madison Avenue, while the office building covering the rest of the block, occupied primarily by Credit Suisse, is referred to as 1 Madison Avenue."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 77,
+        "prompt_token_count": 2127,
+        "total_token_count": 2204
+      },
+      "invocation_id": "e-d42f416e-5092-4d5c-aeed-581e91b684c5",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "06db2fc6-f38d-4cd8-967c-fbca368972cf",
+      "timestamp": 1796402428.2067971
+    }
+  ]
+}

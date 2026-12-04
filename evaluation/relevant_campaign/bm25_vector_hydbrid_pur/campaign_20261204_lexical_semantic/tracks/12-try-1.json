@@ -1,0 +1,263 @@
+{
+  "question_id": 12,
+  "try": 1,
+  "session_id": "315c195f-0d46-4d47-8f2e-94b669f49bd0",
+  "latency_s": 275.812,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_a92utmf1",
+              "args": {
+                "q": "None",
+                "query": "The Simpson's episode featuring the 'Itchy & Scratchy & Poochie' show satirized the world of television production just as the episode featuring the 'Itchy & Scratchy & Marge' satirized what type of issue?",
+                "keywords": "['Simpson's', 'Itchy & Scratchy & Poochie', 'Itchy & Scratchy & Marge']",
+                "offset": "None"
+              },
+              "name": "ranked_keyword_search"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 111,
+        "prompt_token_count": 1309,
+        "total_token_count": 1420
+      },
+      "invocation_id": "e-53e99660-6e52-46b2-abf3-58483ff75821",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "83c2e1d5-df54-4893-b988-c8d7d88f2ac8",
+      "timestamp": 1796403496.655445
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_a92utmf1",
+              "name": "ranked_keyword_search",
+              "response": {
+                "query": "The Simpson's episode featuring the 'Itchy & Scratchy & Poochie' show satirized the world of television production just as the episode featuring the 'Itchy",
+                "keywords": [
+                  "simpson's",
+                  "episode",
+                  "featuring",
+                  "itchy",
+                  "scratchy",
+                  "poochie",
+                  "show",
+                  "satirized",
+                  "world",
+                  "television"
+                ],
+                "matches": [
+                  {
+                    "path": "validation/5f/5fa910e7b32c8cadb8a5367ae6f4b3950445a77b77cbceb780c60b62ea2901c1.md",
+                    "title": "The Itchy &amp; Scratchy &amp; Poochie Show",
+                    "score": 117.65413846883612,
+                    "keyword_lines": {
+                      "episode": [
+                        3
+                      ],
+                      "itchy": [
+                        1,
+                        3
+                      ],
+                      "scratchy": [
+                        1,
+                        3
+                      ],
+                      "poochie": [
+                        1,
+                        3
+                      ],
+                      "show": [
+                        1,
+                        3
+                      ],
+                      "world": [
+                        3
+                      ],
+                      "television": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# The Itchy &amp; Scratchy &amp; Poochie Show",
+                      "\"The Itchy & Scratchy & Poochie Show\" is the fourteenth episode in the eighth season of the American animated television series \"The Simpsons\". It originally aired on the Fox network in the United States on February 9, 1997. In the episode, \"The Itchy & Scratchy Show\" attempts to regain viewers by introducing a new character named Poochie, whose voice is provided by Homer. The episode is largely self-referential and satirizes the world of television production, fans of \"The Simpsons\", and the series itself. It was written by David X. Cohen and directed by Steven Dean Moore. Alex Rocco is a credited guest voice as Roger Meyers, Jr. for the third and final time (having previously provided the character's voice in \"Itchy & Scratchy & Marge\" and \"The Day the Violence Died\"); Phil Hartman also guest stars as Troy McClure. Poochie would become a minor recurring character and Comic Book Guy's catchphrase, \"Worst episode ever\", is introduced in this episode. With \"The Itchy & Scratchy & Poochie Show\", the show's 167th episode, \"The Simpsons\" surpassed \"The Flintstones\" in the number of episodes produced for a prime-time animated series."
+                    ]
+                  },
+                  {
+                    "path": "validation/b7/b7facb8e07c8f78ae5de2b0b6145975e00a28e075c3a4431af31ffd353218b5c.md",
+                    "title": "The Itchy &amp; Scratchy Show",
+                    "score": 93.89517688435666,
+                    "keyword_lines": {
+                      "episode": [
+                        3
+                      ],
+                      "itchy": [
+                        1,
+                        3
+                      ],
+                      "scratchy": [
+                        1,
+                        3
+                      ],
+                      "show": [
+                        1,
+                        3
+                      ],
+                      "television": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# The Itchy &amp; Scratchy Show",
+                      "The Itchy & Scratchy Show (often shortened as Itchy & Scratchy) is a running gag and fictional animated television series featured in the American animated television series \"The Simpsons\". It usually appears as a part of \"The Krusty the Clown Show\", watched regularly by Bart Simpson and Lisa Simpson. Itself an animated cartoon, \"The Itchy & Scratchy Show\" depicts a sadistic anthropomorphic blue mouse, Itchy (voiced by Dan Castellaneta), who repeatedly maims and kills an anthropomorphic, hapless threadbare black cat, Scratchy (voiced by Harry Shearer). The cartoon first appeared in \"The Tracey Ullman Show\" short \"The Bart Simpson Show\", which originally aired November 20, 1988. The cartoon's first appearance in \"The Simpsons\" was in the 1990 episode \"There's No Disgrace Like Home\". Typically presented as 15-to-60-second-long cartoons, the show is filled with gratuitous violence. \"The Simpsons\" also occasionally features characters who are involved with the production of \"The Itchy & Scratchy Show\", including Roger Meyers Jr. (voiced by Alex Rocco, and, later, Hank Azaria), who runs the studio and produces the show."
+                    ]
+                  },
+                  {
+                    "path": "validation/97/972f0de603f796c7f128bd875bd54d3c2c4ee55bcfb047faecebf6cdbda1bdc4.md",
+                    "title": "Itchy &amp; Scratchy &amp; Marge",
+                    "score": 90.41601224821565,
+                    "keyword_lines": {
+                      "episode": [
+                        3
+                      ],
+                      "itchy": [
+                        1,
+                        3
+                      ],
+                      "scratchy": [
+                        1,
+                        3
+                      ],
+                      "show": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Itchy &amp; Scratchy &amp; Marge",
+                      "\"Itchy & Scratchy & Marge\" is the ninth episode of \"The Simpsons\"<nowiki>'</nowiki> second season. It first aired on the Fox network in the United States on December 20, 1990. In the episode, which is a satire of censorship issues, Maggie attacks Homer with a mallet and Marge blames \"The Itchy & Scratchy Show\" for Maggie's actions. It was written by John Swartzwelder and was the first episode to be directed by Jim Reardon. Alex Rocco makes his first of three guest appearances as Roger Meyers, Jr."
+                    ]
+                  },
+                  {
+                    "path": "validation/63/63f543dc2077f579835a8c643c62d9e62eb37ef8474bad8871803ede67faadee.md",
+                    "title": "The Itchy &amp; Scratchy Game",
+                    "score": 86.7642364389163,
+                    "keyword_lines": {
+                      "itchy": [
+                        1,
+                        3
+                      ],
+                      "scratchy": [
+                        1,
+                        3
+                      ],
+                      "show": [
+                        3
+                      ],
+                      "television": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# The Itchy &amp; Scratchy Game",
+                      "The Itchy & Scratchy Game is a platform video game that was released for the Super NES, and Game Gear. It stars the mouse and cat Itchy and Scratchy from the American animated television series \"The Simpsons\", and features the classic gory violence from the show. The main character is Itchy, who has to fight Scratchy. Reception of the game has been generally negative."
+                    ]
+                  },
+                  {
+                    "path": "validation/0c/0c754b3a20578e32c5ab64a85c4dc62f012219a584c74d2ed2902eb275f84101.md",
+                    "title": "Itchy &amp; Scratchy Land",
+                    "score": 86.41747494965134,
+                    "keyword_lines": {
+                      "episode": [
+                        3
+                      ],
+                      "itchy": [
+                        1,
+                        3
+                      ],
+                      "scratchy": [
+                        1,
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Itchy &amp; Scratchy Land",
+                      "\"Itchy & Scratchy Land\" is the fourth episode of \"The Simpsons\"<nowiki>'</nowiki> sixth season. It first aired on the Fox network in the United States on October 2, 1994. Wanting a perfect family vacation, the Simpson family visits Itchy & Scratchy Land. It was written by John Swartzwelder and directed by Wes Archer."
+                    ]
+                  }
+                ],
+                "total_matches": 14443,
+                "next_offset": 5
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-53e99660-6e52-46b2-abf3-58483ff75821",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "0e3f908a-7673-43b5-94aa-533e2625d616",
+      "timestamp": 1796403506.9083772
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "societal censorship\n\nThe evidence is sufficient. Passage 6 (id: 6) states that the episode \"Itchy & Scratchy & Marge\" is a satire of censorship issues. Passage 6 (id: 6) is titled \"Itchy & Scratchy & Marge\" and has the text: \"\"Itchy & Scratchy & Marge\" is the ninth episode of \"The Simpsons\"<nowiki>'</nowiki> second season. It first aired on the Fox network in the United States on December 20, 1990. In the episode, which is a satire of censorship issues, Maggie attacks Homer with a mallet and Marge blames \"The Itchy & Scratchy Show\" for Maggie's actions.\" (id: 6, quote: \"In the episode, which is a satire of censorship issues\")\n\nSources:\n- Itchy &amp; Scratchy &amp; Marge — validation/97/972f0de603f796c7f128bd875bd54d3c2c4ee55bcfb047faecebf6cdbda1bdc4.md\n  \"In the episode, which is a satire of censorship issues\"\n  Paragraph:\n    \"Itchy & Scratchy & Marge\" is the ninth episode of \"The Simpsons\"<nowiki>'</nowiki> second season. It first aired on the Fox network in the United States on December 20, 1990. In the episode, which is a satire of censorship issues, Maggie attacks Homer with a mallet and Marge blames \"The Itchy & Scratchy Show\" for Maggie's actions. It was written by John Swartzwelder and was the first episode to be directed by Jim Reardon. Alex Rocco makes his first of three guest appearances as Roger Meyers, Jr."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 109,
+        "prompt_token_count": 2503,
+        "total_token_count": 2612
+      },
+      "invocation_id": "e-53e99660-6e52-46b2-abf3-58483ff75821",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "a2422328-f4b0-49b8-aa14-4c3e2cbe4762",
+      "timestamp": 1796403694.43252
+    }
+  ]
+}

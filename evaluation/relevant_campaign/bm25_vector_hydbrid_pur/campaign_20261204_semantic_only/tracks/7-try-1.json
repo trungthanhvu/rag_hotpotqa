@@ -1,0 +1,164 @@
+{
+  "question_id": 7,
+  "try": 1,
+  "session_id": "1724c1e9-64f3-4054-b911-1d0c9e3feae1",
+  "latency_s": 171.11,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_y70pw5xo",
+              "args": {
+                "query": "Both Bishop Carroll Catholic High School and Kapaun Mt. Carmel Catholic High School are located in which city in Kansas?",
+                "top_k": "5"
+              },
+              "name": "semantic_search"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 47,
+        "prompt_token_count": 703,
+        "total_token_count": 750
+      },
+      "invocation_id": "e-900e2d4b-6552-4b58-95f0-3975f6244b98",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "4c2618f7-34b0-4a9e-8497-bf5ab7e1b8c9",
+      "timestamp": 1796400256.43261
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_y70pw5xo",
+              "name": "semantic_search",
+              "response": {
+                "result": [
+                  {
+                    "chunk_id": "validation/85/85b79fa0ca96616595775eac69949b92c3d1b56a488d91f1bb6f451e0d6e4505.md#p1-c1",
+                    "text": "Bishop Carroll Catholic High School\n\nBishop Carroll Catholic High School is a private high school located in Wichita, Kansas, United States. Along with Kapaun Mt. Carmel Catholic High School, it is one of two Catholic high schools in the city, part of the Roman Catholic Diocese of Wichita.",
+                    "metadata": {
+                      "source": "validation/85/85b79fa0ca96616595775eac69949b92c3d1b56a488d91f1bb6f451e0d6e4505.md",
+                      "title": "Bishop Carroll Catholic High School",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.7284464240074158
+                  },
+                  {
+                    "chunk_id": "validation/8c/8c4027e6cacacee4688fcabdb46ab84ecbd37d110c396982b6239abefd3541ef.md#p1-c1",
+                    "text": "Kapaun Mt. Carmel Catholic High School\n\nKapaun Mt. Carmel Catholic High School, sometimes called Kapaun, is a private, four year, co-educational, secondary school operated by the Roman Catholic Diocese of Wichita. It is located in the east side of Wichita, Kansas. The school colors are blue and white. The average annual enrollment is approximately 850 students.",
+                    "metadata": {
+                      "source": "validation/8c/8c4027e6cacacee4688fcabdb46ab84ecbd37d110c396982b6239abefd3541ef.md",
+                      "title": "Kapaun Mt. Carmel Catholic High School",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.6289291977882385
+                  },
+                  {
+                    "chunk_id": "validation/2a/2a22f80ee9870e5cfca857262b1256b7d7c1baef0e49c787e91604659953af43.md#p1-c1",
+                    "text": "Carmel High School (Mundelein, Illinois)\n\nCarmel Catholic High School is a co-educational, college preparatory, Catholic high school run jointly by the priests and brothers of the Order of Carmelites and the Sisters of Charity of the Blessed Virgin Mary. Located in Mundelein, Illinois, Carmel serves all of Lake County, as well as some of the surrounding counties, and southern Wisconsin. An institution of the Roman Catholic Archdiocese of Chicago, Carmel Catholic is one of three Carmelite-run high schools in the Chicago area, the others being Joliet Catholic High School and Mount Carmel High School.",
+                    "metadata": {
+                      "source": "validation/2a/2a22f80ee9870e5cfca857262b1256b7d7c1baef0e49c787e91604659953af43.md",
+                      "title": "Carmel High School (Mundelein, Illinois)",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.5121549963951111
+                  },
+                  {
+                    "chunk_id": "validation/f1/f1de4745d2a04e50aace9bf8aedef73ea2f7c354356eda7933e4dd002cf4dac3.md#p1-c1",
+                    "text": "Maur Hill–Mount Academy\n\nMaur Hill–Mount Academy(MH-MA) is a coed Catholic, college prep, boarding high school in Atchison, Kansas. It is located in the Roman Catholic Archdiocese of Kansas City in Kansas and sponsored by the St. Benedict's Abbey (monastery) and Mount St. Scholastica (convent) in Atchison, KS. The school became Maur Hill–Mount Academy with the merger of the two long established schools. Maur Hill Prep School (1919) was an all-boys school and Mount St. Scholastica Academy (1863), an all-girls school.",
+                    "metadata": {
+                      "source": "validation/f1/f1de4745d2a04e50aace9bf8aedef73ea2f7c354356eda7933e4dd002cf4dac3.md",
+                      "title": "Maur Hill–Mount Academy",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.48587191104888916
+                  },
+                  {
+                    "chunk_id": "validation/aa/aa70acb9acc50c063909adaf8c00754c028fb23d09d3ad5dbba8da8bb1151f2f.md#p1-c1",
+                    "text": "Carroll County, New Hampshire\n\nCarroll County is a county located in the state of New Hampshire, in the United States. As of the 2010 census, the population was 47,818, making it the third-least populous county in New Hampshire. Its county seat is Ossipee. The county was created in 1840 and organized at Ossipee from towns removed from Strafford County. It was named in honor of Charles Carroll of Carrollton, who had died in 1832, the last surviving signer of the United States Declaration of Independence.",
+                    "metadata": {
+                      "source": "validation/aa/aa70acb9acc50c063909adaf8c00754c028fb23d09d3ad5dbba8da8bb1151f2f.md",
+                      "title": "Carroll County, New Hampshire",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.4583032429218292
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-900e2d4b-6552-4b58-95f0-3975f6244b98",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "b73e4826-8377-4460-bde7-e515b889f6cb",
+      "timestamp": 1796400256.592612
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Wichita\n\nThe passages provide evidence that both Bishop Carroll Catholic High School and Kapaun Mt. Carmel Catholic High School are located in Wichita, Kansas. Passage 1 states that Bishop Carroll Catholic High School is located in Wichita, Kansas (id: 1,\n\nSources:\n- Bishop Carroll Catholic High School — validation/85/85b79fa0ca96616595775eac69949b92c3d1b56a488d91f1bb6f451e0d6e4505.md\n  \"Bishop Carroll Catholic High School is a private high school located in Wichita, Kansas, United States.\"\n  Paragraph:\n    Bishop Carroll Catholic High School\n    \n    Bishop Carroll Catholic High School is a private high school located in Wichita, Kansas, United States. Along with Kapaun Mt. Carmel Catholic High School, it is one of two Catholic high schools in the city, part of the Roman Catholic Diocese of Wichita."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 31,
+        "prompt_token_count": 1716,
+        "total_token_count": 1747
+      },
+      "invocation_id": "e-900e2d4b-6552-4b58-95f0-3975f6244b98",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "f8bdddbf-f201-4d92-b57a-6a441b124cde",
+      "timestamp": 1796400383.094611
+    }
+  ]
+}

@@ -4,5 +4,7 @@ __pycache__/
 *.py[cod]
 .DS_Store
 data/
+#evaluation/archived_campaign/*
 evaluation/campaign/*
+#evaluation/relevant_campaign/*
 !evaluation/campaign/.gitkeep

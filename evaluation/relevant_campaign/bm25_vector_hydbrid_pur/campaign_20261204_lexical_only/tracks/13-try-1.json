@@ -1,0 +1,295 @@
+{
+  "question_id": 13,
+  "try": 1,
+  "session_id": "755b0c81-4ea5-4251-974a-b8cd39074ef3",
+  "latency_s": 286.839,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_pbz8cq03",
+              "args": {
+                "keywords": "['Ashland, New Hampshire', 'Plymouth Regional High School', 'Scribner-Fellows State Forest']",
+                "offset": "0",
+                "q": "Is Ashland, New Hampshire or Plymouth Regional High School located near the Scribner-Fellows State Forest?",
+                "query": "['Ashland, New Hampshire', 'Plymouth Regional High School', 'Scribner-Fellows State Forest']"
+              },
+              "name": "ranked_keyword_search"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 107,
+        "prompt_token_count": 1039,
+        "total_token_count": 1146
+      },
+      "invocation_id": "e-590389c1-24ab-4e4b-a72e-0575ca566aa6",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "4740128c-d065-4eec-9438-66d12cc6a4a3",
+      "timestamp": 1796401955.283911
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_pbz8cq03",
+              "name": "ranked_keyword_search",
+              "response": {
+                "query": "Ashland, New Hampshire Plymouth Regional High School Scribner-Fellows State Forest",
+                "keywords": [
+                  "ashland",
+                  "new",
+                  "hampshire",
+                  "plymouth",
+                  "regional",
+                  "high",
+                  "school",
+                  "scribner-fellows",
+                  "state",
+                  "forest"
+                ],
+                "matches": [
+                  {
+                    "path": "validation/96/96199fa3973a6c3f12f2283a9f97aaf71cdda9215b3ae97f501dd74db63c5323.md",
+                    "title": "Ashland, New Hampshire",
+                    "score": 55.62227749991988,
+                    "keyword_lines": {
+                      "ashland": [
+                        1,
+                        3
+                      ],
+                      "new": [
+                        1,
+                        3
+                      ],
+                      "hampshire": [
+                        1,
+                        3
+                      ],
+                      "scribner-fellows": [
+                        3
+                      ],
+                      "state": [
+                        3
+                      ],
+                      "forest": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Ashland, New Hampshire",
+                      "Ashland is a town in Grafton County, New Hampshire, United States. The population was 2,076 at the 2010 census. Located near the geographical center of the state, Ashland is home to Scribner-Fellows State Forest."
+                    ]
+                  },
+                  {
+                    "path": "validation/07/07050cb2840d3d4ee870932b7afdcbf577bec0095c9ecba52138e6898bab6121.md",
+                    "title": "Plymouth Regional High School (New Hampshire)",
+                    "score": 53.3280275383468,
+                    "keyword_lines": {
+                      "ashland": [
+                        3
+                      ],
+                      "new": [
+                        1,
+                        3
+                      ],
+                      "hampshire": [
+                        1,
+                        3
+                      ],
+                      "plymouth": [
+                        1,
+                        3
+                      ],
+                      "regional": [
+                        1,
+                        3
+                      ],
+                      "high": [
+                        1,
+                        3
+                      ],
+                      "school": [
+                        1,
+                        3
+                      ],
+                      "state": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Plymouth Regional High School (New Hampshire)",
+                      "Plymouth Regional High School (PRHS) is a public secondary school in Plymouth, New Hampshire, United States. Surrounding towns that attend PRHS are Ashland, Holderness, Campton, Rumney, Wentworth, Warren, Ellsworth, Waterville Valley and Thornton. Bruce Parsons is the current principal. The facility, opened in 1970, is located on Old Ward Bridge Road in Plymouth. It also housed Plymouth Elementary School until 1990. Plymouth Regional was known as Plymouth Area High School until 1991. The school colors are navy blue and white."
+                    ]
+                  },
+                  {
+                    "path": "validation/21/215124837eb7b596051e8f28b735488f860dc32b394f7806f7e0f5cb59b8ecfd.md",
+                    "title": "Plymouth, New Hampshire",
+                    "score": 42.88922721269332,
+                    "keyword_lines": {
+                      "new": [
+                        1,
+                        3
+                      ],
+                      "hampshire": [
+                        1,
+                        3
+                      ],
+                      "plymouth": [
+                        1,
+                        3
+                      ],
+                      "regional": [
+                        3
+                      ],
+                      "high": [
+                        3
+                      ],
+                      "school": [
+                        3
+                      ],
+                      "state": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Plymouth, New Hampshire",
+                      "Plymouth is a town in Grafton County, New Hampshire, United States, in the White Mountains Region. Plymouth is located at the convergence of the Pemigewasset and Baker rivers. The population was 6,990 at the 2010 census. The town is home to Plymouth State University, Speare Memorial Hospital, and Plymouth Regional High School."
+                    ]
+                  },
+                  {
+                    "path": "validation/d8/d82a8ecdfea257a523df13f5d3cb87de14c4e8c557466fcd315e2680118b9942.md",
+                    "title": "Timberlane Regional High School",
+                    "score": 33.35395091699743,
+                    "keyword_lines": {
+                      "new": [
+                        3
+                      ],
+                      "hampshire": [
+                        3
+                      ],
+                      "regional": [
+                        1,
+                        3
+                      ],
+                      "high": [
+                        1,
+                        3
+                      ],
+                      "school": [
+                        1,
+                        3
+                      ],
+                      "state": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Timberlane Regional High School",
+                      "Timberlane Regional High School is located in Plaistow, New Hampshire, and serves as a regional high school for the towns of Atkinson, Danville, Plaistow, and Sandown, New Hampshire. The school was built in 1966 and is a part of the Timberlane Regional School District. Timberlane Regional High School is a co-educational school for grades 9-12. The school has won the 1996, 1997 and 2014 Excellence In Education Award. As of 2005, the school has approximately 1,400 students on roll. The school mascot is the owl. The school is regionally accredited for its award-winning wrestling team, which holds 23 NH State Wrestling Champions titles, as of 2015."
+                    ]
+                  },
+                  {
+                    "path": "validation/db/dbdd9a1068782c50749d841643cb7cc4577ea514f9d610a6cd9865d235ca1a08.md",
+                    "title": "Kearsarge Regional High School",
+                    "score": 33.16731644972454,
+                    "keyword_lines": {
+                      "new": [
+                        3
+                      ],
+                      "hampshire": [
+                        3
+                      ],
+                      "regional": [
+                        1,
+                        3
+                      ],
+                      "high": [
+                        1,
+                        3
+                      ],
+                      "school": [
+                        1,
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Kearsarge Regional High School",
+                      "Kearsarge Regional High School is a high school located in North Sutton, New Hampshire, serving the Kearsarge Regional School District. Kearsarge Regional High School serves students from the towns of Sutton, New London, Wilmot, Newbury, Springfield, Warner and Bradford."
+                    ]
+                  }
+                ],
+                "total_matches": 24712,
+                "next_offset": 5
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-590389c1-24ab-4e4b-a72e-0575ca566aa6",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "7460b028-e52f-452d-abe4-e602a45687ac",
+      "timestamp": 1796401961.821037
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Sufficient\n\nPassage 2 states that Ashland is located near the geographical center of the state and is home to Scribner-Fellows State Forest. Passage 4 states that Plymouth Regional High School is located in Plymouth, New Hampshire, and lists Ashland as one of the surrounding towns that attend the school. However, it does not indicate that the school is located near the Scribner-Fellows State Forest. Therefore, the evidence is sufficient to determine that Ashland is located near the Scribner-Fellows State Forest, but insufficient to determine the location of Plymouth Regional High School in relation to the forest.\n\nSources:\n- Ashland, New Hampshire — validation/96/96199fa3973a6c3f12f2283a9f97aaf71cdda9215b3ae97f501dd74db63c5323.md\n  \"Located near the geographical center of the state, Ashland is home to Scribner-Fellows State Forest.\"\n  Paragraph:\n    Ashland is a town in Grafton County, New Hampshire, United States. The population was 2,076 at the 2010 census. Located near the geographical center of the state, Ashland is home to Scribner-Fellows State Forest."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 79,
+        "prompt_token_count": 1971,
+        "total_token_count": 2050
+      },
+      "invocation_id": "e-590389c1-24ab-4e4b-a72e-0575ca566aa6",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "94a48562-2a60-402e-bf5c-f5a427defcc3",
+      "timestamp": 1796402167.361713
+    }
+  ]
+}

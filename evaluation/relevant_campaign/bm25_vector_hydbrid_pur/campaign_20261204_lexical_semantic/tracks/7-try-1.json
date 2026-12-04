@@ -1,0 +1,276 @@
+{
+  "question_id": 7,
+  "try": 1,
+  "session_id": "30ff97a0-3b37-4652-a049-977aeb3ff9a9",
+  "latency_s": 291.44,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_mi6dojjf",
+              "args": {
+                "keywords": "['Bishop Carroll Catholic High School', 'Kapaun Mt. Carmel Catholic High School']",
+                "offset": "0",
+                "q": "Kansas",
+                "query": "['Kansas', 'Bishop Carroll Catholic High School', 'Kapaun Mt. Carmel Catholic High School']"
+              },
+              "name": "ranked_keyword_search"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 77,
+        "prompt_token_count": 1281,
+        "total_token_count": 1358
+      },
+      "invocation_id": "e-d8d05bf7-acd2-4884-b175-465848f43c51",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "79059330-295d-48a7-a508-9d478faf343e",
+      "timestamp": 1796403197.4273658
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_mi6dojjf",
+              "name": "ranked_keyword_search",
+              "response": {
+                "query": "Kansas Bishop Carroll Catholic High School Kapaun Mt. Carmel Catholic High School",
+                "keywords": [
+                  "kansas",
+                  "bishop",
+                  "carroll",
+                  "catholic",
+                  "high",
+                  "school",
+                  "kapaun",
+                  "carmel"
+                ],
+                "matches": [
+                  {
+                    "path": "validation/85/85b79fa0ca96616595775eac69949b92c3d1b56a488d91f1bb6f451e0d6e4505.md",
+                    "title": "Bishop Carroll Catholic High School",
+                    "score": 106.57000562523473,
+                    "keyword_lines": {
+                      "kansas": [
+                        3
+                      ],
+                      "bishop": [
+                        1,
+                        3
+                      ],
+                      "carroll": [
+                        1,
+                        3
+                      ],
+                      "catholic": [
+                        1,
+                        3
+                      ],
+                      "high": [
+                        1,
+                        3
+                      ],
+                      "school": [
+                        1,
+                        3
+                      ],
+                      "kapaun": [
+                        3
+                      ],
+                      "carmel": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Bishop Carroll Catholic High School",
+                      "Bishop Carroll Catholic High School is a private high school located in Wichita, Kansas, United States. Along with Kapaun Mt. Carmel Catholic High School, it is one of two Catholic high schools in the city, part of the Roman Catholic Diocese of Wichita."
+                    ]
+                  },
+                  {
+                    "path": "validation/8c/8c4027e6cacacee4688fcabdb46ab84ecbd37d110c396982b6239abefd3541ef.md",
+                    "title": "Kapaun Mt. Carmel Catholic High School",
+                    "score": 90.97422109693294,
+                    "keyword_lines": {
+                      "kansas": [
+                        3
+                      ],
+                      "catholic": [
+                        1,
+                        3
+                      ],
+                      "high": [
+                        1,
+                        3
+                      ],
+                      "school": [
+                        1,
+                        3
+                      ],
+                      "kapaun": [
+                        1,
+                        3
+                      ],
+                      "carmel": [
+                        1,
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Kapaun Mt. Carmel Catholic High School",
+                      "Kapaun Mt. Carmel Catholic High School, sometimes called Kapaun, is a private, four year, co-educational, secondary school operated by the Roman Catholic Diocese of Wichita. It is located in the east side of Wichita, Kansas. The school colors are blue and white. The average annual enrollment is approximately 850 students."
+                    ]
+                  },
+                  {
+                    "path": "validation/2a/2a22f80ee9870e5cfca857262b1256b7d7c1baef0e49c787e91604659953af43.md",
+                    "title": "Carmel High School (Mundelein, Illinois)",
+                    "score": 59.16707531986207,
+                    "keyword_lines": {
+                      "catholic": [
+                        3
+                      ],
+                      "high": [
+                        1,
+                        3
+                      ],
+                      "school": [
+                        1,
+                        3
+                      ],
+                      "carmel": [
+                        1,
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Carmel High School (Mundelein, Illinois)",
+                      "Carmel Catholic High School is a co-educational, college preparatory, Catholic high school run jointly by the priests and brothers of the Order of Carmelites and the Sisters of Charity of the Blessed Virgin Mary. Located in Mundelein, Illinois, Carmel serves all of Lake County, as well as some of the surrounding counties, and southern Wisconsin. An institution of the Roman Catholic Archdiocese of Chicago, Carmel Catholic is one of three Carmelite-run high schools in the Chicago area, the others being Joliet Catholic High School and Mount Carmel High School."
+                    ]
+                  },
+                  {
+                    "path": "validation/5b/5b873639ab56f97632c5d4b764d6abaaf8c8b75f19895bac05b6685707d77153.md",
+                    "title": "Bishop Manogue High School",
+                    "score": 57.544920226553124,
+                    "keyword_lines": {
+                      "bishop": [
+                        1,
+                        3
+                      ],
+                      "catholic": [
+                        3
+                      ],
+                      "high": [
+                        1,
+                        3
+                      ],
+                      "school": [
+                        1,
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Bishop Manogue High School",
+                      "Bishop Manogue Catholic High School is a Catholic high school in Reno, Nevada. It is the only Catholic high school in the Roman Catholic Diocese of Reno and one of only two Catholic high schools in the state of Nevada."
+                    ]
+                  },
+                  {
+                    "path": "validation/3b/3be37aa91f7d9da695d56d63e5e22bd0efd47700f9a13649c277ad76f44f44a7.md",
+                    "title": "St. Petersburg Catholic High School",
+                    "score": 54.506556385170946,
+                    "keyword_lines": {
+                      "bishop": [
+                        3
+                      ],
+                      "catholic": [
+                        1,
+                        3
+                      ],
+                      "high": [
+                        1,
+                        3
+                      ],
+                      "school": [
+                        1,
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# St. Petersburg Catholic High School",
+                      "St. Petersburg Catholic High School is a private, co-educational Roman Catholic high school in St. Petersburg, Florida. It is located in the Roman Catholic Diocese of Saint Petersburg. The campus was originally opened in February 1957 as Bishop Barry High School for boys. In 1973, Bishop Barry High School and the nearby Notre Dame Academy for girls merged to become St. Petersburg Catholic High School. (A decade earlier, St. Paul's High School for girls was merged into Notre Dame Academy.)"
+                    ]
+                  }
+                ],
+                "total_matches": 8420,
+                "next_offset": 5
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-d8d05bf7-acd2-4884-b175-465848f43c51",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "1f0a014b-1e1c-41c6-9530-58c17c7b22b8",
+      "timestamp": 1796403204.5574179
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Wichita\n\nPassage 2 states: \"Bishop Carroll Catholic High School is a private high school located in Wichita, Kansas, United States.\" (id: 2, path: \"validation/85/85b79fa0ca96616595775eac69949b92c3d1b56a488d91f1bb6f451e0d6e4505.md\") Passage 4 also states: \"Kapaun Mt. Carmel Catholic High School, sometimes called Kapaun, is a private, four year, co-educational, secondary school operated by the Roman Catholic Diocese of Wichita. It is located in the east side of Wichita, Kansas.\" (id: 4, path: \"validation/8c/8c4027e6cacacee4688fcabdb46ab84ecbd37d110c396982b6239abefd3541ef.md\") Both passages confirm that the schools are located in Wichita, Kansas.\n\nSources:\n- Bishop Carroll Catholic High School — validation/85/85b79fa0ca96616595775eac69949b92c3d1b56a488d91f1bb6f451e0d6e4505.md\n  \"Bishop Carroll Catholic High School is a private high school located in Wichita, Kansas, United States.\"\n  Paragraph:\n    Bishop Carroll Catholic High School is a private high school located in Wichita, Kansas, United States. Along with Kapaun Mt. Carmel Catholic High School, it is one of two Catholic high schools in the city, part of the Roman Catholic Diocese of Wichita.\n- Kapaun Mt. Carmel Catholic High School — validation/8c/8c4027e6cacacee4688fcabdb46ab84ecbd37d110c396982b6239abefd3541ef.md\n  \"Kapaun Mt. Carmel Catholic High School, sometimes called Kapaun, is a private, four year, co-educational, secondary school operated by the Roman Catholic Diocese of Wichita. It is located in the east side of Wichita, Kansas.\"\n  Paragraph:\n    Kapaun Mt. Carmel Catholic High School, sometimes called Kapaun, is a private, four year, co-educational, secondary school operated by the Roman Catholic Diocese of Wichita. It is located in the east side of Wichita, Kansas. The school colors are blue and white. The average annual enrollment is approximately 850 students."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 226,
+        "prompt_token_count": 1988,
+        "total_token_count": 2214
+      },
+      "invocation_id": "e-d8d05bf7-acd2-4884-b175-465848f43c51",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "0036d1c9-ea03-4267-abb3-ade08d2ee0d9",
+      "timestamp": 1796403418.62242
+    }
+  ]
+}

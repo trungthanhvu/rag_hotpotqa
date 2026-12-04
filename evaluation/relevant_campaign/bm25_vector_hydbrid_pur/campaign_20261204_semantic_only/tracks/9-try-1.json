@@ -1,0 +1,164 @@
+{
+  "question_id": 9,
+  "try": 1,
+  "session_id": "c24ca6bc-9dd2-4e8a-884c-b8261e83398b",
+  "latency_s": 206.168,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_3gjx6wyu",
+              "args": {
+                "query": "Which airport is operated by the Coos Country Airport District, Southwest Oregon Regional Airport or Lawton–Fort Sill Regional Airport?",
+                "top_k": "5"
+              },
+              "name": "semantic_search"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 48,
+        "prompt_token_count": 704,
+        "total_token_count": 752
+      },
+      "invocation_id": "e-fdf4a723-6b43-47ad-ac8b-42aa73c4363f",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "6c6c287b-0d41-4061-9f91-153cdb1f545f",
+      "timestamp": 1796400453.399394
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_3gjx6wyu",
+              "name": "semantic_search",
+              "response": {
+                "result": [
+                  {
+                    "chunk_id": "validation/62/6251270e9046b45380e72651cede3594c58d992704e451e524707c651ea3785d.md#p1-c1",
+                    "text": "Southwest Oregon Regional Airport\n\nSouthwest Oregon Regional Airport (IATA: OTH, ICAO: KOTH, FAA LID: OTH) , formerly North Bend Municipal Airport, is a public airport in North Bend, Coos County, Oregon. It is operated by the Coos County Airport District.",
+                    "metadata": {
+                      "source": "validation/62/6251270e9046b45380e72651cede3594c58d992704e451e524707c651ea3785d.md",
+                      "title": "Southwest Oregon Regional Airport",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.6529940366744995
+                  },
+                  {
+                    "chunk_id": "validation/68/6871dc3ddabf8e8803bea74f0c4687b6bce45d1904cc312076f396c340da36c1.md#p1-c1",
+                    "text": "Lawton–Fort Sill Regional Airport\n\nLawton–Fort Sill Regional Airport (IATA: LAW, ICAO: KLAW, FAA LID: LAW) is a city owned airport two miles south of Lawton, in Comanche County, Oklahoma. It is used for military aviation from nearby Fort Sill and Sheppard Air Force Base and is served by American Eagle. Allegiant Air runs occasional charters to various destinations in the western United States.",
+                    "metadata": {
+                      "source": "validation/68/6871dc3ddabf8e8803bea74f0c4687b6bce45d1904cc312076f396c340da36c1.md",
+                      "title": "Lawton–Fort Sill Regional Airport",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.6159377694129944
+                  },
+                  {
+                    "chunk_id": "validation/59/590759141163931406915fa8af7b781ec26aa5b9bef167f10fbe81e5a76b85b9.md#p1-c1",
+                    "text": "Southwest Florida International Airport\n\nSouthwest Florida International Airport (IATA: RSW, ICAO: KRSW, FAA LID: RSW) is a county-owned airport in the South Fort Myers region of unincorporated Lee County, Florida. The airport's market is Southwest Florida: Bonita Springs, Cape Coral, Captiva Island, Estero, Fort Myers, Marco Island, Naples and Sanibel Island. In 2015 passengers numbered 8,371,801. The airport is the second busiest single-runway airport in the United States after San Diego International Airport. It is a U.S. Customs and Border Protection port of entry.",
+                    "metadata": {
+                      "source": "validation/59/590759141163931406915fa8af7b781ec26aa5b9bef167f10fbe81e5a76b85b9.md",
+                      "title": "Southwest Florida International Airport",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.5365884304046631
+                  },
+                  {
+                    "chunk_id": "validation/0d/0d0738aa105d46acd386e00877313a31459152a6f3c0cfe877a15b19b4b05737.md#p1-c1",
+                    "text": "Sioux Falls Regional Airport\n\nSioux Falls Regional Airport (IATA: FSD, ICAO: KFSD, FAA LID: FSD) , also known as Joe Foss Field, is a public and military use airport owned by the Sioux Falls Regional Airport Authority and located three nautical miles (6 km) northwest of the central business district of Sioux Falls, a city in Minnehaha County, South Dakota, United States. Named in honor of aviator Joe Foss, it serves the greater Sioux Falls area, as well as communities throughout eastern South Dakota, southwestern Minnesota and northwestern Iowa.",
+                    "metadata": {
+                      "source": "validation/0d/0d0738aa105d46acd386e00877313a31459152a6f3c0cfe877a15b19b4b05737.md",
+                      "title": "Sioux Falls Regional Airport",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.5145134925842285
+                  },
+                  {
+                    "chunk_id": "validation/4d/4df9e4d6390670672add9dd0f01648fdff3b767fa73bc7b78a6be228e9764206.md#p1-c1",
+                    "text": "Fort Collins–Loveland Municipal Airport\n\nNorthern Colorado Regional Airport (IATA: FNL, ICAO: KFNL, FAA LID: FNL) is a public use airport located nine nautical miles (10 mi, 17 km) southeast of the central business district of Fort Collins and northeast of Loveland, both cities in Larimer County, Colorado, United States. It is mostly used for general aviation; scheduled passenger jet service operated by Allegiant Air nonstop to Las Vegas was discontinued in October 2012. The airport supports commercial flights non-stop to Chicago Rockford International Airport by Elite Airways.",
+                    "metadata": {
+                      "source": "validation/4d/4df9e4d6390670672add9dd0f01648fdff3b767fa73bc7b78a6be228e9764206.md",
+                      "title": "Fort Collins–Loveland Municipal Airport",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.511067271232605
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-fdf4a723-6b43-47ad-ac8b-42aa73c4363f",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "475a5372-d359-4317-84db-1ca16739208d",
+      "timestamp": 1796400453.604678
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Southwest Oregon Regional Airport\n\nThe passage with id 1 states that Southwest Oregon Regional Airport is operated by the Coos County Airport District. The passage with id 2 states that Lawton–Fort Sill Regional Airport is a city-owned airport in Oklahoma, and the passage with id 3 and id 4 and id 5 are about different airports and do not mention the Coos County Airport District. Therefore, the answer is Southwest Oregon Regional Airport.\n\nSources:\n- Southwest Oregon Regional Airport — validation/62/6251270e9046b45380e72651cede3594c58d992704e451e524707c651ea3785d.md\n  \"It is operated by the Coos County Airport District.\"\n  Paragraph:\n    Southwest Oregon Regional Airport\n    \n    Southwest Oregon Regional Airport (IATA: OTH, ICAO: KOTH, FAA LID: OTH) , formerly North Bend Municipal Airport, is a public airport in North Bend, Coos County, Oregon. It is operated by the Coos County Airport District."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 18,
+        "prompt_token_count": 1719,
+        "total_token_count": 1737
+      },
+      "invocation_id": "e-fdf4a723-6b43-47ad-ac8b-42aa73c4363f",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "79c093aa-723f-4f3d-8cd6-25010735108f",
+      "timestamp": 1796400589.264344
+    }
+  ]
+}

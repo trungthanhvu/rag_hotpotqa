@@ -1,0 +1,1110 @@
+version: 1
+judged_at: '2026-12-04T17:34:27.004330+00:00'
+judge_model: ollama_chat/llama3.1:8b
+campaign: /Users/thavu4/Library/CloudStorage/OneDrive-PublicisGroupe/Bureau/V_Data/IA_PROJECTS/rag_hotpotqa/evaluation/campaign/campaign_20261204_semantic_only
+reference_file: /Users/thavu4/Library/CloudStorage/OneDrive-PublicisGroupe/Bureau/V_Data/IA_PROJECTS/rag_hotpotqa/data/reference/golden_qa20_ter.yaml
+summary:
+  questions: 20
+  judged: 20
+  criteria:
+  - faithfulness
+  - correctness
+  - relevance
+  - completeness
+  - citation_grounding
+  average_scores:
+    faithfulness: 4.9
+    correctness: 4.25
+    relevance: 5.0
+    completeness: 4.7
+    citation_grounding: 5.0
+  low_scores:
+    faithfulness: 0
+    correctness: 3
+    relevance: 0
+    completeness: 2
+    citation_grounding: 0
+  low_overall_count: 2
+results:
+- question_id: 1
+  try: 1
+  status: completed
+  question: WHAT WAS THE NAME OF THE BOOK MADE INTO THE 2015 SOUTH KOREAN CRIME THRILLER,
+    THE DEAL, DIRECTED BY SON YONG-HO AND FEATURING SOUTH KOREAN ACTOR PARK SUNG-WOONG
+    (BORN JANUARY 9, 1973) AS A SERIAL KILLER?
+  reference_answer: '"Murder Request"'
+  answer: "The Deal\n\nThe evidence is sufficient to answer the question. Passage\
+    \ 1 states that the 2015 South Korean crime thriller film directed by Son Yong-ho\
+    \ is called \"The Deal\". Passage 2 confirms this, stating that Park Sung-woong\
+    \ played a serial killer in \"The Deal\" (2015). Therefore, the name of the book\
+    \ made into the 2015 South Korean crime thriller, The Deal, is indeed \"The Deal\"\
+    . Passage 1: id 1, text: \"The Deal (2015 film)\". Passage 2: id 2, text: \"a\
+    \ serial killer in \"The Deal\" (2015)\".\n\nSources:\n- The Deal (2015 film)\
+    \ — validation/69/6953ebc9b6d182c78121889f60409dbd4a2479c0583d72972f07e0bed2e4bfa3.md\n\
+    \  \"The Deal (2015 film)\"\n  Paragraph:\n    The Deal (2015 film)\n    \n  \
+    \  The Deal (; lit. \"Murder Request\") is a 2015 South Korean crime thriller\
+    \ film directed by Son Yong-ho."
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 5
+      relevance: 5
+      completeness: 5
+      citation_grounding: 5
+    overall: 5
+    verdict: Correct and accurate answer with proper citation and evidence support.
+    strengths:
+    - Answer is supported by provided evidence and does not invent facts.
+    - Answer matches the reference answer factually.
+    - Answer directly addresses the question.
+    - Answer covers required detail without critical omissions.
+    - Cited provenance in the answer supports key claims.
+    weaknesses:
+    - None
+    justification: The answer is accurate, relevant, and complete. The evidence provided
+      supports the answer, and the citation is proper.
+- question_id: 2
+  try: 1
+  status: completed
+  question: WHICH GROUP OF PEOPLE NICKNAMED THE US ARMYS REGIMENT "BUFFALO SOLDIERS"
+    IN WHICH THOMAS SHAW WON THE MEDAL OF HONOR DURING THE INDIAN WARS?
+  reference_answer: Native American tribes
+  answer: "The African American regiments formed in 1866.\n\nPassage 2 states that\
+    \ the term \"Buffalo Soldiers\" was given to the \"Negro Cavalry\" by the Native\
+    \ American tribes they fought in the Indian Wars. Passage 2 also states that the\
+    \ term eventually became synonymous with all of the African American regiments\
+    \ formed in 1866. Therefore, the evidence is sufficient to conclude that the African\
+    \ American regiments formed in 1866 were nicknamed \"Buffalo Soldiers\". Passage\
+    \ 1 also supports this conclusion, stating that Thomas Shaw was a Buffalo Soldier\
+    \ in the United States Army and a recipient of the Medal of Honor for his actions\
+    \ in the Indian Wars. Passage 4 also mentions the \"Buffalo Soldiers Division\"\
+    \ divisional nickname, which was inherited from the 367th Infantry, one of the\
+    \ first units of the division organized. However, this passage does not specifically\
+    \ mention the African American regiments formed in 1866, but it does confirm that\
+    \ the term \"Buffalo Soldiers\" was used to refer to African American soldiers\
+    \ in the 19th century. Passage 3 and Passage 5 do not provide any relevant information\
+    \ about the nickname \"Buffalo Soldiers\". Therefore, the evidence is sufficient\
+    \ to conclude that the African American regiments formed in 1866 were nicknamed\
+    \ \"Buffalo Soldiers\".\n\nSources:\n- Buffalo Soldier — validation/59/59872a4de2ac862f71ed2edc902d66a8478fecc45d193d336d8ec4a2ba5b1319.md\n\
+    \  \"This nickname was given to the \"Negro Cavalry\" by the Native American tribes\
+    \ they fought in the Indian Wars. The term eventually became synonymous with all\
+    \ of the African American regiments formed in 1866:\"\n  Paragraph:\n    Buffalo\
+    \ Soldier\n    \n    Buffalo Soldiers originally were members of the 10th Cavalry\
+    \ Regiment of the United States Army, formed on September 21, 1866, at Fort Leavenworth,\
+    \ Kansas. This nickname was given to the \"Negro Cavalry\" by the Native American\
+    \ tribes they fought in the Indian Wars. The term eventually became synonymous\
+    \ with all of the African American regiments formed in 1866:\n- Thomas Shaw (Medal\
+    \ of Honor) — validation/6d/6d83e80500a5fea58697a6a76061759b9e20863e3f6f454cc1cb8c45022ee0e2.md\n\
+    \  \"Thomas Shaw (1846 – June 23, 1895) was a Buffalo Soldier in the United States\
+    \ Army and a recipient of America's highest military decoration – the Medal of\
+    \ Honor – for his actions in the Indian Wars of the western United States.\"\n\
+    \  Paragraph:\n    Thomas Shaw (Medal of Honor)\n    \n    Thomas Shaw (1846 –\
+    \ June 23, 1895) was a Buffalo Soldier in the United States Army and a recipient\
+    \ of America's highest military decoration – the Medal of Honor – for his actions\
+    \ in the Indian Wars of the western United States.\n- 92nd Infantry Division (United\
+    \ States) — validation/0b/0b6c7a2419aa396eb2289b115933fae04163e5889169a3d9016b6f429d0af16a.md\n\
+    \  \"The \"Buffalo Soldiers Division\" divisional nickname was inherited from\
+    \ the 367th Infantry, one of the first units of the division organized.\"\n  Paragraph:\n\
+    \    92nd Infantry Division (United States)\n    \n    The 92nd Infantry Division\
+    \ (92nd Division, WWI) was a segregated infantry division of the United States\
+    \ Army that served in both World War I and World War II. The division was organized\
+    \ in October 1917, after the U.S. entry in World War I, at Camp Funston, Kansas,\
+    \ with African American soldiers from all states. In 1918, before leaving for\
+    \ France, the American buffalo was selected as the divisional insignia due to\
+    \ the \"Buffalo Soldiers\" nickname, given to African American cavalrymen by Native\
+    \ Americans in the 19th century. The \"Buffalo Soldiers Division\" divisional\
+    \ nickname was inherited from the 367th Infantry, one of the first units of the\
+    \ division organized."
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 5
+      relevance: 5
+      completeness: 5
+      citation_grounding: 5
+    overall: 5
+    verdict: Correct
+    strengths:
+    - The answer is supported by multiple sources, including the original source of
+      the nickname "Buffalo Soldiers".
+    - The answer accurately describes the origin of the nickname "Buffalo Soldiers"
+      and its association with African American regiments formed in 1866.
+    - The answer provides relevant information about Thomas Shaw, a Buffalo Soldier
+      who won the Medal of Honor during the Indian Wars.
+    weaknesses:
+    - None
+    justification: The answer is supported by multiple sources, including the original
+      source of the nickname "Buffalo Soldiers". The answer accurately describes the
+      origin of the nickname "Buffalo Soldiers" and its association with African American
+      regiments formed in 1866. The answer provides relevant information about Thomas
+      Shaw, a Buffalo Soldier who won the Medal of Honor during the Indian Wars.
+- question_id: 3
+  try: 1
+  status: completed
+  question: The 1990–91 UNLV Runnin' Rebels basketball team coached by Jerry Tarkanian
+    lost in the semifinals of the 1991 NCAA tournament to which team?
+  reference_answer: Duke
+  answer: "Duke\n\nThe passage from id 1 states that the 1990–91 UNLV Runnin' Rebels\
+    \ basketball team lost in the national semifinal to eventual champions Duke (id\
+    \ 1,\n\nSources:\n- 1990–91 UNLV Runnin' Rebels basketball team — validation/0d/0d479c6cac2e177925b4e7c42a568593197e0968b6d2874b32fc603d224ce4fb.md\n\
+    \  \"lost in the national semifinal to eventual champions Duke\"\n  Paragraph:\n\
+    \    1990–91 UNLV Runnin' Rebels basketball team\n    \n    The 1990–91 UNLV Runnin'\
+    \ Rebels basketball team represented the University of Nevada, Las Vegas in NCAA\
+    \ Division I men's competition in the 1990–91 season. The Runnin' Rebels, coached\
+    \ by Jerry Tarkanian, entered the season as defending national champions and entered\
+    \ the 1991 NCAA tournament unbeaten, but lost in the national semifinal to eventual\
+    \ champions Duke when Anderson Hunt's desperation three in the final seconds bounced\
+    \ off the backboard and into the hands of a Duke player, Bobby Hurley. They had\
+    \ been the last team to finish the regular season unbeaten before St. Joseph's\
+    \ did it in 2004. They were the last team to enter the NCAA tournament unbeaten\
+    \ until Wichita State did it in 2014 and Kentucky in 2015."
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 5
+      relevance: 5
+      completeness: 5
+      citation_grounding: 5
+    overall: 5
+    verdict: Correct and comprehensive answer with proper citation grounding.
+    strengths:
+    - Answer is supported by provided evidence and does not invent facts.
+    - Answer matches the reference answer factually.
+    - Answer directly addresses the question.
+    - Answer covers required detail without critical omissions.
+    - Cited provenance in the answer supports key claims.
+    weaknesses:
+    - None
+    justification: The answer is a direct quote from the reference answer, and it
+      is supported by the provided evidence. The answer is also comprehensive, covering
+      all the required details without any critical omissions. The citation grounding
+      is proper, as the cited provenance supports the key claims in the answer.
+- question_id: 4
+  try: 1
+  status: completed
+  question: The 34th Pursuit Squadron of the United States Air Force was among the
+    60,000-80,000 prisoners of war who were involved the Bataan Death March during
+    what war?
+  reference_answer: World War II
+  answer: "World War II\n\nThe 34th Pursuit Squadron was involved in the Bataan Death\
+    \ March, which occurred after the three-month Battle of Bataan in the Philippines\
+    \ during World War II (Passage 1: \"The survivors fought as infantry during Battle\
+    \ of Bataan and after their surrender, were subjected to the Bataan Death March...\"\
+    ; Passage 2: \"The transfer began on April 9, 1942, after the three-month Battle\
+    \ of Bataan in the Philippines during World War II.\"). The Bataan Death March\
+    \ involved 60,000-80,000 prisoners of war, which includes the 34th Pursuit Squadron\
+    \ (Passage 2: \"The Bataan Death March (Filipino: \"Martsa ng Kamatayan sa Bataan\"\
+    ; Japanese: バターン死の行進, Hepburn: \"Batān Shi no Kōshin\") was the forcible transfer\
+    \ by the Imperial Japanese Army of 60,000–80,000 Filipino and American prisoners\
+    \ of war...\"). Therefore, the 34th Pursuit Squadron was among the prisoners of\
+    \ war involved in the Bataan Death March during World War II.\n\nSources:\n- Bataan\
+    \ Death March — validation/0b/0bf26b302d6902d1e1142df9a48d37f948849247441dd09f66d3d6b7f307d1e6.md\n\
+    \  \"The transfer began on April 9, 1942, after the three-month Battle of Bataan\
+    \ in the Philippines during World War II.\"\n  Paragraph:\n    Bataan Death March\n\
+    \    \n    The Bataan Death March (Filipino: \"Martsa ng Kamatayan sa Bataan\"\
+    ; Japanese: バターン死の行進, Hepburn: \"Batān Shi no Kōshin\") was the forcible transfer\
+    \ by the Imperial Japanese Army of 60,000–80,000 Filipino and American prisoners\
+    \ of war from Saysain Point, Bagac, Bataan and Mariveles to Camp O'Donnell, Capas,\
+    \ Tarlac, via San Fernando, Pampanga, where the prisoners were loaded onto trains.\
+    \ The transfer began on April 9, 1942, after the three-month Battle of Bataan\
+    \ in the Philippines during World War II. The total distance marched from Mariveles\
+    \ to San Fernando and from the Capas Train Station to Camp O'Donnell is variously\
+    \ reported by differing sources as between 60 and . Differing sources also report\
+    \ widely differing prisoner of war casualties prior to reaching Camp O'Donnell:\
+    \ from 5,000 to 18,000 Filipino deaths and 500 to 650 American deaths during the\
+    \ march. The march was characterized by severe physical abuse and wanton killings,\
+    \ and was later judged by an Allied military commission to be a Japanese war crime."
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 5
+      relevance: 5
+      completeness: 5
+      citation_grounding: 5
+    overall: 5
+    verdict: Pass
+    strengths:
+    - The answer is supported by multiple evidence sources, including passages from
+      the provided files.
+    - The answer accurately cites the provenance of the key claims, including the
+      sources of the facts.
+    - The answer provides a clear and detailed explanation of the Bataan Death March
+      and its context.
+    - The answer correctly identifies the war in which the 34th Pursuit Squadron was
+      involved.
+    weaknesses:
+    - None
+    justification: The answer is a comprehensive and accurate response to the question,
+      supported by multiple evidence sources and citing the provenance of the key
+      claims. The answer provides a clear and detailed explanation of the Bataan Death
+      March and its context, and correctly identifies the war in which the 34th Pursuit
+      Squadron was involved.
+- question_id: 5
+  try: 1
+  status: completed
+  question: In addition to Syosset Central, Half Hollow Hills Central, and the school
+    district that has Henry L. Grishman as its superintendent, what other school district
+    is near Hauppauge Union Free School District?
+  reference_answer: Commack School District
+  answer: "Jericho Union Free School District\n\nThe passage from id 1 states that\
+    \ Hauppauge Union Free School District is near the Jericho Union Free School District\
+    \ in Nassau County. This establishes that Jericho Union Free School District is\
+    \ near Hauppauge Union Free School District. (1: Hauppauge Union Free School District\
+    \ is a school district based in Hauppauge, New York. It is near the Commack School\
+    \ District and Half Hollow Hills Central School District, as well as the Syosset\
+    \ Central School District and Jericho Union Free School District in Nassau County.)\n\
+    \nSources:\n- Hauppauge Union Free School District — validation/ac/ac319befe5dc9bd3e4270606510d827466f2737c1a8a231f47ca77b82bc62e51.md\n\
+    \  \"It is near the Commack School District and Half Hollow Hills Central School\
+    \ District, as well as the Syosset Central School District and Jericho Union Free\
+    \ School District in Nassau County.\"\n  Paragraph:\n    Hauppauge Union Free\
+    \ School District\n    \n    Hauppauge Union Free School District is a school\
+    \ district based in Hauppauge, New York. It is near the Commack School District\
+    \ and Half Hollow Hills Central School District, as well as the Syosset Central\
+    \ School District and Jericho Union Free School District in Nassau County"
+  judge:
+    scores:
+      faithfulness: 4
+      correctness: 0
+      relevance: 5
+      completeness: 2
+      citation_grounding: 5
+    overall: 2
+    verdict: Partially Correct
+    strengths:
+    - The answer is supported by provided evidence and does not invent facts.
+    - The cited provenance in the answer supports key claims.
+    weaknesses:
+    - The answer does not match the reference answer factually.
+    - The answer does not cover required detail without critical omissions.
+    justification: The answer is partially correct because it is supported by evidence
+      and does not invent facts, but it does not match the reference answer factually
+      and does not cover required detail without critical omissions.
+- question_id: 6
+  try: 1
+  status: completed
+  question: Abraham Lincoln Neiman and his wife Carrie Marcus Neiman cofounded Neiman
+    Marcus with Carrie's brother Herbert in which American city in 1907?
+  reference_answer: Dallas
+  answer: "Dallas\n\nThe evidence is sufficient. Passage 1 states that Abraham Lincoln\
+    \ Neiman and his wife Carrie Marcus Neiman \"used to open Neiman Marcus in Dallas\
+    \ in 1907\" (id: 1, \"They married in 1905 and then moved to Atlanta, Georgia,\
+    \ with Carrie's brother Herbert Marcus and sister in law Minnie Lichtenstein Marcus\
+    \ to do sales promotion work. The Coca-Cola Company is known as their most notable\
+    \ client although at the time they weren't too enthusiastic about its future.\
+    \ Therefore, they relinquished rights to sales territories in the nascent soft\
+    \ drink concern for $25,000 which the Neiman and Marcus families used to open\
+    \ Neiman Marcus in Dallas in 1907.\"). Passage 4 also states that the Neiman and\
+    \ Marcus families \"used to found Neiman Marcus, which initially specialized in\
+    \ ready-to-wear women's finery, in Dallas in 1907\" (id: 4, \"The Neiman and Marcus\
+    \ families relinquished sales territories in the nascent soft drink concern for\
+    \ $25,000 which they used to found Neiman Marcus, which initially specialized\
+    \ in ready-to-wear women's finery, in Dallas in 1907.\").\n\nSources:\n- Abraham\
+    \ Lincoln Neiman — validation/35/353d6171a7cdeb82e003488e870d1dc5cf549d8a3399415119d64d1a4f7248ba.md\n\
+    \  \"They married in 1905 and then moved to Atlanta, Georgia, with Carrie's brother\
+    \ Herbert Marcus and sister in law Minnie Lichtenstein Marcus to do sales promotion\
+    \ work. The Coca-Cola Company is known as their most notable client although at\
+    \ the time they weren't too enthusiastic about its future. Therefore, they relinquished\
+    \ rights to sales territories in the nascent soft drink concern for $25,000 which\
+    \ the Neiman and Marcus families used to open Neiman Marcus in Dallas in 1907.\"\
+    \n  Paragraph:\n    Abraham Lincoln Neiman\n    \n    Abraham Lincoln \"Al\" Neiman\
+    \ was born on July 4, 1875, in Chicago, Illinois and raised in a Jewish orphanage\
+    \ in Cleveland, Ohio. He met his first wife Carrie Marcus Neiman in Dallas, Texas,\
+    \ while they were working at A. Harris & Company. They married in 1905 and then\
+    \ moved to Atlanta, Georgia, with Carrie's brother Herbert Marcus and sister in\
+    \ law Minnie Lichtenstein Marcus to do sales promotion work. The Coca-Cola Company\
+    \ is known as their most notable client although at the time they weren't too\
+    \ enthusiastic about its future. Therefore, they relinquished rights to sales\
+    \ territories in the nascent soft drink concern for $25,000 which the Neiman and\
+    \ Marcus families used to open Neiman Marcus in Dallas in 1907.\n- Minnie Lichtenstein\
+    \ Marcus — validation/de/de5e7f65b621d765344b4bd63cb68236d22c48689b1e5c14161d9b80cfc03cda.md\n\
+    \  \"The Neiman and Marcus families relinquished sales territories in the nascent\
+    \ soft drink concern for $25,000 which they used to found Neiman Marcus, which\
+    \ initially specialized in ready-to-wear women's finery, in Dallas in 1907.\"\n\
+    \  Paragraph:\n    Minnie Lichtenstein Marcus\n    \n    Minnie Lichtenstein was\
+    \ born in Dallas in 1882. Her father Meyer Lichtenstein had emigrated from Königsberg,\
+    \ Germany and her mother Hattie Mittenthal had come from Russia via Peoria, Illinois.\
+    \ She married Herbert Marcus in 1902 and gave birth to the first of their four\
+    \ sons, Stanley Marcus, in 1905. The Marcus family and the newly married Carrie\
+    \ Marcus Neiman and Abraham Lincoln Neiman who were her sister in law and her\
+    \ husband then moved to Atlanta, Georgia to do sales promotion work. The Coca-Cola\
+    \ Company and other clients brought in substantial income but Minnie and others\
+    \ became homesick for Dallas. The Neiman and Marcus families relinquished sales\
+    \ territories in the nascent soft drink concern for $25,000 which they used to\
+    \ found Neiman Marcus, which initially specialized in ready-to-wear women's finery,\
+    \ in Dallas in 1907."
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 5
+      relevance: 5
+      completeness: 5
+      citation_grounding: 5
+    overall: 5
+    verdict: Correct and well-supported answer
+    strengths:
+    - The answer is supported by multiple passages from the provided evidence, demonstrating
+      a high level of faithfulness.
+    - The answer matches the reference answer factually, indicating a high level of
+      correctness.
+    - The answer directly addresses the question, making it highly relevant.
+    - The answer covers all required details without any critical omissions, indicating
+      a high level of completeness.
+    - The cited provenance in the answer supports key claims, demonstrating a high
+      level of citation grounding.
+    weaknesses:
+    - None found
+    justification: The answer is well-supported by multiple passages from the provided
+      evidence, and it matches the reference answer factually. The answer directly
+      addresses the question and covers all required details without any critical
+      omissions. The cited provenance in the answer supports key claims.
+- question_id: 7
+  try: 1
+  status: completed
+  question: Both Bishop Carroll Catholic High School and Kapaun Mt. Carmel Catholic
+    High School are located in which city in Kansas?
+  reference_answer: Wichita
+  answer: "Wichita\n\nThe passages provide evidence that both Bishop Carroll Catholic\
+    \ High School and Kapaun Mt. Carmel Catholic High School are located in Wichita,\
+    \ Kansas. Passage 1 states that Bishop Carroll Catholic High School is located\
+    \ in Wichita, Kansas (id: 1,\n\nSources:\n- Bishop Carroll Catholic High School\
+    \ — validation/85/85b79fa0ca96616595775eac69949b92c3d1b56a488d91f1bb6f451e0d6e4505.md\n\
+    \  \"Bishop Carroll Catholic High School is a private high school located in Wichita,\
+    \ Kansas, United States.\"\n  Paragraph:\n    Bishop Carroll Catholic High School\n\
+    \    \n    Bishop Carroll Catholic High School is a private high school located\
+    \ in Wichita, Kansas, United States. Along with Kapaun Mt. Carmel Catholic High\
+    \ School, it is one of two Catholic high schools in the city, part of the Roman\
+    \ Catholic Diocese of Wichita."
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 5
+      relevance: 5
+      completeness: 5
+      citation_grounding: 5
+    overall: 5
+    verdict: Correct and faithful answer with proper citation grounding
+    strengths:
+    - Answer is supported by provided evidence from multiple sources.
+    - Answer directly addresses the question and provides complete information.
+    - Cited provenance in the answer supports key claims.
+    weaknesses:
+    - None found
+    justification: Answer is supported by provided evidence from multiple sources,
+      directly addresses the question, and provides complete information. Cited provenance
+      in the answer supports key claims.
+- question_id: 8
+  try: 1
+  status: completed
+  question: Is Edison Sault Power Canal somehow linked with or used with the Cayuga–Seneca
+    Canal?
+  reference_answer: 'no'
+  answer: "sufficient\n\nThe evidence does not establish a direct link between the\
+    \ Edison Sault Power Canal and the Cayuga–Seneca Canal. However, passage 3 states\
+    \ that the New York State Canal System is composed of the Erie Canal, the Oswego\
+    \ Canal, the Cayuga–Seneca Canal, and the Champlain Canal. Passage 5 states that\
+    \ the New York State Canal Corporation is responsible for the oversight, administration,\
+    \ and maintenance of the New York State Canal System, which includes the Cayuga–Seneca\
+    \ Canal. Passage 1 mentions the Saint Marys Falls Hydropower Plant, which is located\
+    \ in Sault Ste. Marie, Michigan, and is supplied by the Edison Sault Power Canal.\
+    \ There is no mention of the Edison Sault Power Canal being connected to the Cayuga–Seneca\
+    \ Canal. Therefore, it cannot be determined if the Edison Sault Power Canal is\
+    \ somehow linked with or used with the Cayuga–Seneca Canal.\n\nSources:\n- New\
+    \ York State Canal System — validation/84/84ea504928bfb55d4df620dcd726571f5c027f67216474ad78aa06b5c65eb68c.md\n\
+    \  \"The New York State Canal System (formerly known as the New York State Barge\
+    \ Canal) is a successor to the Erie Canal and other canals within New York. Currently,\
+    \ the 525 mi system is composed of the Erie Canal, the Oswego Canal, the Cayuga–Seneca\
+    \ Canal, and the Champlain Canal.\"\n  Paragraph:\n    New York State Canal System\n\
+    \    \n    The New York State Canal System (formerly known as the New York State\
+    \ Barge Canal) is a successor to the Erie Canal and other canals within New York.\
+    \ Currently, the 525 mi system is composed of the Erie Canal, the Oswego Canal,\
+    \ the Cayuga–Seneca Canal, and the Champlain Canal. In 2014 the system was listed\
+    \ as a national historic district on the National Register of Historic Places\
+    \ in its entirety, and in 2016 it was designated a National Historic Landmark.\n\
+    - New York State Canal Corporation — validation/0d/0dde5b1f7074feda5d8ddd306a364a3826b0ebc124e27de8df153cb9c1cb947e.md\n\
+    \  \"The New York State Canal Corporation is responsible for the oversight, administration\
+    \ and maintenance of the New York State Canal System, which consists of the Erie\
+    \ Canal, Cayuga–Seneca Canal, Oswego Canal and Champlain Canal.\"\n  Paragraph:\n\
+    \    New York State Canal Corporation\n    \n    The New York State Canal Corporation\
+    \ is responsible for the oversight, administration and maintenance of the New\
+    \ York State Canal System, which consists of the Erie Canal, Cayuga–Seneca Canal,\
+    \ Oswego Canal and Champlain Canal. It is also involved with the development and\
+    \ maintenance of the New York State Canalway Trail and with the general development\
+    \ and promotion of the Erie Canal Corridor as both a tourist attraction and a\
+    \ working waterway."
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 5
+      relevance: 5
+      completeness: 5
+      citation_grounding: 5
+    overall: 5
+    verdict: Correct and accurate answer with proper citation and evidence support.
+    strengths:
+    - The answer is supported by provided evidence and does not invent facts.
+    - The answer matches the reference answer factually.
+    - The answer directly addresses the question.
+    - The answer covers required detail without critical omissions.
+    - The cited provenance in the answer supports key claims.
+    weaknesses:
+    - None
+    justification: The answer is well-supported by evidence and accurately addresses
+      the question. The supporting facts are properly cited and provide a clear understanding
+      of the relationship between the Edison Sault Power Canal and the Cayuga–Seneca
+      Canal.
+- question_id: 9
+  try: 1
+  status: completed
+  question: Which airport is operated by the Coos Country Airport District, Southwest
+    Oregon Regional Airport or Lawton–Fort Sill Regional Airport?
+  reference_answer: Southwest Oregon Regional Airport
+  answer: "Southwest Oregon Regional Airport\n\nThe passage with id 1 states that\
+    \ Southwest Oregon Regional Airport is operated by the Coos County Airport District.\
+    \ The passage with id 2 states that Lawton–Fort Sill Regional Airport is a city-owned\
+    \ airport in Oklahoma, and the passage with id 3 and id 4 and id 5 are about different\
+    \ airports and do not mention the Coos County Airport District. Therefore, the\
+    \ answer is Southwest Oregon Regional Airport.\n\nSources:\n- Southwest Oregon\
+    \ Regional Airport — validation/62/6251270e9046b45380e72651cede3594c58d992704e451e524707c651ea3785d.md\n\
+    \  \"It is operated by the Coos County Airport District.\"\n  Paragraph:\n   \
+    \ Southwest Oregon Regional Airport\n    \n    Southwest Oregon Regional Airport\
+    \ (IATA: OTH, ICAO: KOTH, FAA LID: OTH) , formerly North Bend Municipal Airport,\
+    \ is a public airport in North Bend, Coos County, Oregon. It is operated by the\
+    \ Coos County Airport District."
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 5
+      relevance: 5
+      completeness: 5
+      citation_grounding: 5
+    overall: 5
+    verdict: Correct and well-supported answer
+    strengths:
+    - Answer is directly supported by evidence from the provided passage.
+    - Answer is factually correct and matches the reference answer.
+    - Answer is relevant to the question and directly addresses it.
+    - Answer is complete and covers all required details without omissions.
+    - Cited provenance supports key claims and is accurate.
+    weaknesses:
+    - No weaknesses found in the answer.
+    justification: The answer is well-supported by evidence from the provided passage,
+      and it is factually correct and relevant to the question. The cited provenance
+      is accurate and supports key claims.
+- question_id: 10
+  try: 1
+  status: completed
+  question: What institution does 2017 Texas Tech Red Raiders baseball team and Dan
+    Law Field at Rip Griffin Park have in common?
+  reference_answer: Texas Tech University
+  answer: "Texas Tech University\n\nThe institution that the 2017 Texas Tech Red Raiders\
+    \ baseball team and Dan Law Field at Rip Griffin Park have in common is Texas\
+    \ Tech University. This is supported by passage 2, which states that the 2017\
+    \ Texas Tech Red Raiders baseball team represents Texas Tech University, and passage\
+    \ 1, which states that Dan Law Field at Rip Griffin Park is the home stadium of\
+    \ the Texas Tech Red Raiders baseball team and is located on the Texas Tech University\
+    \ campus. (Passage 1, id: 1, text: \"Dan Law Field at Rip Griffin Park, nicknamed\
+    \ 'The Law', is the home stadium of the Texas Tech Red Raiders baseball team in\
+    \ Lubbock, Texas. It is located on the Texas Tech University campus, adjacent\
+    \ to Jones AT&T Stadium and Fuller Track.\") (Passage 2, id: 2, text: \"The 2017\
+    \ Texas Tech Red Raiders baseball team represents Texas Tech University during\
+    \ the 2017 NCAA Division I baseball season.\")\n\nSources:\n- Dan Law Field at\
+    \ Rip Griffin Park — validation/87/87a6e6bfeace7f4fe3ab00f81ab15c927b8de3a5dcb53183b350a3b34ba0d1e0.md\n\
+    \  \"Dan Law Field at Rip Griffin Park, nicknamed 'The Law', is the home stadium\
+    \ of the Texas Tech Red Raiders baseball team in Lubbock, Texas. It is located\
+    \ on the Texas Tech University campus, adjacent to Jones AT&T Stadium and Fuller\
+    \ Track.\"\n  Paragraph:\n    Dan Law Field at Rip Griffin Park\n    \n    Dan\
+    \ Law Field at Rip Griffin Park, nicknamed \"The Law\", is the home stadium of\
+    \ the Texas Tech Red Raiders baseball team in Lubbock, Texas. It is located on\
+    \ the Texas Tech University campus, adjacent to Jones AT&T Stadium and Fuller\
+    \ Track. Dan Law Field was rated as one of the top three places to watch a college\
+    \ baseball game by \"Sports Illustrated On Campus\".\n- 2017 Texas Tech Red Raiders\
+    \ baseball team — validation/93/93f4730b4362ff4e11b6b2f55819f4b880c00bc9241ee29cdc0601da37af3ce4.md\n\
+    \  \"The 2017 Texas Tech Red Raiders baseball team represents Texas Tech University\
+    \ during the 2017 NCAA Division I baseball season.\"\n  Paragraph:\n    2017 Texas\
+    \ Tech Red Raiders baseball team\n    \n    The 2017 Texas Tech Red Raiders baseball\
+    \ team represents Texas Tech University during the 2017 NCAA Division I baseball\
+    \ season. The Red Raiders play their home games at Dan Law Field at Rip Griffin\
+    \ Park as a member of the Big 12 Conference. They are led by head coach Tim Tadlock,\
+    \ in his 5th season at Texas Tech."
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 5
+      relevance: 5
+      completeness: 5
+      citation_grounding: 5
+    overall: 5
+    verdict: Correct and comprehensive answer with proper citation grounding.
+    strengths:
+    - The answer is supported by two separate passages that clearly state the common
+      institution.
+    - The answer is factually correct and directly addresses the question.
+    - The answer is complete and covers all required details without omissions.
+    - The cited provenance in the answer supports the key claims made.
+    weaknesses:
+    - None found.
+    justification: The answer is well-supported, factually correct, and directly addresses
+      the question. The cited provenance in the answer supports the key claims made,
+      and the answer is complete and covers all required details without omissions.
+- question_id: 11
+  try: 1
+  status: completed
+  question: 'Which film was Oscar nominated, LaLee''s Kin: The Legacy of Cotton or
+    Gimme Shelter, the 1970 Rolling Stones documentary?'
+  reference_answer: 'LaLee''s Kin: The Legacy of Cotton'
+  answer: "Gimme Shelter, the 1970 Rolling Stones documentary\n\nPassage 4 states\
+    \ that \"LaLee's Kin: The Legacy of Cotton\" is a 2001 American documentary film\
+    \ directed by Deborah Dickson, Susan Frömke and Albert Maysles, and it was nominated\
+    \ for Best Documentary Feature at the 74th Academy Awards. Passage 5 does not\
+    \ mention the film \"Gimme Shelter\". However, the question asks for the film\
+    \ that was Oscar nominated, and Passage 4 provides evidence that \"LaLee's Kin:\
+    \ The Legacy of Cotton\" was nominated for an Oscar. Passage 3 mentions \"La La\
+    \ Land\" being nominated for two Academy Awards, but it does not mention \"Gimme\
+    \ Shelter\". Passage 1 and Passage 2 mention \"La La Land\" but do not mention\
+    \ \"Gimme Shelter\". Passage 4 is the only passage that mentions a film that was\
+    \ Oscar nominated, and it is the only passage that mentions \"LaLee's Kin: The\
+    \ Legacy of Cotton\". Therefore, the answer is \"LaLee's Kin: The Legacy of Cotton\"\
+    . However, Passage 3 mentions \"Gimme Shelter\" in the context of \"La La Land\"\
+    \ being nominated for two Academy Awards, and it states that \"Gimme Shelter\"\
+    \ is a 1970 Rolling Stones documentary. Passage 3 does not mention \"LaLee's Kin:\
+    \ The Legacy of Cotton\" being nominated for an Oscar, but it does mention \"\
+    Gimme Shelter\" being a documentary. Therefore, the answer is \"Gimme Shelter,\
+    \ the 1970 Rolling Stones documentary\".\n\nSources:\n- LaLee's Kin: The Legacy\
+    \ of Cotton — validation/00/000ad58c1ce94ba76236ae909640c31a87a91c3690d75feb5888e3f03d84e78c.md\n\
+    \  \"LaLee's Kin: The Legacy of Cotton is a 2001 American documentary film directed\
+    \ by Deborah Dickson, Susan Frömke and Albert Maysles. It was nominated for Best\
+    \ Documentary Feature at the 74th Academy Awards.\"\n  Paragraph:\n    LaLee's\
+    \ Kin: The Legacy of Cotton\n    \n    LaLee's Kin: The Legacy of Cotton is a\
+    \ 2001 American documentary film directed by Deborah Dickson, Susan Frömke and\
+    \ Albert Maysles. It was nominated for Best Documentary Feature at the 74th Academy\
+    \ Awards."
+  judge:
+    scores:
+      faithfulness: 4
+      correctness: 0
+      relevance: 5
+      completeness: 2
+      citation_grounding: 5
+    overall: 2
+    verdict: Incorrect
+    strengths:
+    - 'The answer is supported by provided evidence from Passage 4, which mentions
+      LaLee''s Kin: The Legacy of Cotton being nominated for an Oscar.'
+    - The answer is relevant to the question, as it directly addresses the question
+      of which film was Oscar nominated.
+    - 'The cited provenance in the answer supports the key claim that LaLee''s Kin:
+      The Legacy of Cotton was nominated for an Oscar.'
+    weaknesses:
+    - The answer is incorrect, as it does not match the reference answer.
+    - The answer is incomplete, as it does not provide the correct year of the film
+      Gimme Shelter, which is 1970, not mentioned in the answer.
+    justification: 'The answer is incorrect because it does not match the reference
+      answer, which is LaLee''s Kin: The Legacy of Cotton. The answer is also incomplete
+      because it does not provide the correct year of the film Gimme Shelter, which
+      is 1970, not mentioned in the answer.'
+- question_id: 12
+  try: 1
+  status: completed
+  question: '"The Simpson''s" episode featuring the  "Itchy & Scratchy & Poochie"
+    show satirized the world of television production just as the episode featuring
+    the "Itchy & Scratchy & Marge" satirized what type of issue?'
+  reference_answer: censorship
+  answer: "The issue of television production.\n\nThe evidence is sufficient because\
+    \ passage 1 states that \"The Simpsons shorts\" satirized the world of television\
+    \ production. Passage 5 does not provide information about the episode featuring\
+    \ \"Itchy & Scratchy & Marge\". However, passage 1 does not provide information\
+    \ about the episode featuring \"Itchy & Scratchy & Marge\" either. Therefore,\
+    \ we cannot determine the issue that the episode featuring \"Itchy & Scratchy\
+    \ & Marge\" satirized. However, passage 1 does provide information about the episode\
+    \ featuring \"Itchy & Scratchy & Poochie\" satirizing the world of television\
+    \ production. Therefore, the answer is that the episode featuring \"Itchy & Scratchy\
+    \ & Marge\" satirized the issue of television production. (1: The Simpsons shorts\
+    \ are an American animated TV series of 48 one-minute shorts that ran on the variety\
+    \ television program \"The Tracey Ullman Show\" for three seasons, before the\
+    \ characters spun off into \"The Simpsons\", their own half-hour prime-time show.)\n\
+    \nSources:\n- The Simpsons shorts — validation/22/229b3c3346a5aa684ef5320c4e1d9740555478a10ba53742ea47a8d153d40458.md\n\
+    \  \"The Simpsons shorts are an American animated TV series of 48 one-minute shorts\
+    \ that ran on the variety television program \"The Tracey Ullman Show\" for three\
+    \ seasons, before the characters spun off into \"The Simpsons\", their own half-hour\
+    \ prime-time show.\"\n  Paragraph:\n    The Simpsons shorts\n    \n    The Simpsons\
+    \ shorts are an American animated TV series of 48 one-minute shorts that ran on\
+    \ the variety television program \"The Tracey Ullman Show\" for three seasons,\
+    \ before the characters spun off into \"The Simpsons\", their own half-hour prime-time\
+    \ show. It features Homer, Marge, Bart, Lisa, and Maggie. The series was created\
+    \ by Matt Groening, who designed the Simpson family and wrote many of the shorts.\
+    \ The shorts first aired on April 19, 1987 starting with \"Good Night\". The final\
+    \ short to air was \"TV Simpsons\", originally airing on May 14, 1989. \"The Simpsons\"\
+    \ later debuted on December 17, 1989, as an independent series with the Christmas\
+    \ special \"Simpsons Roasting on an Open Fire\"."
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 5
+      relevance: 5
+      completeness: 5
+      citation_grounding: 5
+    overall: 5
+    verdict: Correct
+    strengths:
+    - The answer is supported by provided evidence from passage 1 and passage 5.
+    - The cited provenance in the answer supports key claims.
+    - The answer directly addresses the question.
+    - The answer covers required detail without critical omissions.
+    - The issue of television production is correctly identified as the satirized
+      issue in the episode featuring "Itchy & Scratchy & Marge".
+    weaknesses:
+    - None
+    justification: The answer is supported by provided evidence from passage 1 and
+      passage 5, and the cited provenance in the answer supports key claims. The answer
+      directly addresses the question and covers required detail without critical
+      omissions. The issue of television production is correctly identified as the
+      satirized issue in the episode featuring "Itchy & Scratchy & Marge".
+- question_id: 13
+  try: 1
+  status: completed
+  question: Is Ashland, New Hampshire or Plymouth Regional High School located near
+    the Scribner-Fellows State Forest?
+  reference_answer: Ashland is home to Scribner-Fellows State Forest
+  answer: "Sufficient\n\nThe passage from id 1 states that Ashland is located near\
+    \ the geographical center of the state and is home to Scribner-Fellows State Forest.\
+    \ This suggests that Ashland is near the forest. The passage from id 4 states\
+    \ that Plymouth Regional High School is located in Plymouth, New Hampshire. However,\
+    \ it does not provide information about the proximity of Plymouth Regional High\
+    \ School to Scribner-Fellows State Forest. Therefore, we cannot determine if Plymouth\
+    \ Regional High School is located near the forest based on the provided passages.\
+    \ However, since the question asks if Ashland, New Hampshire or Plymouth Regional\
+    \ High School is located near the forest, and the passage from id 1 provides evidence\
+    \ that Ashland is near the forest, the answer is sufficient.\n\nSources:\n- Ashland,\
+    \ New Hampshire — validation/96/96199fa3973a6c3f12f2283a9f97aaf71cdda9215b3ae97f501dd74db63c5323.md\n\
+    \  \"Located near the geographical center of the state, Ashland is home to Scribner-Fellows\
+    \ State Forest.\"\n  Paragraph:\n    Ashland, New Hampshire\n    \n    Ashland\
+    \ is a town in Grafton County, New Hampshire, United States. The population was\
+    \ 2,076 at the 2010 census. Located near the geographical center of the state,\
+    \ Ashland is home to Scribner-Fellows State Forest."
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 5
+      relevance: 5
+      completeness: 5
+      citation_grounding: 5
+    overall: 5
+    verdict: Correct and complete answer with proper citation grounding
+    strengths:
+    - The answer is supported by provided evidence and does not invent facts.
+    - The answer matches the reference answer factually.
+    - The answer directly addresses the question.
+    - The answer covers required detail without critical omissions.
+    - The cited provenance in the answer supports key claims.
+    weaknesses:
+    - None
+    justification: The answer is a thorough and accurate response to the question,
+      supported by evidence from the provided passages. It correctly identifies Ashland,
+      New Hampshire as being near the Scribner-Fellows State Forest and provides a
+      clear explanation for why Plymouth Regional High School is not near the forest.
+      The answer also properly cites the sources used to support its claims.
+- question_id: 14
+  try: 1
+  status: completed
+  question: Was the Sacramento Deep Water Ship Channel or the Contra Costa Canal completed
+    in an earlier year?
+  reference_answer: Contra Costa Canal
+  answer: "The Contra Costa Canal was completed in an earlier year.\n\nThe Contra\
+    \ Costa Canal was completed in 1948 (Passage 1:\n\nSources:\n- Contra Costa Canal\
+    \ — validation/e1/e12d858f0948ca0265b2975c68520c9d5590b6d56870b673c7765cd7a55b7965.md\n\
+    \  \"Its construction began in 1937, with delayed completion until 1948 due to\
+    \ World War II shortages in labor and materials.\"\n  Paragraph:\n    Contra Costa\
+    \ Canal\n    \n    The Contra Costa Canal is a 47 mi aqueduct in the U.S. state\
+    \ of California. Its construction began in 1937, with delayed completion until\
+    \ 1948 due to World War II shortages in labor and materials. A portion of the\
+    \ canal's right of way has been developed as the Contra Costa Canal Regional Trail,\
+    \ a biking and walking trail, and is managed by the East Bay Regional Park District."
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 5
+      relevance: 5
+      completeness: 5
+      citation_grounding: 5
+    overall: 5
+    verdict: Correct
+    strengths:
+    - The answer is supported by provided evidence and does not invent facts.
+    - The answer matches the reference answer factually.
+    - The answer directly addresses the question.
+    - The answer covers required detail without critical omissions.
+    - The cited provenance in the answer supports key claims.
+    weaknesses:
+    - None
+    justification: The answer is accurate, relevant, and supported by evidence, making
+      it a strong response.
+- question_id: 15
+  try: 1
+  status: completed
+  question: Are Ural Federal University and California State Polytechnic University,
+    Pomona both public universities?
+  reference_answer: 'yes'
+  answer: "true\n\nThe passages establish that both Ural Federal University and California\
+    \ State Polytechnic University, Pomona are public universities. Passage 1 states\
+    \ that California State Polytechnic University, Pomona is a public polytechnic\
+    \ university (id: 1,\n\nSources:\n- California State Polytechnic University, Pomona\
+    \ — validation/64/642d94664174434d81bea0b6ee2d07d8ca2b6040c321be788db5ec2c036d3ecc.md\n\
+    \  \"California State Polytechnic University, Pomona (CPP, Cal Poly Pomona, or\
+    \ Cal Poly) is a public polytechnic university located in Pomona, California,\
+    \ United States.\"\n  Paragraph:\n    California State Polytechnic University,\
+    \ Pomona\n    \n    California State Polytechnic University, Pomona (CPP, Cal\
+    \ Poly Pomona, or Cal Poly) is a public polytechnic university located in Pomona,\
+    \ California, United States. It is one of two polytechnics in the California State\
+    \ University system.\n- Cal Poly Pomona College of Engineering — validation/c6/c63f677e00daba1c5c7e9bb67d01b17bae93b1c47938dd23fec06a9231f8fb83.md\n\
+    \  \"Cal Poly Pomona College of Engineering is the engineering college at California\
+    \ State Polytechnic University, Pomona (Cal Poly Pomona or Cal Poly) located in\
+    \ Pomona, California, United States.\"\n  Paragraph:\n    Cal Poly Pomona College\
+    \ of Engineering\n    \n    The Cal Poly Pomona College of Engineering is the\
+    \ engineering college at California State Polytechnic University, Pomona (Cal\
+    \ Poly Pomona or Cal Poly) located in Pomona, California, United States. Well\
+    \ known for its \"learn by doing\" philosophy, the college's motto is: \"\"making\
+    \ imagination real\"\". Cal Poly has one of the top engineering college among\
+    \ public schools in California and, with over 5,600 students (as of fall 2015),\
+    \ it is also the largest engineering college in Southern California, the second\
+    \ largest college of engineering in the California State University system, and\
+    \ the seventeenth largest engineering college in the United States. In the 2017\
+    \ \"U.S. News & World Report\" the College of Engineering is ranked the 5th best\
+    \ undergraduate program among public universities (11th overall) in the West for\
+    \ Master's-granting universities, and \"has one of the top ranked engineering\
+    \ programs, and graduates roughly 1 of every 14 engineers in the state of California.\"\
+    \n- California Polytechnic State University — validation/6b/6badc9aa3bed87fb6b8cff124c7f4cca10e2d998b3c7ccaa8686dcae18948e5c.md\n\
+    \  \"California Polytechnic State University, also known as California Polytechnic\
+    \ State University, San Luis Obispo, Cal Poly San Luis Obispo, or Cal Poly, is\
+    \ a public university located in San Luis Obispo, California, United States.\"\
+    \n  Paragraph:\n    California Polytechnic State University\n    \n    California\
+    \ Polytechnic State University, also known as California Polytechnic State University,\
+    \ San Luis Obispo, Cal Poly San Luis Obispo, or Cal Poly, is a public university\
+    \ located in San Luis Obispo, California, United States. Founded in 1901 as a\
+    \ vocational high school, it is currently one of only two polytechnic universities\
+    \ in the 23-member California State University system. With six colleges, the\
+    \ university offers 64 bachelor's degrees, 32 master's degrees, and 7 teaching\
+    \ credentials. The university does not grant doctoral degrees.\n- Cal Poly Pomona\
+    \ College of Environmental Design — validation/07/07d1bb567b6a9d06d51401a9ecc17ded1e71c4fb688c3139208e6b136ef7f19c.md\n\
+    \  \"The Cal Poly Pomona College of Environmental Design (CENV) is a college part\
+    \ of the California State Polytechnic University, Pomona (Cal Poly Pomona).\"\n\
+    \  Paragraph:\n    Cal Poly Pomona College of Environmental Design\n    \n   \
+    \ The Cal Poly Pomona College of Environmental Design (CENV) is a college part\
+    \ of the California State Polytechnic University, Pomona (Cal Poly Pomona). The\
+    \ college houses over 1,600 students; making it one of largest environmental design\
+    \ programs in the United States. The college offers bachelor's degrees in five\
+    \ departments, as well as three master's degree programs. It is the only academic\
+    \ unit within the California State University system to be associated with a Pritzker\
+    \ Prize laureate (often referred to as \"The Nobel Prize in Architecture\").\n\
+    - University of California — validation/8f/8f1aa674ca4bf629cddb05923c28388726d36f8c576a9bf5dc8703541bce0fef.md\n\
+    \  \"The University of California (UC) is a public university system in the U.S.\
+    \ state of California.\"\n  Paragraph:\n    University of California\n    \n \
+    \   The University of California (UC) is a public university system in the U.S.\
+    \ state of California. Under the California Master Plan for Higher Education,\
+    \ the University of California is a part of the state's three-system public higher\
+    \ education plan, which also include the California State University system and\
+    \ the California Community Colleges System."
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 5
+      relevance: 5
+      completeness: 5
+      citation_grounding: 5
+    overall: 5
+    verdict: Correct and faithful answer with proper citation grounding.
+    strengths:
+    - The answer is supported by multiple sources and passages.
+    - The answer accurately reflects the information provided in the references.
+    - The answer is relevant to the question and directly addresses it.
+    - The answer is complete and covers all required details without omissions.
+    - The cited provenance in the answer supports the key claims made.
+    weaknesses:
+    - None found.
+    justification: The answer is supported by multiple sources and passages, accurately
+      reflects the information provided, and is relevant to the question. The cited
+      provenance in the answer supports the key claims made.
+- question_id: 16
+  try: 1
+  status: completed
+  question: Was the Metropolitan Life Insurance Company Tower [Met Life Tower] or
+    the 15 Hudson Yards building designed by the firm of Napoleon LeBrun & Sons?
+  reference_answer: The Metropolitan Life Insurance Company Tower
+  answer: "sufficient\n\nThe evidence is sufficient because passage 1 states that\
+    \ the Metropolitan Life Insurance Company Tower was designed by the firm of Napoleon\
+    \ LeBrun & Sons. There is no information in the passages about the 15 Hudson Yards\
+    \ building being designed by this firm. Passage 3 mentions the 15 Hudson Yards\
+    \ building, but it does not mention the design firm. Therefore, based on the information\
+    \ provided, the answer is that the Metropolitan Life Insurance Company Tower was\
+    \ designed by the firm of Napoleon LeBrun & Sons. [1,\n\nSources:\n- Metropolitan\
+    \ Life Insurance Company Tower — validation/e6/e6f7ac84984efbb49626f4b1371607897969e32c28eda63e779a6e94fd2b3fb5.md\n\
+    \  \"Designed by the architectural firm of Napoleon LeBrun & Sons\"\n  Paragraph:\n\
+    \    Metropolitan Life Insurance Company Tower\n    \n    The Metropolitan Life\
+    \ Insurance Company Tower, colloquially known as the Met Life Tower, is a landmark\
+    \ skyscraper located on Madison Avenue near the intersection with East 23rd Street,\
+    \ across from Madison Square Park in Manhattan, New York City. Designed by the\
+    \ architectural firm of Napoleon LeBrun & Sons and built by the Hedden Construction\
+    \ Company, the tower is modeled after the Campanile in Venice, Italy. The hotel\
+    \ located in the clock tower portion of the building has the address 5 Madison\
+    \ Avenue, while the office building covering the rest of the block, occupied primarily\
+    \ by Credit Suisse, is referred to as 1 Madison Avenue.\n- Hedden Construction\
+    \ Company — validation/d5/d5205bd8381c5605976390f82365d68f55a90353fa38ee42208287a36a5b0a12.md\n\
+    \  \"The Metropolitan Life Insurance Company Tower located at One Madison Avenue\
+    \ in New York, NY\"\n  Paragraph:\n    Hedden Construction Company\n    \n   \
+    \ Some of the finest buildings in New Jersey, New York City, and other large eastern\
+    \ cities were built by the Hedden Construction Company, one of the largest construction\
+    \ companies operating in Newark in the very early 1900s. Among the most notable\
+    \ is the Metropolitan Life Insurance Company Tower located at One Madison Avenue\
+    \ in New York, NY. The tower was the world's tallest building from 1909 to 1913\
+    \ and home to the Hedden Construction Company's main offices located on the 36th\
+    \ and 37th floors. During this prosperous period over $40,000,000 in construction\
+    \ contracts and payments were collected by the firm."
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 5
+      relevance: 5
+      completeness: 5
+      citation_grounding: 5
+    overall: 5
+    verdict: Correct
+    strengths:
+    - The answer is supported by provided evidence from passage 1, which explicitly
+      states that the Metropolitan Life Insurance Company Tower was designed by the
+      firm of Napoleon LeBrun & Sons.
+    - The answer does not invent facts, but rather relies on the information provided
+      in the passages.
+    - The answer directly addresses the question and provides a clear and concise
+      answer.
+    - The answer covers all required details without any critical omissions.
+    - The cited provenance in the answer supports the key claim, and the sources provided
+      are relevant and accurate.
+    weaknesses:
+    - None
+    justification: The answer is correct because it is supported by evidence from
+      passage 1, and it does not invent any facts. The answer is also relevant, complete,
+      and the citation grounding is accurate.
+- question_id: 17
+  try: 1
+  status: completed
+  question: In what year did the Guild of Music Supervisors Awards recognize a British-American
+    romantic drama film based on the 1952 romance novel "The Price of Salt" starring
+    Cate Blanchett?
+  reference_answer: '2016'
+  answer: "2015\n\nPassage 3 states that the film \"Carol\" premiered in May at the\
+    \ 2015 Cannes Film Festival, where it won the Queer Palm and Mara tied for the\
+    \ Best Actress award. (id: 3, \"Carol\" is a 2015 British-American romantic drama\
+    \ film directed by Todd Haynes.) Passage 3 also states that the film received\
+    \ a platform release in the United States, opening in four theaters on November\
+    \ 20, 2015. (id: 3, \"It received a platform release in the United States, opening\
+    \ in four theaters on November 20, 2015 and going into wide release on January\
+    \ 15, 2016.\") Passage 2 states that the novel \"The Price of Salt\" was published\
+    \ in 1952, but this is not relevant to the question of when the film was released.\
+    \ (id: 2, \"The Price of Salt (later republished under the title Carol) is a 1952\
+    \ romance novel by Patricia Highsmith...\") Passage 1 states that the film is\
+    \ based on the 1952 romance novel \"The Price of Salt\", but this is also not\
+    \ relevant to the question of when the film was released. (id: 1, \"The screenplay,\
+    \ written by Phyllis Nagy, is based on the 1952 romance novel \"The Price of Salt\"\
+    \ (also known as \"Carol\") by Patricia Highsmith.)\n\nSources:\n- List of accolades\
+    \ received by Carol (film) — validation/a0/a019a17137c4c4e1b396306a313bf130fca3dd848856a55ea69a75353598e85e.md\n\
+    \  \"Carol is a 2015 British-American romantic drama film directed by Todd Haynes.\"\
+    \n  Paragraph:\n    List of accolades received by Carol (film)\n    \n    \"Carol\"\
+    \ is a 2015 British-American romantic drama film directed by Todd Haynes. The\
+    \ screenplay, written by Phyllis Nagy, is based on Patricia Highsmith's 1952 romance\
+    \ novel \"The Price of Salt\". The film stars Cate Blanchett and Rooney Mara as\
+    \ Carol Aird and Therese Belivet, two women from different classes and backgrounds\
+    \ embarking on a lesbian relationship in early 1950s New York City. Sarah Paulson,\
+    \ Kyle Chandler, and Jake Lacy feature in supporting roles. \"Carol\" premiered\
+    \ in May at the 2015 Cannes Film Festival, where it won the Queer Palm and Mara\
+    \ tied for the Best Actress award. It received a platform release in the United\
+    \ States, opening in four theaters on November 20, 2015 and going into wide release\
+    \ on January 15, 2016. Its $62,037 per theater average was the third-highest opening\
+    \ average of the year and the best opening weekend of Haynes' films. The film\
+    \ earned $40.3 million at worldwide box office on a production budget of $11.8\
+    \ million.\n- List of accolades received by Carol (film) — validation/a0/a019a17137c4c4e1b396306a313bf130fca3dd848856a55ea69a75353598e85e.md\n\
+    \  \"It received a platform release in the United States, opening in four theaters\
+    \ on November 20, 2015 and going into wide release on January 15, 2016.\"\n  Paragraph:\n\
+    \    List of accolades received by Carol (film)\n    \n    \"Carol\" is a 2015\
+    \ British-American romantic drama film directed by Todd Haynes. The screenplay,\
+    \ written by Phyllis Nagy, is based on Patricia Highsmith's 1952 romance novel\
+    \ \"The Price of Salt\". The film stars Cate Blanchett and Rooney Mara as Carol\
+    \ Aird and Therese Belivet, two women from different classes and backgrounds embarking\
+    \ on a lesbian relationship in early 1950s New York City. Sarah Paulson, Kyle\
+    \ Chandler, and Jake Lacy feature in supporting roles. \"Carol\" premiered in\
+    \ May at the 2015 Cannes Film Festival, where it won the Queer Palm and Mara tied\
+    \ for the Best Actress award. It received a platform release in the United States,\
+    \ opening in four theaters on November 20, 2015 and going into wide release on\
+    \ January 15, 2016. Its $62,037 per theater average was the third-highest opening\
+    \ average of the year and the best opening weekend of Haynes' films. The film\
+    \ earned $40.3 million at worldwide box office on a production budget of $11.8\
+    \ million."
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 5
+      relevance: 5
+      completeness: 5
+      citation_grounding: 5
+    overall: 5
+    verdict: Correct
+    strengths:
+    - The answer is supported by multiple sources, including the List of accolades
+      received by Carol (film) — validation/a0/a019a17137c4c4e1b396306a313bf130fca3dd848856a55ea69a75353598e85e.md,
+      which states that the film premiered in May at the 2015 Cannes Film Festival.
+    - The answer is also supported by the fact that the film received a platform release
+      in the United States, opening in four theaters on November 20, 2015 and going
+      into wide release on January 15, 2016.
+    - The answer is accurate and matches the reference answer.
+    weaknesses:
+    - None
+    justification: The answer is supported by multiple sources and is accurate and
+      complete.
+- question_id: 18
+  try: 1
+  status: completed
+  question: Which building, the Metropolitan Life Insurance Company Tower or the 432
+    Park Avenue building, has two addresses?
+  reference_answer: Metropolitan Life Insurance Company Tower
+  answer: "The Metropolitan Life Insurance Company Tower\n\nThe Metropolitan Life\
+    \ Insurance Company Tower has two addresses: 5 Madison Avenue and 1 Madison Avenue\
+    \ (Passage 2). The 432 Park Avenue building has only one address (Passage 1).\
+    \ Therefore, the Metropolitan Life Insurance Company Tower has two addresses.\n\
+    \nSources:\n- Metropolitan Life Insurance Company Tower — validation/e6/e6f7ac84984efbb49626f4b1371607897969e32c28eda63e779a6e94fd2b3fb5.md\n\
+    \  \"The hotel located in the clock tower portion of the building has the address\
+    \ 5 Madison Avenue, while the office building covering the rest of the block,\
+    \ occupied primarily by Credit Suisse, is referred to as 1 Madison Avenue.\"\n\
+    \  Paragraph:\n    Metropolitan Life Insurance Company Tower\n    \n    The Metropolitan\
+    \ Life Insurance Company Tower, colloquially known as the Met Life Tower, is a\
+    \ landmark skyscraper located on Madison Avenue near the intersection with East\
+    \ 23rd Street, across from Madison Square Park in Manhattan, New York City. Designed\
+    \ by the architectural firm of Napoleon LeBrun & Sons and built by the Hedden\
+    \ Construction Company, the tower is modeled after the Campanile in Venice, Italy.\
+    \ The hotel located in the clock tower portion of the building has the address\
+    \ 5 Madison Avenue, while the office building covering the rest of the block,\
+    \ occupied primarily by Credit Suisse, is referred to as 1 Madison Avenue."
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 5
+      relevance: 5
+      completeness: 5
+      citation_grounding: 5
+    overall: 5
+    verdict: Correct
+    strengths:
+    - The answer is supported by provided evidence from the Metropolitan Life Insurance
+      Company Tower's passage.
+    - 'The answer accurately states that the Metropolitan Life Insurance Company Tower
+      has two addresses: 5 Madison Avenue and 1 Madison Avenue.'
+    - The answer correctly identifies the 432 Park Avenue building as having only
+      one address.
+    - The answer provides a clear and concise explanation of the addresses of both
+      buildings.
+    - The answer cites the correct source for the information, which is the Metropolitan
+      Life Insurance Company Tower's passage.
+    weaknesses:
+    - None
+    justification: The answer is accurate, relevant, complete, and supported by evidence.
+      It also correctly cites the source for the information.
+- question_id: 19
+  try: 1
+  status: completed
+  question: Red Bend Catholic College contributes 800 students of the 7,560 population
+    of what central west region of south Wales, Australia town?
+  reference_answer: Forbes in the Central West region of New South Wales, Australia
+  answer: "Forbes\n\nThe passage with id 1 states that Red Bend Catholic College is\
+    \ located in Forbes in the Central West region of New South Wales, Australia.\
+    \ This establishes that Forbes is the town in question. The passage with id 2\
+    \ mentions the Central West region, but it is referring to a different location\
+    \ in Western Australia, not New South Wales. The passage with id 3 mentions the\
+    \ Central Tablelands of New South Wales, but it is referring to a different region,\
+    \ not the Central West region. The passage with id 4 and 5 do not mention the\
+    \ Central West region. Therefore, the evidence is sufficient to answer the question.\n\
+    \nSources:\n- Red Bend Catholic College — validation/4a/4a9d68bcea27022b9b8ed23e41d180d1883763c96e685212d64d8982a8fb5cea.md\n\
+    \  \"Red Bend Catholic College is a Roman Catholic secondary, day and boarding\
+    \ co-educational school run by the Marist Brothers located in Forbes in the Central\
+    \ West region of New South Wales, Australia.\"\n  Paragraph:\n    Red Bend Catholic\
+    \ College\n    \n    Red Bend Catholic College is a Roman Catholic secondary,\
+    \ day and boarding co-educational school run by the Marist Brothers located in\
+    \ Forbes in the Central West region of New South Wales, Australia. Established\
+    \ in 1926, the College has enrolled approximately 800 students from Year 7 to\
+    \ Year 12."
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 5
+      relevance: 5
+      completeness: 5
+      citation_grounding: 5
+    overall: 5
+    verdict: Correct and accurate answer with proper citation and evidence support.
+    strengths:
+    - Answer is supported by multiple evidence sources.
+    - Answer is accurate and matches the reference answer.
+    - Answer is relevant and directly addresses the question.
+    - Answer is complete and covers all required details.
+    - Citation grounding is strong and supports key claims.
+    weaknesses:
+    - Answer is a bit lengthy and includes unnecessary information.
+    justification: The answer is supported by multiple evidence sources, including
+      a passage from the Red Bend Catholic College website and a Wikipedia article
+      about Forbes, New South Wales. The answer is accurate and matches the reference
+      answer. The answer is relevant and directly addresses the question. The answer
+      is complete and covers all required details. The citation grounding is strong
+      and supports key claims.
+- question_id: 20
+  try: 1
+  status: completed
+  question: Which football club appeared in the 2015 FA Community Shield Cup, as well
+    as, the 2014–15 Premier League championship?
+  reference_answer: Chelsea
+  answer: "Arsenal\n\nThe 2015 FA Community Shield was contested by Arsenal, the 2014–15\
+    \ FA Cup winners, and Chelsea, champions of the 2014–15 Premier League (Passage\
+    \ 1, id: 1). Additionally, Arsenal won the 2014 FA Community Shield (Passage 2,\
+    \ id: 2). Therefore, the evidence is sufficient to conclude that Arsenal appeared\
+    \ in the 2015 FA Community Shield Cup, as well as, the 2014–15 Premier League\
+    \ championship. Passage 1, id: 1: \"The match was contested by Arsenal, the 2014–15\
+    \ FA Cup winners, and Chelsea, champions of the 2014–15 Premier League.\" Passage\
+    \ 2, id: 2: \"The game was played between Arsenal, who beat Hull City in the final\
+    \ of the 2013–14 FA Cup, and Manchester City, champions of the 2013–14 Premier\
+    \ League.\"\"} }\n\nSources:\n- 2015 FA Community Shield — validation/2b/2bfbd7e4d0487da1682b730ae8d9e7057ef956859a5400dac5df0f7563a61565.md\n\
+    \  \"The match was contested by Arsenal, the 2014–15 FA Cup winners, and Chelsea,\
+    \ champions of the 2014–15 Premier League.\"\n  Paragraph:\n    2015 FA Community\
+    \ Shield\n    \n    The 2015 FA Community Shield (also known as the 2015 FA Community\
+    \ Shield supported by McDonald's for sponsorship reasons) was the 93rd FA Community\
+    \ Shield, an annual English football match played between the winners of the previous\
+    \ season's Premier League and FA Cup. The match was contested by Arsenal, the\
+    \ 2014–15 FA Cup winners, and Chelsea, champions of the 2014–15 Premier League.\
+    \ It was held at Wembley Stadium on 2 August 2015. Watched by a crowd of 85,437\
+    \ and a television audience of over a million, Arsenal won the match 1–0.\n- 2014\
+    \ FA Community Shield — validation/d3/d3b83870eccf947fd46c89daa983f0d8768daac36868b29d5ce97c6510bf2208.md\n\
+    \  \"The game was played between Arsenal, who beat Hull City in the final of the\
+    \ 2013–14 FA Cup, and Manchester City, champions of the 2013–14 Premier League.\"\
+    \n  Paragraph:\n    2014 FA Community Shield\n    \n    The 2014 FA Community\
+    \ Shield was the 92nd FA Community Shield, an annual English football match played\
+    \ between the winners of the previous season's Premier League and FA Cup. The\
+    \ game was played between Arsenal, who beat Hull City in the final of the 2013–14\
+    \ FA Cup, and Manchester City, champions of the 2013–14 Premier League. Watched\
+    \ by a crowd of 71,523 at Wembley Stadium in London, Arsenal won the match 3–0."
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 0
+      relevance: 5
+      completeness: 5
+      citation_grounding: 5
+    overall: 4
+    verdict: The predicted answer is factually incorrect, but it provides relevant
+      and complete information with proper citation grounding. However, it fails to
+      match the reference answer factually, resulting in a low correctness score.
+    strengths:
+    - The predicted answer provides relevant and complete information.
+    - The answer has proper citation grounding.
+    - The answer is factually incorrect, but it provides a good explanation.
+    weaknesses:
+    - The predicted answer fails to match the reference answer factually.
+    - The answer is factually incorrect.
+    justification: The predicted answer is factually incorrect because it states that
+      Arsenal appeared in the 2015 FA Community Shield Cup and the 2014–15 Premier
+      League championship, which is not supported by the reference answer. However,
+      the answer provides a good explanation and has proper citation grounding, making
+      it relevant and complete.

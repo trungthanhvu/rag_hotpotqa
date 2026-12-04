@@ -1,0 +1,183 @@
+{
+  "question_id": 10,
+  "try": 1,
+  "session_id": "af2d2713-48ba-40e2-9f09-20b5020c31b8",
+  "latency_s": 227.38,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_jzk8o3iv",
+              "args": {
+                "query": "What institution does 2017 Texas Tech Red Raiders baseball team and Dan Law Field at Rip Griffin Park have in common?",
+                "top_k": "5"
+              },
+              "name": "semantic_search"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 46,
+        "prompt_token_count": 702,
+        "total_token_count": 748
+      },
+      "invocation_id": "e-0f1c3129-9527-4e56-ac57-b489de2ceef1",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "b92b32c8-9a57-4b47-a00c-296988bd9da1",
+      "timestamp": 1796400453.162579
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_jzk8o3iv",
+              "name": "semantic_search",
+              "response": {
+                "result": [
+                  {
+                    "chunk_id": "validation/87/87a6e6bfeace7f4fe3ab00f81ab15c927b8de3a5dcb53183b350a3b34ba0d1e0.md#p1-c1",
+                    "text": "Dan Law Field at Rip Griffin Park\n\nDan Law Field at Rip Griffin Park, nicknamed \"The Law\", is the home stadium of the Texas Tech Red Raiders baseball team in Lubbock, Texas. It is located on the Texas Tech University campus, adjacent to Jones AT&T Stadium and Fuller Track. Dan Law Field was rated as one of the top three places to watch a college baseball game by \"Sports Illustrated On Campus\".",
+                    "metadata": {
+                      "source": "validation/87/87a6e6bfeace7f4fe3ab00f81ab15c927b8de3a5dcb53183b350a3b34ba0d1e0.md",
+                      "title": "Dan Law Field at Rip Griffin Park",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.7935442924499512
+                  },
+                  {
+                    "chunk_id": "validation/93/93f4730b4362ff4e11b6b2f55819f4b880c00bc9241ee29cdc0601da37af3ce4.md#p1-c1",
+                    "text": "2017 Texas Tech Red Raiders baseball team\n\nThe 2017 Texas Tech Red Raiders baseball team represents Texas Tech University during the 2017 NCAA Division I baseball season. The Red Raiders play their home games at Dan Law Field at Rip Griffin Park as a member of the Big 12 Conference. They are led by head coach Tim Tadlock, in his 5th season at Texas Tech.",
+                    "metadata": {
+                      "source": "validation/93/93f4730b4362ff4e11b6b2f55819f4b880c00bc9241ee29cdc0601da37af3ce4.md",
+                      "title": "2017 Texas Tech Red Raiders baseball team",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.6678858995437622
+                  },
+                  {
+                    "chunk_id": "validation/d1/d1a119640d20bd83cfcd15658eb9d285912750541da37ee85bd62c040350e625.md#p1-c1",
+                    "text": "Texas Tech Red Raiders baseball\n\nThe Texas Tech Red Raiders baseball team represents Texas Tech University in NCAA Division I college baseball. The team competes in the Big 12 Conference and plays at Dan Law Field at Rip Griffin Park. Their head coach is Tim Tadlock and he is in his 5th season with the Red Raiders.",
+                    "metadata": {
+                      "source": "validation/d1/d1a119640d20bd83cfcd15658eb9d285912750541da37ee85bd62c040350e625.md",
+                      "title": "Texas Tech Red Raiders baseball",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.6455121636390686
+                  },
+                  {
+                    "chunk_id": "validation/70/702be07fba28efedd2a3ea06e9a5d69a0761dc03013f201c8a596625605d5282.md#p1-c1",
+                    "text": "2016 Texas Tech Red Raiders baseball team\n\nThe 2016 Texas Tech Red Raiders baseball team represents Texas Tech University during the 2016 NCAA Division I baseball season. The Red Raiders play their home games at Dan Law Field at Rip Griffin Park as a member of the Big 12 Conference. They are led by head coach Tim Tadlock, in his 4th season at Texas Tech.",
+                    "metadata": {
+                      "source": "validation/70/702be07fba28efedd2a3ea06e9a5d69a0761dc03013f201c8a596625605d5282.md",
+                      "title": "2016 Texas Tech Red Raiders baseball team",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.6103978753089905
+                  },
+                  {
+                    "chunk_id": "validation/6a/6a8507f66973b54926ec046c1fc113c19ef63e290bfb2e8019d7181d5de176ba.md#p1-c1",
+                    "text": "2014 Texas Tech Red Raiders baseball team\n\nThe 2014 Texas Tech Red Raiders baseball team represents Texas Tech University in the 2014 college baseball season. Texas Tech competes in Division I of the National Collegiate Athletic Association (NCAA) as a charter member of the Big 12 Conference. The Red Raiders play home games at Dan Law Field at Rip Griffin Park on the university's campus in Lubbock, Texas. Second year head coach Tim Tadlock leads the Red Raiders, a former starting shortstop for the team during the 1990 and 1991 seasons.",
+                    "metadata": {
+                      "source": "validation/6a/6a8507f66973b54926ec046c1fc113c19ef63e290bfb2e8019d7181d5de176ba.md",
+                      "title": "2014 Texas Tech Red Raiders baseball team",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.5954941511154175
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-0f1c3129-9527-4e56-ac57-b489de2ceef1",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "02efddaa-8b5e-4d63-b3bd-12727efd60a3",
+      "timestamp": 1796400453.396203
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Texas Tech University\n\nThe institution that the 2017 Texas Tech Red Raiders baseball team and Dan Law Field at Rip Griffin Park have in common is Texas Tech University. This is supported by passage 2, which states that the 2017 Texas Tech Red Raiders baseball team represents Texas Tech University, and passage 1, which states that Dan Law Field at Rip Griffin Park is the home stadium of the Texas Tech Red Raiders baseball team and is located on the Texas Tech University campus. (Passage 1, id: 1, text: \"Dan Law Field at Rip Griffin Park, nicknamed 'The Law', is the home stadium of the Texas Tech Red Raiders baseball team in Lubbock, Texas. It is located on the Texas Tech University campus, adjacent to Jones AT&T Stadium and Fuller Track.\") (Passage 2, id: 2, text: \"The 2017 Texas Tech Red Raiders baseball team represents Texas Tech University during the 2017 NCAA Division I baseball season.\")\n\nSources:\n- Dan Law Field at Rip Griffin Park — validation/87/87a6e6bfeace7f4fe3ab00f81ab15c927b8de3a5dcb53183b350a3b34ba0d1e0.md\n  \"Dan Law Field at Rip Griffin Park, nicknamed 'The Law', is the home stadium of the Texas Tech Red Raiders baseball team in Lubbock, Texas. It is located on the Texas Tech University campus, adjacent to Jones AT&T Stadium and Fuller Track.\"\n  Paragraph:\n    Dan Law Field at Rip Griffin Park\n    \n    Dan Law Field at Rip Griffin Park, nicknamed \"The Law\", is the home stadium of the Texas Tech Red Raiders baseball team in Lubbock, Texas. It is located on the Texas Tech University campus, adjacent to Jones AT&T Stadium and Fuller Track. Dan Law Field was rated as one of the top three places to watch a college baseball game by \"Sports Illustrated On Campus\".\n- 2017 Texas Tech Red Raiders baseball team — validation/93/93f4730b4362ff4e11b6b2f55819f4b880c00bc9241ee29cdc0601da37af3ce4.md\n  \"The 2017 Texas Tech Red Raiders baseball team represents Texas Tech University during the 2017 NCAA Division I baseball season.\"\n  Paragraph:\n    2017 Texas Tech Red Raiders baseball team\n    \n    The 2017 Texas Tech Red Raiders baseball team represents Texas Tech University during the 2017 NCAA Division I baseball season. The Red Raiders play their home games at Dan Law Field at Rip Griffin Park as a member of the Big 12 Conference. They are led by head coach Tim Tadlock, in his 5th season at Texas Tech."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 30,
+        "prompt_token_count": 1613,
+        "total_token_count": 1643
+      },
+      "invocation_id": "e-0f1c3129-9527-4e56-ac57-b489de2ceef1",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {
+          "citation_warnings": [
+            {
+              "type": "non_verbatim_quote",
+              "source_id": 1,
+              "path": "validation/87/87a6e6bfeace7f4fe3ab00f81ab15c927b8de3a5dcb53183b350a3b34ba0d1e0.md",
+              "quote": "Dan Law Field at Rip Griffin Park, nicknamed 'The Law', is the home stadium of the Texas Tech Red Raiders baseball team in Lubbock, Texas. It is located on the Texas Tech University campus, adjacent to Jones AT&T Stadium and Fuller Track.",
+              "message": "Quote is not an exact substring of the cited passage"
+            }
+          ]
+        },
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "d0020737-0def-4ec2-b83b-f73a1f993600",
+      "timestamp": 1796400623.4026911
+    }
+  ],
+  "warnings": [
+    {
+      "type": "non_verbatim_quote",
+      "source_id": 1,
+      "path": "validation/87/87a6e6bfeace7f4fe3ab00f81ab15c927b8de3a5dcb53183b350a3b34ba0d1e0.md",
+      "quote": "Dan Law Field at Rip Griffin Park, nicknamed 'The Law', is the home stadium of the Texas Tech Red Raiders baseball team in Lubbock, Texas. It is located on the Texas Tech University campus, adjacent to Jones AT&T Stadium and Fuller Track.",
+      "message": "Quote is not an exact substring of the cited passage"
+    }
+  ]
+}

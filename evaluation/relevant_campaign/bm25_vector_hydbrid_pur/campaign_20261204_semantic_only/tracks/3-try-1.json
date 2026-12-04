@@ -1,0 +1,164 @@
+{
+  "question_id": 3,
+  "try": 1,
+  "session_id": "6b6047cf-06cd-48dc-a090-7fb5d8131549",
+  "latency_s": 172.254,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_x3vxmj7b",
+              "args": {
+                "query": "The 1990–91 UNLV Runnin' Rebels basketball team coached by Jerry Tarkanian lost in the semifinals of the 1991 NCAA tournament to which team?",
+                "top_k": "5"
+              },
+              "name": "semantic_search"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 58,
+        "prompt_token_count": 714,
+        "total_token_count": 772
+      },
+      "invocation_id": "e-f6dc58bc-7bcb-42c4-88ce-f93ac59e7ba5",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "6a3c3734-f224-4446-9984-098d77953f87",
+      "timestamp": 1796400050.669643
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_x3vxmj7b",
+              "name": "semantic_search",
+              "response": {
+                "result": [
+                  {
+                    "chunk_id": "validation/0d/0d479c6cac2e177925b4e7c42a568593197e0968b6d2874b32fc603d224ce4fb.md#p1-c1",
+                    "text": "1990–91 UNLV Runnin' Rebels basketball team\n\nThe 1990–91 UNLV Runnin' Rebels basketball team represented the University of Nevada, Las Vegas in NCAA Division I men's competition in the 1990–91 season. The Runnin' Rebels, coached by Jerry Tarkanian, entered the season as defending national champions and entered the 1991 NCAA tournament unbeaten, but lost in the national semifinal to eventual champions Duke when Anderson Hunt's desperation three in the final seconds bounced off the backboard and into the hands of a Duke player, Bobby Hurley. They had been the last team to finish the regular season unbeaten before St. Joseph's did it in 2004. They were the last team to enter the NCAA tournament unbeaten until Wichita State did it in 2014 and Kentucky in 2015.",
+                    "metadata": {
+                      "source": "validation/0d/0d479c6cac2e177925b4e7c42a568593197e0968b6d2874b32fc603d224ce4fb.md",
+                      "title": "1990–91 UNLV Runnin' Rebels basketball team",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.7421244978904724
+                  },
+                  {
+                    "chunk_id": "validation/10/10eedd00dd1153e23aea702def0b3f58a6849f71d13bb3797635126d6678f7ab.md#p1-c1",
+                    "text": "Jerry Tarkanian\n\nJerry Tarkanian (August 8, 1930 – February 11, 2015) was an American basketball coach. He coached college basketball for 31 seasons over five decades at three schools. He spent the majority of his career coaching with the UNLV Runnin' Rebels, leading them four times to the Final Four of the NCAA Men's Division I Basketball Tournament, winning the national championship in 1990. Tarkanian revolutionized the college game at UNLV, utilizing a pressing defense to fuel its fast-paced offense. Overall, he won over 700 games in his career, and only twice failed to win 20 games in a season. Tarkanian was inducted into the Naismith Memorial Basketball Hall of Fame in 2013.",
+                    "metadata": {
+                      "source": "validation/10/10eedd00dd1153e23aea702def0b3f58a6849f71d13bb3797635126d6678f7ab.md",
+                      "title": "Jerry Tarkanian",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.7266026735305786
+                  },
+                  {
+                    "chunk_id": "validation/1e/1ee351175d56b3fef68890c6d55edc14a3cb70a66151d04af50e69df0302c8a4.md#p1-c1",
+                    "text": "1989–90 UNLV Runnin' Rebels basketball team\n\nThe 1989–90 UNLV Runnin' Rebels basketball team represented the University of Nevada Las Vegas in NCAA Division I men's competition in the 1989–90 season, and won the NCAA title under head coach Jerry Tarkanian. The team played its home games in the Thomas & Mack Center, and was a member of the Big West Conference; it would join the Western Athletic Conference in 1996 and become a charter member of its current conference, the Mountain West Conference, in 1999. As of the present, they are the last team from any of the non-big six conferences (ACC, Big East, Big Ten, Big 12, Pac-10, and SEC) to win the national championship.",
+                    "metadata": {
+                      "source": "validation/1e/1ee351175d56b3fef68890c6d55edc14a3cb70a66151d04af50e69df0302c8a4.md",
+                      "title": "1989–90 UNLV Runnin' Rebels basketball team",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.6952664852142334
+                  },
+                  {
+                    "chunk_id": "validation/9f/9f2c7bd6f535a7d706b2401aff497cfc3b3472fec2becf5b87614d057bcf9c8e.md#p1-c1",
+                    "text": "1986–87 UNLV Runnin' Rebels basketball team\n\nThe 1986–87 UNLV Runnin' Rebels basketball team represented the University of Nevada Las Vegas in NCAA Division I men's competition in the 1986–87 season under head coach Jerry Tarkanian. The team played its home games in the Thomas & Mack Center, and was a member of the Pacific Coast Athletic Association (PCAA), now known as the Big West Conference; it would join the Western Athletic Conference in 1996 and become a charter member of its current conference, the Mountain West Conference, in 1999.",
+                    "metadata": {
+                      "source": "validation/9f/9f2c7bd6f535a7d706b2401aff497cfc3b3472fec2becf5b87614d057bcf9c8e.md",
+                      "title": "1986–87 UNLV Runnin' Rebels basketball team",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.6535668969154358
+                  },
+                  {
+                    "chunk_id": "validation/f0/f0485112c1f2b0a0c8175ba1e3a1c542bce203bd59a682824981789eb5340d17.md#p1-c1",
+                    "text": "2010–11 UNLV Runnin' Rebels basketball team\n\nThe 2010–11 UNLV Runnin' Rebels basketball team represented the University of Nevada, Las Vegas. The team was coached by Lon Kruger, returning for his seventh year with the Runnin' Rebels. They played their home games at the Thomas & Mack Center on UNLV's main campus in Paradise, Nevada and are a member of the Mountain West Conference. They finished the season 24–9, 11–5 in Mountain West play and lost in the semifinals of the 2011 Mountain West Conference Men's Basketball Tournament to San Diego State. They received an at-large bid in the 2011 NCAA Men's Division I Basketball Tournament where they lost in the second round to Illinois.",
+                    "metadata": {
+                      "source": "validation/f0/f0485112c1f2b0a0c8175ba1e3a1c542bce203bd59a682824981789eb5340d17.md",
+                      "title": "2010–11 UNLV Runnin' Rebels basketball team",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.5798854231834412
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-f6dc58bc-7bcb-42c4-88ce-f93ac59e7ba5",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "8187cbb5-43a6-448f-b999-1c39942ec849",
+      "timestamp": 1796400076.1964228
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Duke\n\nThe passage from id 1 states that the 1990–91 UNLV Runnin' Rebels basketball team lost in the national semifinal to eventual champions Duke (id 1,\n\nSources:\n- 1990–91 UNLV Runnin' Rebels basketball team — validation/0d/0d479c6cac2e177925b4e7c42a568593197e0968b6d2874b32fc603d224ce4fb.md\n  \"lost in the national semifinal to eventual champions Duke\"\n  Paragraph:\n    1990–91 UNLV Runnin' Rebels basketball team\n    \n    The 1990–91 UNLV Runnin' Rebels basketball team represented the University of Nevada, Las Vegas in NCAA Division I men's competition in the 1990–91 season. The Runnin' Rebels, coached by Jerry Tarkanian, entered the season as defending national champions and entered the 1991 NCAA tournament unbeaten, but lost in the national semifinal to eventual champions Duke when Anderson Hunt's desperation three in the final seconds bounced off the backboard and into the hands of a Duke player, Bobby Hurley. They had been the last team to finish the regular season unbeaten before St. Joseph's did it in 2004. They were the last team to enter the NCAA tournament unbeaten until Wichita State did it in 2014 and Kentucky in 2015."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 36,
+        "prompt_token_count": 2008,
+        "total_token_count": 2044
+      },
+      "invocation_id": "e-f6dc58bc-7bcb-42c4-88ce-f93ac59e7ba5",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "4a909e2e-63ef-45fa-87e0-25bac31c1ffb",
+      "timestamp": 1796400186.826755
+    }
+  ]
+}

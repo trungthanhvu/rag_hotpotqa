@@ -1,0 +1,265 @@
+{
+  "question_id": 5,
+  "try": 1,
+  "session_id": "ff4529a0-5e49-4cff-9026-bef17c3b1e44",
+  "latency_s": 311.107,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_pztnqe4p",
+              "args": {
+                "keywords": "['Syosset Central', 'Half Hollow Hills Central', 'Henry L. Grishman', 'Hauppauge Union Free School District']",
+                "offset": "0",
+                "q": "null",
+                "query": "['near', 'Hauppauge Union Free School District']"
+              },
+              "name": "ranked_keyword_search"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 75,
+        "prompt_token_count": 1059,
+        "total_token_count": 1134
+      },
+      "invocation_id": "e-29974e80-001f-40a5-8bce-0e970cf8fe88",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "d352d88b-a720-4294-b49e-f53a1bf025e3",
+      "timestamp": 1796401412.542086
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_pztnqe4p",
+              "name": "ranked_keyword_search",
+              "response": {
+                "query": "near Hauppauge Union Free School District",
+                "keywords": [
+                  "near",
+                  "hauppauge",
+                  "union",
+                  "free",
+                  "school",
+                  "district"
+                ],
+                "matches": [
+                  {
+                    "path": "validation/ac/ac319befe5dc9bd3e4270606510d827466f2737c1a8a231f47ca77b82bc62e51.md",
+                    "title": "Hauppauge Union Free School District",
+                    "score": 51.904219348698525,
+                    "keyword_lines": {
+                      "near": [
+                        3
+                      ],
+                      "hauppauge": [
+                        1,
+                        3
+                      ],
+                      "union": [
+                        1,
+                        3
+                      ],
+                      "free": [
+                        1,
+                        3
+                      ],
+                      "school": [
+                        1,
+                        3
+                      ],
+                      "district": [
+                        1,
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Hauppauge Union Free School District",
+                      "Hauppauge Union Free School District is a school district based in Hauppauge, New York. It is near the Commack School District and Half Hollow Hills Central School District, as well as the Syosset Central School District and Jericho Union Free School District in Nassau County"
+                    ]
+                  },
+                  {
+                    "path": "validation/96/96fd6ac9d4eb5d7217d26aa96460be99931037f41374ff98229bff4a73e5b122.md",
+                    "title": "Hauppauge High School",
+                    "score": 42.93694620034663,
+                    "keyword_lines": {
+                      "hauppauge": [
+                        1,
+                        3
+                      ],
+                      "union": [
+                        3
+                      ],
+                      "free": [
+                        3
+                      ],
+                      "school": [
+                        1,
+                        3
+                      ],
+                      "district": [
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Hauppauge High School",
+                      "Hauppauge High School is a public high school and part of the Hauppauge Union Free School District located in Hauppauge, Suffolk County, Long Island, New York."
+                    ]
+                  },
+                  {
+                    "path": "validation/2e/2ef7fcef25729eb1b8d24177911b063c8a472820c94a6462d70eb4d922ffd057.md",
+                    "title": "Greenport Union Free School District",
+                    "score": 29.22796668318394,
+                    "keyword_lines": {
+                      "union": [
+                        1,
+                        3
+                      ],
+                      "free": [
+                        1,
+                        3
+                      ],
+                      "school": [
+                        1,
+                        3
+                      ],
+                      "district": [
+                        1,
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Greenport Union Free School District",
+                      "Greenport Union Free School District is a public school district located on the North Fork of Long Island, in the Town of Southold, Suffolk County, New York, United States. It includes the village of Greenport, as well as the census-designated place(CDP) of Greenport West. To the west, the district is bordered by the Southold Union Free School District; and on the east, the Oysterponds Union Free School District."
+                    ]
+                  },
+                  {
+                    "path": "validation/2a/2a79bfa4f98a424987da127fe87e295deb8f13ac91826128429049182ed05684.md",
+                    "title": "Oysterponds Union Free School District",
+                    "score": 28.72976951307548,
+                    "keyword_lines": {
+                      "union": [
+                        1,
+                        3
+                      ],
+                      "free": [
+                        1,
+                        3
+                      ],
+                      "school": [
+                        1,
+                        3
+                      ],
+                      "district": [
+                        1,
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Oysterponds Union Free School District",
+                      "Oysterponds Union Free School District is a public school district located in the Town of Southold Suffolk County, New York, United States. It is the easternmost school district on the North Fork of Long Island. The district includes the census-designated places(CDPs) of East Marion and Orient. To the west, the district is bordered by the Greenport Union Free School District."
+                    ]
+                  },
+                  {
+                    "path": "validation/5e/5e27d007c6cfdc0561352d6727fc13f3fabf714851e51add4c91efde1434c993.md",
+                    "title": "Southold Union Free School District",
+                    "score": 28.575828563246034,
+                    "keyword_lines": {
+                      "union": [
+                        1,
+                        3
+                      ],
+                      "free": [
+                        1,
+                        3
+                      ],
+                      "school": [
+                        1,
+                        3
+                      ],
+                      "district": [
+                        1,
+                        3
+                      ]
+                    },
+                    "snippets": [
+                      "# Southold Union Free School District",
+                      "Southold Union Free School District is a public school district located on the North Fork of Long Island, in Suffolk County, New York, United States. It serves the central portion of the Town of Southold, including the majority of the census-designated place(CDP) of Southold, as well as the eastern portion of the CDP of Peconic. To the east, the district is bordered by the Greenport Union Free School District; and on the west, the Mattituck-Cutchogue Union Free School District."
+                    ]
+                  }
+                ],
+                "total_matches": 10019,
+                "next_offset": 5
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-29974e80-001f-40a5-8bce-0e970cf8fe88",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "d2eb8378-a04c-42d9-bab8-ed8f454acca7",
+      "timestamp": 1796401420.798326
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The Commack School District\n\nPassage 2 (id: 2) states: \"Hauppauge Union Free School District is a school district based in Hauppauge, New York. It is near the Commack School District and Half Hollow Hills Central School District, as well as the Syosset Central School District and Jericho Union Free School District in Nassau County\". This passage establishes that the Commack School District is near the Hauppauge Union Free School District, which is the district in question. Therefore, the answer is sufficient.\n\nSources:\n- Hauppauge Union Free School District — validation/ac/ac319befe5dc9bd3e4270606510d827466f2737c1a8a231f47ca77b82bc62e51.md\n  \"Hauppauge Union Free School District is a school district based in Hauppauge, New York. It is near the Commack School District and Half Hollow Hills Central School District, as well as the Syosset Central School District and Jericho Union Free School District in Nassau County\"\n  Paragraph:\n    Hauppauge Union Free School District is a school district based in Hauppauge, New York. It is near the Commack School District and Half Hollow Hills Central School District, as well as the Syosset Central School District and Jericho Union Free School District in Nassau County"
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 99,
+        "prompt_token_count": 1772,
+        "total_token_count": 1871
+      },
+      "invocation_id": "e-29974e80-001f-40a5-8bce-0e970cf8fe88",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "ef9ab34c-45dd-4478-a819-23d5d6b40cbb",
+      "timestamp": 1796401618.501193
+    }
+  ]
+}
