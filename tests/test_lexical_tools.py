@@ -18,7 +18,7 @@ from harness.agent import SYSTEM_INSTRUCTION, root_agent
 from harness.controls import normalize_read_arguments, report_lexical_input_error
 from harness.prompt import LEXICAL_SEARCH_ONLY_INSTRUCTIONS
 from harness.lexical_tools import (
-    key_word, ranked_keyword_search, read_catalog, read_document, rephrase_prompt, search_word_in_document, similar_word,
+    key_word, ranked_keyword_search, read_document, rephrase_prompt, search_word_in_document, similar_word,
 )
 
 
@@ -40,7 +40,7 @@ class LexicalSearchTests(unittest.TestCase):
         self.assertIsInstance(root_agent, Agent)
         self.assertIn(LEXICAL_SEARCH_ONLY_INSTRUCTIONS, root_agent.instruction)
         self.assertEqual([tool.__name__ for tool in root_agent.tools], [
-            "key_word", "ranked_keyword_search", "read_catalog", "read_document", "rephrase_prompt", "similar_word",
+            "key_word", "ranked_keyword_search", "read_document", "rephrase_prompt", "similar_word",
             "cross_encoder_rerank",
         ])
         required_fields: dict[str, set[str]] = {
@@ -79,6 +79,22 @@ class LexicalSearchTests(unittest.TestCase):
         self.assertEqual(
             key_word("... neighborhood in Dayton, Ohio, Unoited States?"),
             ["United", "States", "Dayton"],
+        )
+
+    @patch("harness.lexical_tools.lexical_tools._ollama_json")
+    def test_keyword_model_ignores_invalid_extra_keywords(self, model):
+        model.return_value = {"keywords": ["UNLV", "Runnin", "1990", "1991"]}
+        self.assertEqual(
+            key_word("The 1990–91 UNLV Runnin' Rebels basketball team..."),
+            ["UNLV", "Runnin", "1990"],
+        )
+
+    @patch("harness.lexical_tools.lexical_tools._ollama_json")
+    def test_keyword_model_splits_phrase_entries_into_single_words(self, model):
+        model.return_value = {"keywords": ["West African", "CFA", "franc"]}
+        self.assertEqual(
+            key_word("Which West African countries use the CFA franc?"),
+            ["West", "African", "CFA", "franc"],
         )
 
     def test_search_returns_all_documents_and_reads_all_paragraphs(self):
@@ -189,51 +205,6 @@ class LexicalSearchTests(unittest.TestCase):
         (self.corpus / "bad.md").write_text("bad", encoding="utf-8")
         with self.assertRaises(ValueError):
             search_word_in_document(["word"])
-
-
-class CatalogToolTests(unittest.TestCase):
-    def setUp(self):
-        self.temp = tempfile.TemporaryDirectory()
-        self.addCleanup(self.temp.cleanup)
-        self.catalog_dir = Path(self.temp.name)
-        self.index = self.catalog_dir / "corpus_catalog_index.json"
-        self.part_1 = self.catalog_dir / "corpus_catalog_part_1.json"
-        self.part_2 = self.catalog_dir / "corpus_catalog_part_2.json"
-        self.index.write_text(
-            '{"catalog_split_index":{"parts":["corpus_catalog_part_1.json","corpus_catalog_part_2.json"]}}',
-            encoding="utf-8",
-        )
-        self.part_1.write_text(
-            (
-                '{"documents":[{"file_path":"set/a.md","title":"Alpha","summary":"rome city",'
-                '"topics":["history"],"keywords":["rome","city"]}]}'
-            ),
-            encoding="utf-8",
-        )
-        self.part_2.write_text(
-            (
-                '{"documents":[{"file_path":"set/b.md","title":"Beta","summary":"paris city",'
-                '"topics":["geography"],"keywords":["paris","capital"]}]}'
-            ),
-            encoding="utf-8",
-        )
-        patch_dir = patch("harness.catalog.catalog_tools.CATALOG_DIR", self.catalog_dir)
-        patch_index = patch("harness.catalog.catalog_tools.CATALOG_INDEX", self.index)
-        patch_dir.start()
-        patch_index.start()
-        self.addCleanup(patch_dir.stop)
-        self.addCleanup(patch_index.stop)
-
-    def test_read_catalog_finds_document_by_exact_path(self):
-        result = read_catalog(file_path="data/corpus/prepared/set/a.md")
-        self.assertEqual(result["result_count"], 1)
-        self.assertEqual(result["results"][0]["title"], "Alpha")
-
-    def test_read_catalog_searches_query_and_respects_part_filter(self):
-        result = read_catalog(query="city", top_k=1, part=2)
-        self.assertEqual(result["mode"], "query")
-        self.assertEqual(result["result_count"], 1)
-        self.assertEqual(result["results"][0]["file_path"], "set/b.md")
 
 
 class ScriptedModel(BaseLlm):
@@ -402,6 +373,33 @@ class AgentIntegrationTests(unittest.IsolatedAsyncioTestCase):
                 args = {"path": "pizza.md", "lines": lines}
                 normalize_read_arguments(tool, args, context)
                 self.assertEqual(args, {"path": "pizza.md", "lines": lines})
+
+    def test_read_document_aliases_can_be_resolved_from_matches(self):
+        tool = Mock(name="read_document")
+        tool.name = "read_document"
+        context = Mock()
+        context.invocation_id = "invocation"
+        response = SimpleNamespace(
+            name="ranked_keyword_search",
+            response={"matches": {"pizza": [{
+                "path": "docs/pizza.md",
+                "title": "Pizza",
+                "lines": [3],
+            }]}}
+        )
+        context.session.events = [SimpleNamespace(
+            invocation_id="invocation", content=SimpleNamespace(parts=[SimpleNamespace(function_response=response)])
+        )]
+        cases = (
+            ({"document": "Pizza", "keyword_lines": {"pizza": [3]}}, "docs/pizza.md"),
+            ({"document": "pizza.md", "keyword_lines": {"pizza": [3]}}, "docs/pizza.md"),
+            ({"path": "Pizza", "lines": "[3]"}, "docs/pizza.md"),
+        )
+        for args, expected_path in cases:
+            with self.subTest(args=args):
+                payload = dict(args)
+                normalize_read_arguments(tool, payload, context)
+                self.assertEqual(payload["document"], expected_path)
 
     def test_unrelated_errors_are_not_suppressed(self):
         self.assertIsNone(report_lexical_input_error(

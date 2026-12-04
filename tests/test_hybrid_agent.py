@@ -80,7 +80,5 @@ class HybridAgentTests(unittest.IsolatedAsyncioTestCase):
         self.assertIn("Paris", events[-1].content.parts[0].text)
         self.assertIn("Tower — tower.md", events[-1].content.parts[0].text)
         self.assertIn("Paragraph:\n    The tower is in Paris.", events[-1].content.parts[0].text)
-
-
 if __name__ == "__main__":
     unittest.main()

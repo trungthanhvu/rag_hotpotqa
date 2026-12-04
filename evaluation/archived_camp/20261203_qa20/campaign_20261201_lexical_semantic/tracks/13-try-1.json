@@ -1,0 +1,113 @@
+{
+  "question_id": 13,
+  "try": 1,
+  "session_id": "c1a8691d-60f3-4aee-a060-e3cba76caa0c",
+  "latency_s": 221.705,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_r7elrhz4",
+              "args": {
+                "prompt": "Was Artie Ziff a good prom date for Marge?"
+              },
+              "name": "key_word"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 29,
+        "prompt_token_count": 1815,
+        "total_token_count": 1844
+      },
+      "invocation_id": "e-309d8cec-5406-4aeb-b9ce-611ae23e1131",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "d4bdf30d-d991-458b-be40-ed250d2b63cc",
+      "timestamp": 1796122129.1423209
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_r7elrhz4",
+              "name": "key_word",
+              "response": {
+                "result": [
+                  "Artie",
+                  "Ziff",
+                  "Marge",
+                  "prom",
+                  "date"
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-309d8cec-5406-4aeb-b9ce-611ae23e1131",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "da1790bf-b5d9-4686-8754-f0feee4b65f2",
+      "timestamp": 1796122159.25295
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Cannot be answered from the passages.\n\nThere is no evidence in the provided passages to determine whether Artie Ziff was a good prom date for Marge."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 33,
+        "prompt_token_count": 755,
+        "total_token_count": 788
+      },
+      "invocation_id": "e-309d8cec-5406-4aeb-b9ce-611ae23e1131",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "07750ffe-ff2d-4856-891e-882f73254091",
+      "timestamp": 1796122272.639467
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "question_id": 11,
+  "try": 1,
+  "session_id": "897ac448-5e47-4f5c-bb7f-eca95d1bfd65",
+  "latency_s": 230.877,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_9xqv89wu",
+              "args": {
+                "prompt": "Dana White"
+              },
+              "name": "key_word"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 19,
+        "prompt_token_count": 1826,
+        "total_token_count": 1845
+      },
+      "invocation_id": "e-50d61000-f159-43e1-99e9-04dedd05a045",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "f25e9e8c-b676-430b-b359-a71e77cd6319",
+      "timestamp": 1796121900.353868
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_9xqv89wu",
+              "name": "key_word",
+              "response": {
+                "result": [
+                  "Dana",
+                  "White"
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-50d61000-f159-43e1-99e9-04dedd05a045",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "0439b0fb-dd69-4fdd-8d98-071265fb7801",
+      "timestamp": 1796121932.0995562
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The question cannot be answered from the retrieved evidence.\n\nThe question cannot be answered from the passages. No information is provided about the subscription-based video streaming service owned by the Ultimate Fighting Championship."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 33,
+        "prompt_token_count": 746,
+        "total_token_count": 779
+      },
+      "invocation_id": "e-50d61000-f159-43e1-99e9-04dedd05a045",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "1780794b-ac01-432d-a4a5-ec6211325083",
+      "timestamp": 1796122050.931204
+    }
+  ]
+}

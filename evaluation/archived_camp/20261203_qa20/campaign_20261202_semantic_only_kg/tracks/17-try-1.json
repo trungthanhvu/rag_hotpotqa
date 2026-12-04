@@ -1,0 +1,502 @@
+{
+  "question_id": 17,
+  "try": 1,
+  "session_id": "9139a5fc-1924-49e4-bc68-3c49c8ffa741",
+  "latency_s": 229.513,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_nl5h4w2x",
+              "args": {
+                "top_k": "5",
+                "query": "What was the occupation of the man who founded the Huffman Historic District which is a part of the Historic Inner East neighborhood in Dayton, Ohio, Unoited States?",
+                "entities": "null",
+                "hop": "null",
+                "hops": "null",
+                "depth": "1"
+              },
+              "name": "kg_expand"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 79,
+        "prompt_token_count": 1075,
+        "total_token_count": 1154
+      },
+      "invocation_id": "e-17c80016-1b6a-4131-a8e8-278b3d8735c6",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "b87d80ab-0fbd-4b87-a77c-b2c9802296a6",
+      "timestamp": 1796210089.533152
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_nl5h4w2x",
+              "name": "kg_expand",
+              "response": {
+                "query": "What was the occupation of the man who founded the Huffman Historic District which is a part of the Historic Inner East neighborhood in Dayton, Ohio, Unoited States?",
+                "requested_entities": [
+                  "null"
+                ],
+                "seed_entities": [
+                  "Null",
+                  "Huffman Historic District",
+                  "Historic Inner East",
+                  "Man Who",
+                  "Historic District",
+                  "Dayton",
+                  "District",
+                  "East",
+                  "Founded",
+                  "Historic",
+                  "Huffman",
+                  "Inner",
+                  "MAN",
+                  "Neighborhood",
+                  "Occupation",
+                  "Ohio",
+                  "Part",
+                  "States",
+                  "THE",
+                  "Was",
+                  "Which",
+                  "WHO"
+                ],
+                "hops": 1,
+                "top_k": 5,
+                "expanded_entities": [
+                  {
+                    "entity": "United States",
+                    "score": 18.700000000000003,
+                    "frequency": 5335
+                  },
+                  {
+                    "entity": "American",
+                    "score": 17.85,
+                    "frequency": 12888
+                  },
+                  {
+                    "entity": "November",
+                    "score": 12.500000000000004,
+                    "frequency": 3302
+                  },
+                  {
+                    "entity": "University",
+                    "score": 12.400000000000002,
+                    "frequency": 2096
+                  },
+                  {
+                    "entity": "After",
+                    "score": 11.55,
+                    "frequency": 2056
+                  },
+                  {
+                    "entity": "July",
+                    "score": 11.4,
+                    "frequency": 3095
+                  },
+                  {
+                    "entity": "June",
+                    "score": 11.200000000000001,
+                    "frequency": 3190
+                  },
+                  {
+                    "entity": "December",
+                    "score": 11.050000000000002,
+                    "frequency": 3103
+                  },
+                  {
+                    "entity": "August",
+                    "score": 11.0,
+                    "frequency": 3049
+                  },
+                  {
+                    "entity": "October",
+                    "score": 10.700000000000003,
+                    "frequency": 3362
+                  },
+                  {
+                    "entity": "District",
+                    "score": 10.600000000000003,
+                    "frequency": 372
+                  },
+                  {
+                    "entity": "German",
+                    "score": 10.250000000000002,
+                    "frequency": 1614
+                  },
+                  {
+                    "entity": "Ohio",
+                    "score": 10.15,
+                    "frequency": 411
+                  },
+                  {
+                    "entity": "January",
+                    "score": 9.950000000000001,
+                    "frequency": 3303
+                  },
+                  {
+                    "entity": "Located",
+                    "score": 9.650000000000002,
+                    "frequency": 253
+                  },
+                  {
+                    "entity": "September",
+                    "score": 9.450000000000001,
+                    "frequency": 3626
+                  },
+                  {
+                    "entity": "Pennsylvania",
+                    "score": 9.4,
+                    "frequency": 529
+                  },
+                  {
+                    "entity": "Street",
+                    "score": 9.1,
+                    "frequency": 244
+                  },
+                  {
+                    "entity": "New York",
+                    "score": 8.950000000000001,
+                    "frequency": 1613
+                  },
+                  {
+                    "entity": "Michigan",
+                    "score": 8.95,
+                    "frequency": 407
+                  },
+                  {
+                    "entity": "Washington",
+                    "score": 8.8,
+                    "frequency": 750
+                  },
+                  {
+                    "entity": "New York City",
+                    "score": 8.45,
+                    "frequency": 1210
+                  },
+                  {
+                    "entity": "French",
+                    "score": 8.449999999999998,
+                    "frequency": 1603
+                  },
+                  {
+                    "entity": "California",
+                    "score": 8.299999999999999,
+                    "frequency": 1720
+                  },
+                  {
+                    "entity": "May",
+                    "score": 8.25,
+                    "frequency": 3517
+                  }
+                ],
+                "candidate_documents": [
+                  {
+                    "source": "validation/1e/1e4702af75dc8df3f217c68f788953115f40c19c06a9b81890cb52c6392b282e.md",
+                    "score": 233.74374999999995,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/02/02ff91834226d72193cf93e914f084b128a8e9a40844d170af2963451efae361.md",
+                    "score": 190.50249999999997,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/02/02418c52d96c41b2423fc4e95ba2326bde0790d5bf7294daf26b79d6580f0b8f.md",
+                    "score": 188.18874999999997,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/07/07d6d12a5037432c1bfcc6dc62d19fd053e4835826e8d8cffde10d03a3a120b3.md",
+                    "score": 158.89500000000004,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/44/449527485aac58997ef883f31d132123a666f7c7247d1996f09175659d1dce79.md",
+                    "score": 153.525,
+                    "paragraph_hits": 1
+                  }
+                ],
+                "candidate_paragraphs": [
+                  {
+                    "paragraph_id": "validation/1e/1e4702af75dc8df3f217c68f788953115f40c19c06a9b81890cb52c6392b282e.md#p1",
+                    "score": 233.74374999999995,
+                    "source": "validation/1e/1e4702af75dc8df3f217c68f788953115f40c19c06a9b81890cb52c6392b282e.md",
+                    "title": "List of Italian-American neighborhoods",
+                    "preview": "In the United States there are large concentrations of Italians in many metropolitan areas of the United States. The most comprehensive look at all of these neighborhoods can be seen at the Italian Enclaves Facebook page. In particular, states such as New York, Rhode Island, Conn",
+                    "entities": [
+                      "According",
+                      "America",
+                      "Americans",
+                      "Baltimore",
+                      "Boston",
+                      "Buffalo",
+                      "California",
+                      "Chicago",
+                      "Cleveland",
+                      "Communities",
+                      "Connecticut",
+                      "Detroit",
+                      "Erie",
+                      "Florida",
+                      "Illinois",
+                      "Italian",
+                      "Italian Americans",
+                      "Italian Enclaves Facebook",
+                      "Italians",
+                      "Italy",
+                      "Kansas City",
+                      "Louis",
+                      "Louisiana",
+                      "Massachusetts",
+                      "Michigan",
+                      "Milwaukee",
+                      "New Jersey",
+                      "New Orleans",
+                      "New York City",
+                      "New York Harbor",
+                      "New York Metropolitan Area",
+                      "North End",
+                      "Ohio",
+                      "Pennsylvania",
+                      "Philadelphia",
+                      "Pittsburgh",
+                      "Providence",
+                      "Rhode Island",
+                      "South Philadelphia",
+                      "United Census Bureau",
+                      "Youngstown"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/02/02ff91834226d72193cf93e914f084b128a8e9a40844d170af2963451efae361.md#p1",
+                    "score": 190.50249999999997,
+                    "source": "validation/02/02ff91834226d72193cf93e914f084b128a8e9a40844d170af2963451efae361.md",
+                    "title": "R. Nicholas Burns",
+                    "preview": "R. Nicholas Burns (born January 28, 1956) is a university professor, columnist, lecturer and former American diplomat. He is currently Professor of the Practice of Diplomacy and International Politics at Harvard's John F. Kennedy School of Government and a member of the Board of ",
+                    "entities": [
+                      "American",
+                      "April",
+                      "Board",
+                      "Burns",
+                      "Bush",
+                      "Center",
+                      "Chatham House",
+                      "Congress",
+                      "Council",
+                      "Department",
+                      "Director",
+                      "Directors",
+                      "During",
+                      "Foreign Relations",
+                      "Future",
+                      "Government",
+                      "Harvard",
+                      "In July",
+                      "Inc",
+                      "India",
+                      "January",
+                      "John",
+                      "March",
+                      "Middle East",
+                      "Practice",
+                      "Presidency",
+                      "President George",
+                      "Professor",
+                      "Science",
+                      "Secretary",
+                      "Senate",
+                      "State",
+                      "Study",
+                      "United States Department",
+                      "Washington"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/02/02418c52d96c41b2423fc4e95ba2326bde0790d5bf7294daf26b79d6580f0b8f.md#p1",
+                    "score": 188.18874999999997,
+                    "source": "validation/02/02418c52d96c41b2423fc4e95ba2326bde0790d5bf7294daf26b79d6580f0b8f.md",
+                    "title": "Levette J. Davidson",
+                    "preview": "Levette J. Davidson was a nationally acclaimed expert in folklore, especially that of Colorado and the West. He was born in Eureka, Illinois May 16, 1894, one of four children. Because his grand uncle was past-President of Eureka College, a Christian seminary, Davidson was \"reare",
+                    "entities": [
+                      "Additionally",
+                      "August",
+                      "Because",
+                      "Before",
+                      "Chancellor",
+                      "Christian",
+                      "Colorado",
+                      "Davidson",
+                      "Denver",
+                      "England",
+                      "English",
+                      "English Department",
+                      "Forty",
+                      "Harvard University",
+                      "His",
+                      "Illinois",
+                      "March",
+                      "Mary",
+                      "May",
+                      "Michigan",
+                      "Once",
+                      "Phi Beta Kappa",
+                      "President",
+                      "Shakespeare",
+                      "There",
+                      "University",
+                      "West",
+                      "Western",
+                      "World War"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/07/07d6d12a5037432c1bfcc6dc62d19fd053e4835826e8d8cffde10d03a3a120b3.md#p1",
+                    "score": 158.89500000000004,
+                    "source": "validation/07/07d6d12a5037432c1bfcc6dc62d19fd053e4835826e8d8cffde10d03a3a120b3.md",
+                    "title": "U.S. Route 1",
+                    "preview": "U.S. Route 1 (US 1) is a major north–south U.S. Highway that serves the East Coast of the United States. It runs 2,369 mi , from Fort Kent, Maine, at the Canada–US border, south to Key West, Florida, making it the longest north–south road in the United States. US 1 is generally p",
+                    "entities": [
+                      "Baltimore",
+                      "Boston",
+                      "Canada",
+                      "East Coast",
+                      "Florida",
+                      "Highway",
+                      "Interstate",
+                      "Jacksonville",
+                      "Key West",
+                      "Maine",
+                      "Miami",
+                      "New England",
+                      "New York City",
+                      "Petersburg",
+                      "Philadelphia",
+                      "Richmond",
+                      "Route",
+                      "United States",
+                      "Virginia",
+                      "Washington",
+                      "Wilmington"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/44/449527485aac58997ef883f31d132123a666f7c7247d1996f09175659d1dce79.md#p1",
+                    "score": 153.525,
+                    "source": "validation/44/449527485aac58997ef883f31d132123a666f7c7247d1996f09175659d1dce79.md",
+                    "title": "Robert Nyce",
+                    "preview": "Robert E. Nyce is a former Republican member of the Pennsylvania House of Representatives. A graduate of Northampton Area Senior High School, Northampton, PA and Moravian College, Bethlehem, PA for over twenty years he was a tax professional working at Lehigh Portland Cement Comp",
+                    "entities": [
+                      "Allentown",
+                      "Arlington",
+                      "Army",
+                      "Authority",
+                      "Board",
+                      "Chairman",
+                      "City",
+                      "Commission",
+                      "Directors",
+                      "Education",
+                      "Eisenhower",
+                      "Finance",
+                      "Fish",
+                      "Following",
+                      "Game",
+                      "Having",
+                      "House",
+                      "Inc",
+                      "Kennedy",
+                      "Kentucky",
+                      "Pennsylvania",
+                      "Pennsylvania House",
+                      "President Dwight",
+                      "Reading",
+                      "Representatives",
+                      "Republican",
+                      "Robert",
+                      "School",
+                      "State Representative",
+                      "Treasurer",
+                      "Vice President",
+                      "Washington",
+                      "While"
+                    ]
+                  }
+                ],
+                "total_candidates": 5
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-17c80016-1b6a-4131-a8e8-278b3d8735c6",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "4948d032-ff28-4815-99cd-e44fd859f33b",
+      "timestamp": 1796210089.877385
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The question cannot be answered from the passages.\n\nThere are no passages provided to establish the occupation of the man who founded the Huffman Historic District."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 150,
+        "prompt_token_count": 3120,
+        "total_token_count": 3270
+      },
+      "invocation_id": "e-17c80016-1b6a-4131-a8e8-278b3d8735c6",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "34a0b1de-f4d1-479d-9f80-7c46efb89b2a",
+      "timestamp": 1796210175.4565482
+    }
+  ]
+}

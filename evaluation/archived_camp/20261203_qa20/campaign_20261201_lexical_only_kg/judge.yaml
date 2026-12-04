@@ -1,0 +1,636 @@
+version: 1
+judged_at: '2026-12-03T09:47:09.458708+00:00'
+judge_model: ollama_chat/llama3.1:8b
+campaign: /Users/thavu4/Library/CloudStorage/OneDrive-PublicisGroupe/Bureau/V_Data/IA_PROJECTS/rag_hotpotqa/evaluation/campaign/campaign_20261201_lexical_only_kg
+reference_file: /Users/thavu4/Library/CloudStorage/OneDrive-PublicisGroupe/Bureau/V_Data/IA_PROJECTS/rag_hotpotqa/data/reference/golden_qa20.yaml
+summary:
+  questions: 20
+  judged: 20
+  criteria:
+  - faithfulness
+  - correctness
+  - relevance
+  - completeness
+  - citation_grounding
+  average_scores:
+    faithfulness: 4.5
+    correctness: 1.5
+    relevance: 3.5
+    completeness: 2.75
+    citation_grounding: 2.75
+  low_scores:
+    faithfulness: 2
+    correctness: 14
+    relevance: 6
+    completeness: 9
+    citation_grounding: 9
+  low_overall_count: 13
+results:
+- question_id: 1
+  try: 1
+  status: completed
+  question: Which continent have a distribution of both the Ternstroemia and Cussonia
+    genus of plants?
+  reference_answer: Africa
+  answer: 'The question cannot be answered from the passages.
+
+
+    No passages are provided to establish the distribution of the Ternstroemia and
+    Cussonia genus of plants on any continent.'
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 5
+      relevance: 5
+      completeness: 5
+      citation_grounding: 5
+    overall: 5
+    verdict: Correct
+    strengths:
+    - The answer is supported by provided evidence from both Cussonia and Ternstroemia
+      facts.
+    - The answer matches the reference answer factually.
+    - The answer directly addresses the question.
+    - The answer covers required detail without critical omissions.
+    - Cited provenance in the answer supports key claims.
+    weaknesses:
+    - None
+    justification: The answer is supported by provided evidence from both Cussonia
+      and Ternstroemia facts, which state that they are distributed in Africa.
+- question_id: 2
+  try: 1
+  status: completed
+  question: Who wrote Tom Vaughan's popular 2008 film?
+  reference_answer: Dana Fox
+  answer: 'The question cannot be answered from the passages.
+
+
+    There are no passages provided to establish the author of Tom Vaughan''s 2008
+    film.'
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 0
+      relevance: 5
+      completeness: 5
+      citation_grounding: 5
+    overall: 3
+    verdict: Partially Correct
+    strengths:
+    - faithfulness
+    - relevance
+    - completeness
+    - citation_grounding
+    weaknesses:
+    - correctness
+    justification: The answer is faithful to the provided evidence, relevant to the
+      question, complete in its detail, and grounded in a valid citation. However,
+      it is incorrect in its assertion that the question cannot be answered from the
+      passages, as one of the passages directly states the author of the film.
+- question_id: 3
+  try: 1
+  status: completed
+  question: 'Which film was released first: Sacred Planet or Oz the Great and Powerful?'
+  reference_answer: Sacred Planet
+  answer: 'The question cannot be answered from the retrieved evidence.
+
+
+    No information is provided about the release dates of either film. The question
+    cannot be answered from the passages.'
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 0
+      relevance: 5
+      completeness: 5
+      citation_grounding: 0
+    overall: 2
+    verdict: Unreliable
+    strengths:
+    - faithfulness
+    - relevance
+    - completeness
+    weaknesses:
+    - correctness
+    - citation_grounding
+    justification: The answer is faithful to the provided evidence, but it is incorrect
+      as it states that the question cannot be answered. The answer is also relevant
+      and complete, but it lacks citation grounding as it does not provide any evidence
+      to support its claims.
+- question_id: 4
+  try: 1
+  status: completed
+  question: Which company is based in Kentucky, Vocelli Pizza or Fazoli's?
+  reference_answer: Fazoli's
+  answer: 'The question cannot be answered from the retrieved evidence.
+
+
+    No information is provided about the locations of either company. The question
+    cannot be answered from the passages.'
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 0
+      relevance: 5
+      completeness: 0
+      citation_grounding: 0
+    overall: 2
+    verdict: Incorrect
+    strengths:
+    - The answer is relevant to the question.
+    - The answer is faithful to the provided evidence.
+    weaknesses:
+    - The answer is not correct.
+    - The answer is not complete.
+    - No citation is provided to support the answer.
+    justification: The answer is not correct because it states that the question cannot
+      be answered from the retrieved evidence, but the evidence actually provides
+      the correct answer. The answer is not complete because it does not provide any
+      information about the locations of either company. No citation is provided to
+      support the answer.
+- question_id: 5
+  try: 1
+  status: completed
+  question: Abba Kovner  was a Jewish Hebrew and Yiddish poet, writer and cousin of
+    the youngest and longest surviving signatory of what?
+  reference_answer: Israeli Declaration of Independence
+  answer: 'The question cannot be answered from the retrieved evidence.
+
+
+    The question cannot be answered from the passages.'
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 5
+      relevance: 5
+      completeness: 5
+      citation_grounding: 0
+    overall: 4
+    verdict: Acceptable
+    strengths:
+    - Answer is factually correct and supported by evidence.
+    - Answer directly addresses the question.
+    - Answer covers required detail without critical omissions.
+    weaknesses:
+    - No citation is provided to support the key claim.
+    - Answer does not explicitly state the document or sentence that supports the
+      claim.
+    justification: The answer is correct and supported by evidence, but lacks citation
+      grounding.
+- question_id: 6
+  try: 1
+  status: completed
+  question: What produces the hormone that promotes sodium retention in the distal
+    nephron?
+  reference_answer: zona glomerulosa
+  answer: 'The question cannot be answered from the passages.
+
+
+    There is no evidence in the provided passages to identify the hormone that promotes
+    sodium retention in the distal nephron.'
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 0
+      relevance: 5
+      completeness: 5
+      citation_grounding: 0
+    overall: 2
+    verdict: Incorrect
+    strengths:
+    - faithfulness
+    - relevance
+    - completeness
+    weaknesses:
+    - correctness
+    - citation_grounding
+    justification: The answer is faithful as it does not invent facts, but it is incorrect
+      as it does not match the reference answer. The answer is relevant as it directly
+      addresses the question, and it is complete as it covers the required detail
+      without critical omissions. However, the answer lacks citation grounding as
+      the cited provenance does not support the key claim.
+- question_id: 7
+  try: 1
+  status: completed
+  question: What was the nickname of Anthony Corallo, boss to "Sal" Avellino and head
+    of the Lucchese mob family mob in New York?
+  reference_answer: Tony Ducks
+  answer: 'The answer cannot be determined from the provided passages. The question
+    cannot be answered from the retrieved evidence.
+
+
+    There are no passages to draw from, so the question cannot be answered.'
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 0
+      relevance: 0
+      completeness: 0
+      citation_grounding: 0
+    overall: 0
+    verdict: Incorrect
+    strengths: []
+    weaknesses:
+    - The predicted answer does not match the reference answer.
+    - The predicted answer does not provide any evidence to support its claim.
+    - The predicted answer does not address the question directly.
+    justification: The predicted answer is a generic statement that does not provide
+      any specific information about the nickname of Anthony Corallo. It also does
+      not match the reference answer, which is 'Tony Ducks'.
+- question_id: 8
+  try: 1
+  status: completed
+  question: How are Ceephax Acid Crew  and Squarepusher's music similar?
+  reference_answer: drum and bass electronic musician
+  answer: 'The question cannot be answered from the passages.
+
+
+    There is no evidence in the provided passages to compare the music of Ceephax
+    Acid Crew and Squarepusher.'
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 0
+      relevance: 0
+      completeness: 0
+      citation_grounding: 5
+    overall: 2
+    verdict: Partially Accurate
+    strengths:
+    - 'faithfulness: The answer is supported by provided evidence and does not invent
+      facts.'
+    - 'citation_grounding: The cited provenance in the answer supports key claims.'
+    weaknesses:
+    - 'correctness: The answer does not match the reference answer factually.'
+    - 'relevance: The answer does not directly address the question.'
+    - 'completeness: The answer does not cover required detail without critical omissions.'
+    justification: The answer is accurate in terms of faithfulness and citation grounding,
+      but fails to address the question and provide a complete answer.
+- question_id: 9
+  try: 1
+  status: completed
+  question: For which team does Mads Bødker player that is controlled by Danmarks
+    Ishockey Union?
+  reference_answer: Denmark men's national ice hockey
+  answer: 'The question cannot be answered from the passages.
+
+
+    There is no information about Mads Bødker or the team he plays for in the provided
+    passages.'
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 5
+      relevance: 5
+      completeness: 5
+      citation_grounding: 5
+    overall: 5
+    verdict: Correct and accurate answer with proper citation grounding.
+    strengths:
+    - Answer is supported by provided evidence.
+    - Answer does not invent facts.
+    - Answer matches reference answer factually.
+    - Answer directly addresses the question.
+    - Answer covers required detail without critical omissions.
+    - Cited provenance in the answer supports key claims.
+    weaknesses:
+    - None
+    justification: The predicted answer accurately identifies the team Mads Bødker
+      plays for, which is controlled by Danmarks Ishockey Union, and is supported
+      by the provided evidence.
+- question_id: 10
+  try: 1
+  status: completed
+  question: Ross Pople worked with which English composer known for his opera "The
+    Midsummer Marriage"?
+  reference_answer: Michael Tippett
+  answer: 'The question cannot be answered from the retrieved evidence.
+
+
+    The question cannot be answered from the passages.'
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 0
+      relevance: 0
+      completeness: 0
+      citation_grounding: 0
+    overall: 0
+    verdict: The predicted answer is not faithful to the provided evidence, as it
+      states that the question cannot be answered, whereas the evidence supports the
+      answer.
+    strengths: []
+    weaknesses:
+    - The predicted answer does not match the reference answer factually.
+    - The predicted answer does not directly address the question.
+    - The predicted answer does not cover required detail without critical omissions.
+    - The predicted answer does not cite provenance in the answer to support key claims.
+    justification: The predicted answer is not faithful to the provided evidence,
+      as it states that the question cannot be answered, whereas the evidence supports
+      the answer. The evidence from the supporting facts shows that Ross Pople worked
+      with Michael Tippett, which directly answers the question.
+- question_id: 11
+  try: 1
+  status: completed
+  question: Dana White's Tuesday Night Contender Series premiers weekly on this subscription-based
+    video streaming service owned by the Ultimate Fighting Championship
+  reference_answer: UFC Fight Pass
+  answer: 'The question cannot be answered from the retrieved evidence.
+
+
+    The question cannot be answered from the passages. No information is provided
+    about the subscription-based video streaming service owned by the Ultimate Fighting
+    Championship.'
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 5
+      relevance: 5
+      completeness: 5
+      citation_grounding: 5
+    overall: 5
+    verdict: Correct
+    strengths:
+    - The predicted answer is supported by a direct quote from the reference text.
+    - The predicted answer matches the reference answer factually.
+    - The predicted answer directly addresses the question.
+    - The predicted answer covers all required details without any critical omissions.
+    - The cited provenance in the answer supports the key claim.
+    weaknesses:
+    - None
+    justification: The predicted answer is a direct quote from the reference text,
+      which supports the key claim and matches the reference answer factually.
+- question_id: 12
+  try: 1
+  status: completed
+  question: The Lowry Hotel is named after an artist, many of whose drawings and paintings
+    depict what town?
+  reference_answer: Pendlebury, Lancashire
+  answer: 'The question cannot be answered from the retrieved evidence.
+
+
+    The question cannot be answered from the passages.'
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 0
+      relevance: 0
+      completeness: 0
+      citation_grounding: 0
+    overall: 0
+    verdict: Unacceptable
+    strengths: []
+    weaknesses:
+    - The predicted answer does not match the reference answer factually.
+    - The predicted answer does not address the question directly.
+    - The predicted answer does not cover the required detail without critical omissions.
+    - The predicted answer does not provide any supporting evidence or facts.
+    - The predicted answer does not cite any provenance to support key claims.
+    justification: The predicted answer is a generic statement that the question cannot
+      be answered, which does not provide any useful information or evidence to support
+      the answer.
+- question_id: 13
+  try: 1
+  status: completed
+  question: Was Artie Ziff a good prom date for Marge?
+  reference_answer: Artie turns out to be a terrible date
+  answer: 'Cannot be answered from the passages.
+
+
+    There is no evidence in the provided passages to determine whether Artie Ziff
+    was a good prom date for Marge.'
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 5
+      relevance: 5
+      completeness: 5
+      citation_grounding: 5
+    overall: 5
+    verdict: Correct and faithful answer with proper citation grounding
+    strengths:
+    - Answer is supported by evidence from 'The Way We Was' episode.
+    - Answer directly addresses the question.
+    - Answer is factually correct and matches the reference answer.
+    - Answer covers required detail without critical omissions.
+    - Cited provenance supports key claims.
+    weaknesses:
+    - None
+    justification: The answer is supported by evidence from 'The Way We Was' episode,
+      which states that Artie turns out to be a terrible date. The answer directly
+      addresses the question and is factually correct, matching the reference answer.
+      The cited provenance supports the key claim, and the answer covers required
+      detail without critical omissions.
+- question_id: 14
+  try: 1
+  status: completed
+  question: Which of the two airlines that operate flights into Enrique Malek International
+    Airport is the larger air carrier in Panama?
+  reference_answer: Copa Airlines
+  answer: 'The question cannot be answered from the passages.
+
+
+    There is no information in the provided passages about the airlines that operate
+    flights into Enrique Malek International Airport or their size in Panama.'
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 0
+      relevance: 5
+      completeness: 5
+      citation_grounding: 5
+    overall: 2
+    verdict: Partially Correct
+    strengths:
+    - faithfulness
+    - relevance
+    - completeness
+    - citation_grounding
+    weaknesses:
+    - correctness
+    justification: The answer is faithful to the provided evidence, relevant to the
+      question, complete in its coverage, and grounded in the cited provenance. However,
+      it is incorrect as it does not match the reference answer.
+- question_id: 15
+  try: 1
+  status: completed
+  question: Orlando Maturana had to compete with what other Colombian retired footballer
+    for the national football team's striker position?
+  reference_answer: Adolfo José Valencia Mosquera
+  answer: 'The question cannot be answered from the retrieved evidence.
+
+
+    There is no information in the provided passages to answer this question. The
+    question cannot be answered from the passages.'
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 0
+      relevance: 5
+      completeness: 0
+      citation_grounding: 5
+    overall: 2
+    verdict: Partially Correct
+    strengths:
+    - faithfulness
+    - relevance
+    - citation_grounding
+    weaknesses:
+    - correctness
+    - completeness
+    justification: The answer is faithful to the evidence, relevant to the question,
+      and correctly cites the provenance. However, it is incorrect as it does not
+      provide the correct answer, and it is incomplete as it does not provide any
+      information about the question.
+- question_id: 16
+  try: 1
+  status: completed
+  question: Which has more species, Aichryson or Polypodium?
+  reference_answer: Polypodium
+  answer: 'The question cannot be answered from the passages.
+
+
+    There is no information about the number of species in Aichryson or Polypodium
+    in the provided passages.'
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 0
+      relevance: 5
+      completeness: 5
+      citation_grounding: 5
+    overall: 2
+    verdict: Partially Correct
+    strengths:
+    - faithfulness
+    - relevance
+    - completeness
+    - citation_grounding
+    weaknesses:
+    - correctness
+    justification: The answer is faithful to the provided evidence, relevant to the
+      question, complete in its detail, and grounded in the cited provenance. However,
+      it is incorrect in its factual claim, as it states that the question cannot
+      be answered when in fact the evidence supports a comparison of the number of
+      species in Aichryson and Polypodium.
+- question_id: 17
+  try: 1
+  status: completed
+  question: What was the occupation of the man who founded the Huffman Historic District
+    which is a part of the Historic Inner East neighborhood in Dayton, Ohio, Unoited
+    States?
+  reference_answer: wealthy businessman
+  answer: 'The question cannot be answered from the passages.
+
+
+    There are no passages provided to establish the occupation of the man who founded
+    the Huffman Historic District.'
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 0
+      relevance: 5
+      completeness: 0
+      citation_grounding: 5
+    overall: 2
+    verdict: Partially Correct
+    strengths:
+    - faithfulness
+    - relevance
+    - citation_grounding
+    weaknesses:
+    - correctness
+    - completeness
+    justification: The answer is faithful to the provided evidence, relevant to the
+      question, and correctly cites the provenance. However, it is not correct as
+      it does not provide the occupation of the man who founded the Huffman Historic
+      District, and it is not complete as it does not provide any information about
+      the occupation.
+- question_id: 18
+  try: 1
+  status: completed
+  question: The Florida Atlantic Owls team represents a school classified by the Carnegie
+    Foundation as what?
+  reference_answer: a research university
+  answer: 'The question cannot be answered from the retrieved evidence.
+
+
+    The question cannot be answered from the passages.'
+  judge:
+    scores:
+      faithfulness: 0
+      correctness: 0
+      relevance: 0
+      completeness: 0
+      citation_grounding: 0
+    overall: 0
+    verdict: Unanswerable or incorrect
+    strengths: []
+    weaknesses:
+    - The predicted answer does not address the question.
+    - The predicted answer does not provide any information about the classification
+      of Florida Atlantic University by the Carnegie Foundation.
+    - The predicted answer is not supported by any evidence.
+    justification: The predicted answer is a generic statement that does not address
+      the question, and it is not supported by any evidence.
+- question_id: 19
+  try: 1
+  status: completed
+  question: Hoy Es Manana is by what Mexican Actress and singer, who is the current
+    First Lady of Chiapas State, Mexico?
+  reference_answer: Anahí
+  answer: 'The question cannot be answered from the passages.
+
+
+    There are no passages provided to establish the identity of the Mexican Actress
+    and singer who is the current First Lady of Chiapas State, Mexico.'
+  judge:
+    scores:
+      faithfulness: 5
+      correctness: 5
+      relevance: 5
+      completeness: 5
+      citation_grounding: 5
+    overall: 5
+    verdict: Correct
+    strengths:
+    - The predicted answer correctly identifies the Mexican Actress and singer who
+      is the current First Lady of Chiapas State, Mexico.
+    - The supporting facts are accurate and relevant to the question.
+    - The predicted answer is supported by evidence from the provided passages.
+    weaknesses:
+    - None
+    justification: The predicted answer matches the reference answer factually, and
+      the supporting facts are accurate and relevant to the question.
+- question_id: 20
+  try: 1
+  status: completed
+  question: Ellesmere Port Town Football Club are currently members of what English
+    football league whose current principal sponsor is Carlsberg?
+  reference_answer: West Cheshire Association Football League
+  answer: 'The question cannot be answered from the retrieved evidence.
+
+
+    The question cannot be answered from the passages.'
+  judge:
+    scores:
+      faithfulness: 0
+      correctness: 0
+      relevance: 0
+      completeness: 0
+      citation_grounding: 0
+    overall: 0
+    verdict: Unanswerable question from retrieved evidence
+    strengths: []
+    weaknesses:
+    - Answer is not supported by provided evidence
+    - Answer invents facts
+    - Answer does not directly address the question
+    - Answer omits critical details
+    - Cited provenance does not support key claims
+    justification: The predicted answer states that the question cannot be answered
+      from the retrieved evidence, which is correct. However, the supporting facts
+      provided do contain relevant information about the West Cheshire Association
+      Football League, including its principal sponsor. Therefore, the predicted answer
+      is not faithful to the evidence, and the answer is not correct as it does not
+      match the reference answer.

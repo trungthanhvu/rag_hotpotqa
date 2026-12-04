@@ -1,0 +1,580 @@
+{
+  "question_id": 10,
+  "try": 1,
+  "session_id": "3fe5a729-b0f2-4e2c-a56a-d455a65ffa9a",
+  "latency_s": 197.091,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_eupurhlb",
+              "args": {
+                "query": "Ross Pople worked with which English composer known for his opera ",
+                "entities": "null",
+                "hop": "null",
+                "hops": "null",
+                "depth": "1",
+                "top_k": "5"
+              },
+              "name": "kg_expand"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 60,
+        "prompt_token_count": 1061,
+        "total_token_count": 1121
+      },
+      "invocation_id": "e-aef1183b-fa61-4f69-acac-cdd7283a1f74",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "af33c8e7-a96a-4f6e-a284-5278ebe7ee34",
+      "timestamp": 1796209565.426477
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_eupurhlb",
+              "name": "kg_expand",
+              "response": {
+                "query": "Ross Pople worked with which English composer known for his opera",
+                "requested_entities": [
+                  "null"
+                ],
+                "seed_entities": [
+                  "Null",
+                  "Ross Pople",
+                  "Composer",
+                  "English",
+                  "His",
+                  "Known",
+                  "Opera",
+                  "Ross",
+                  "Which"
+                ],
+                "hops": 1,
+                "top_k": 5,
+                "expanded_entities": [
+                  {
+                    "entity": "American",
+                    "score": 24.35000000000001,
+                    "frequency": 12888
+                  },
+                  {
+                    "entity": "British",
+                    "score": 17.200000000000003,
+                    "frequency": 2653
+                  },
+                  {
+                    "entity": "French",
+                    "score": 15.950000000000005,
+                    "frequency": 1603
+                  },
+                  {
+                    "entity": "German",
+                    "score": 15.950000000000005,
+                    "frequency": 1614
+                  },
+                  {
+                    "entity": "United States",
+                    "score": 15.450000000000001,
+                    "frequency": 5335
+                  },
+                  {
+                    "entity": "May",
+                    "score": 14.950000000000001,
+                    "frequency": 3517
+                  },
+                  {
+                    "entity": "University",
+                    "score": 13.700000000000003,
+                    "frequency": 2096
+                  },
+                  {
+                    "entity": "England",
+                    "score": 13.600000000000005,
+                    "frequency": 1569
+                  },
+                  {
+                    "entity": "January",
+                    "score": 13.600000000000003,
+                    "frequency": 3303
+                  },
+                  {
+                    "entity": "April",
+                    "score": 13.300000000000004,
+                    "frequency": 3244
+                  },
+                  {
+                    "entity": "July",
+                    "score": 13.200000000000003,
+                    "frequency": 3095
+                  },
+                  {
+                    "entity": "His",
+                    "score": 13.0,
+                    "frequency": 2401
+                  },
+                  {
+                    "entity": "After",
+                    "score": 12.800000000000002,
+                    "frequency": 2056
+                  },
+                  {
+                    "entity": "Italian",
+                    "score": 12.350000000000003,
+                    "frequency": 934
+                  },
+                  {
+                    "entity": "March",
+                    "score": 12.350000000000003,
+                    "frequency": 3347
+                  },
+                  {
+                    "entity": "September",
+                    "score": 11.950000000000001,
+                    "frequency": 3626
+                  },
+                  {
+                    "entity": "London",
+                    "score": 11.400000000000002,
+                    "frequency": 1196
+                  },
+                  {
+                    "entity": "December",
+                    "score": 11.35,
+                    "frequency": 3103
+                  },
+                  {
+                    "entity": "October",
+                    "score": 11.200000000000003,
+                    "frequency": 3362
+                  },
+                  {
+                    "entity": "June",
+                    "score": 11.000000000000002,
+                    "frequency": 3190
+                  },
+                  {
+                    "entity": "November",
+                    "score": 10.95,
+                    "frequency": 3302
+                  },
+                  {
+                    "entity": "August",
+                    "score": 10.55,
+                    "frequency": 3049
+                  },
+                  {
+                    "entity": "Japanese",
+                    "score": 10.450000000000003,
+                    "frequency": 1002
+                  },
+                  {
+                    "entity": "February",
+                    "score": 10.3,
+                    "frequency": 2859
+                  },
+                  {
+                    "entity": "However",
+                    "score": 10.200000000000001,
+                    "frequency": 1086
+                  }
+                ],
+                "candidate_documents": [
+                  {
+                    "source": "validation/02/02418c52d96c41b2423fc4e95ba2326bde0790d5bf7294daf26b79d6580f0b8f.md",
+                    "score": 271.04375,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/01/01d225882f3f24137f529241e94556fc4d4d7f9b0ef228446f50a3b1b3bfe008.md",
+                    "score": 242.5799999999998,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/04/04242be415f52ddd42356712e3946785c20e54512dd5fb553cdcee23d9df2577.md",
+                    "score": 237.15250000000003,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/02/02ff91834226d72193cf93e914f084b128a8e9a40844d170af2963451efae361.md",
+                    "score": 235.45500000000004,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/00/003e054947de921437de1d1966d176f74bd464b8a88671df8b4c42ca1142a157.md",
+                    "score": 201.07999999999998,
+                    "paragraph_hits": 1
+                  }
+                ],
+                "candidate_paragraphs": [
+                  {
+                    "paragraph_id": "validation/02/02418c52d96c41b2423fc4e95ba2326bde0790d5bf7294daf26b79d6580f0b8f.md#p1",
+                    "score": 271.04375,
+                    "source": "validation/02/02418c52d96c41b2423fc4e95ba2326bde0790d5bf7294daf26b79d6580f0b8f.md",
+                    "title": "Levette J. Davidson",
+                    "preview": "Levette J. Davidson was a nationally acclaimed expert in folklore, especially that of Colorado and the West. He was born in Eureka, Illinois May 16, 1894, one of four children. Because his grand uncle was past-President of Eureka College, a Christian seminary, Davidson was \"reare",
+                    "entities": [
+                      "Additionally",
+                      "American Dialect Society",
+                      "American Folklore Society",
+                      "August",
+                      "Because",
+                      "Before",
+                      "Chancellor",
+                      "Christian",
+                      "Colorado",
+                      "Colorado State Historical Society",
+                      "Davidson",
+                      "Denver",
+                      "Denver Posse",
+                      "England",
+                      "English",
+                      "English Department",
+                      "Eureka",
+                      "Eureka College",
+                      "Forty",
+                      "Harvard University",
+                      "His",
+                      "Illinois",
+                      "Illinois May",
+                      "Intelligence",
+                      "Levette",
+                      "Levette Davidson",
+                      "March",
+                      "Mary",
+                      "May",
+                      "Michigan",
+                      "Modern Languages Association",
+                      "Once",
+                      "Phi Beta Kappa",
+                      "President",
+                      "Rocky Mountain Tales",
+                      "Shakespeare",
+                      "Shakespeare Quarterly",
+                      "Sixth Division",
+                      "Tenth Infantry",
+                      "There",
+                      "University",
+                      "University Lecturer",
+                      "University Senate",
+                      "West",
+                      "Western",
+                      "Western American",
+                      "Westerners",
+                      "World War"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/01/01d225882f3f24137f529241e94556fc4d4d7f9b0ef228446f50a3b1b3bfe008.md#p1",
+                    "score": 242.5799999999998,
+                    "source": "validation/01/01d225882f3f24137f529241e94556fc4d4d7f9b0ef228446f50a3b1b3bfe008.md",
+                    "title": "Sati Shankar Singh",
+                    "preview": "Dr Sati Shankar Singh is currently Director, ICAR-Agricultural Technology Application Research Institute, Kolkata. He was born in 1959 in Gonda U.P. He is B.Sc. (Ag) from CSAUAT Kanpur U.P. and M.Sc. (Ag) & Ph.D. (Agronomy) from NDUAT Faizabad U.P. Dr. Singh was Junior Scientist-",
+                    "entities": [
+                      "Agricultural Extension",
+                      "Agricultural Technology Application Research",
+                      "Agronomy",
+                      "April",
+                      "Assistant Professor",
+                      "Australia",
+                      "Award",
+                      "Bangladesh",
+                      "Bihar",
+                      "BMGF",
+                      "Book Chapters",
+                      "CIMMYT",
+                      "CIMMYT Mexico",
+                      "Cornel University",
+                      "Crop Improvement",
+                      "Crop Management",
+                      "Crop Production",
+                      "Crop Research",
+                      "CSAUAT Kanpur",
+                      "December",
+                      "DFID",
+                      "Director",
+                      "Division",
+                      "Dr Sati Shankar Singh",
+                      "East Angelia",
+                      "Eastern India",
+                      "European Union",
+                      "Excellent Team Research Award",
+                      "Extension Folders",
+                      "FAI Award",
+                      "Farming System Research Extension",
+                      "Fellow",
+                      "Ford Foundation",
+                      "Gonda",
+                      "Govt",
+                      "Head",
+                      "His",
+                      "Home Affairs",
+                      "ICAR",
+                      "ICAR RCER",
+                      "ICAR Rothamsted",
+                      "IFAD",
+                      "IFS",
+                      "IIPR",
+                      "Improvement",
+                      "India",
+                      "Indian Society",
+                      "Institute",
+                      "Integrated Farming Systems",
+                      "IRRI",
+                      "IRRI Philippines",
+                      "IVLP",
+                      "January",
+                      "Junior Scientist",
+                      "Kanpur",
+                      "Kolkata",
+                      "Koraput",
+                      "Lab",
+                      "Land",
+                      "Livelihood Development",
+                      "Master Trainer",
+                      "Mexico",
+                      "Ministry",
+                      "NAIP III",
+                      "Natural Resource Management",
+                      "NDUAT Faizabad",
+                      "Nepal",
+                      "Odisha",
+                      "Of India",
+                      "Operational Research Project",
+                      "Papers",
+                      "Patna",
+                      "Philippines",
+                      "Popular Articles",
+                      "Proceedings",
+                      "Pusa",
+                      "Rajeev Gandhi Gyan Vigyan",
+                      "Rajendra Agriculture University",
+                      "Reading",
+                      "Research Papers",
+                      "RWC",
+                      "Senior Research Fellowship",
+                      "Singh",
+                      "TAR",
+                      "Technical Bulletins",
+                      "Thailand",
+                      "Training",
+                      "University",
+                      "USA",
+                      "USAID",
+                      "Visit",
+                      "West Bengal"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/04/04242be415f52ddd42356712e3946785c20e54512dd5fb553cdcee23d9df2577.md#p1",
+                    "score": 237.15250000000003,
+                    "source": "validation/04/04242be415f52ddd42356712e3946785c20e54512dd5fb553cdcee23d9df2577.md",
+                    "title": "Days of Wonder",
+                    "preview": "Days of Wonder is a board game publisher owned by Asmodee Group since 2014. Founded in 2002, Days of Wonder distributes its games to 25 countries. It specialises in German-style board games and have branched out to include some online games. Days of Wonder has published games in ",
+                    "entities": [
+                      "Asmodee Group",
+                      "Creative Director",
+                      "Cyrille Daujean",
+                      "Czech",
+                      "Danish",
+                      "Days",
+                      "Dutch",
+                      "English",
+                      "Eric Hautemont",
+                      "Finnish",
+                      "Founded",
+                      "French",
+                      "German",
+                      "Greek",
+                      "Hungarian",
+                      "Italian",
+                      "Japanese",
+                      "Korean",
+                      "Mark Kaufman",
+                      "Norwegian",
+                      "Pierre Gaubil",
+                      "Polish",
+                      "Portuguese",
+                      "Russian",
+                      "Spanish",
+                      "Swedish",
+                      "Under",
+                      "Wonder",
+                      "Yann Corno"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/02/02ff91834226d72193cf93e914f084b128a8e9a40844d170af2963451efae361.md#p1",
+                    "score": 235.45500000000004,
+                    "source": "validation/02/02ff91834226d72193cf93e914f084b128a8e9a40844d170af2963451efae361.md",
+                    "title": "R. Nicholas Burns",
+                    "preview": "R. Nicholas Burns (born January 28, 1956) is a university professor, columnist, lecturer and former American diplomat. He is currently Professor of the Practice of Diplomacy and International Politics at Harvard's John F. Kennedy School of Government and a member of the Board of ",
+                    "entities": [
+                      "American",
+                      "Appeal",
+                      "April",
+                      "Board",
+                      "Boston Globe",
+                      "Burns",
+                      "Bush",
+                      "Center",
+                      "Congress",
+                      "Council",
+                      "Department",
+                      "Director",
+                      "Directors",
+                      "During",
+                      "Foreign Relations",
+                      "Foreign Service",
+                      "Future",
+                      "Government",
+                      "Harvard",
+                      "Harvard Kennedy School",
+                      "In July",
+                      "Inc",
+                      "India",
+                      "January",
+                      "John",
+                      "March",
+                      "Middle East",
+                      "Practice",
+                      "Presidency",
+                      "President George",
+                      "Professor",
+                      "Royal Institute",
+                      "Science",
+                      "Secretary",
+                      "Senate",
+                      "South Asia",
+                      "Special Olympics",
+                      "State",
+                      "Study",
+                      "United States Department",
+                      "Vice Chairman",
+                      "Washington"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/00/003e054947de921437de1d1966d176f74bd464b8a88671df8b4c42ca1142a157.md#p1",
+                    "score": 201.07999999999998,
+                    "source": "validation/00/003e054947de921437de1d1966d176f74bd464b8a88671df8b4c42ca1142a157.md",
+                    "title": "Tatiana Troyanos",
+                    "preview": "Tatiana Troyanos (September 12, 1938 – August 21, 1993) was an American mezzo-soprano of Greek and German descent, remembered as \"one of the defining singers of her generation\" (\"Boston Globe\"). Her voice, \"a paradoxical voice—larger than life yet intensely human, brilliant yet w",
+                    "entities": [
+                      "After",
+                      "American",
+                      "Ariadne",
+                      "August",
+                      "Boston Globe",
+                      "Carmen",
+                      "Cavalleria",
+                      "Classicalite",
+                      "Composer",
+                      "Cori Ellison",
+                      "Der Rosenkavalier",
+                      "Didon",
+                      "Domingo",
+                      "Don Carlo",
+                      "DVD",
+                      "Eboli",
+                      "Georg Solti",
+                      "German",
+                      "Geschwitz",
+                      "Giulietta",
+                      "Greek",
+                      "Hamburg State Opera",
+                      "Her",
+                      "James Levine",
+                      "Jocasta",
+                      "Kundry",
+                      "Les Troyens",
+                      "Met",
+                      "Metropolitan Opera",
+                      "Music Director",
+                      "Naxos",
+                      "New York Times",
+                      "Octavian",
+                      "Opera News",
+                      "Santuzza",
+                      "September",
+                      "Tatiana Troyanos",
+                      "Troyanos",
+                      "Venus"
+                    ]
+                  }
+                ],
+                "total_candidates": 5
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-aef1183b-fa61-4f69-acac-cdd7283a1f74",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "2b62c37b-0256-4683-8172-4f5e4df72658",
+      "timestamp": 1796209582.782779
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The question cannot be answered from the retrieved evidence.\n\nThe question cannot be answered from the passages."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 20,
+        "prompt_token_count": 3535,
+        "total_token_count": 3555
+      },
+      "invocation_id": "e-aef1183b-fa61-4f69-acac-cdd7283a1f74",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "951c3955-1d94-4e3f-8b10-a496e32e054f",
+      "timestamp": 1796209692.3431559
+    }
+  ]
+}

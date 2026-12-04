@@ -1,0 +1,113 @@
+{
+  "question_id": 12,
+  "try": 1,
+  "session_id": "7d2dc5a3-f903-4e3f-b8e2-f1642b1380a7",
+  "latency_s": 245.158,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_x13hrjos",
+              "args": {
+                "prompt": "The Lowry Hotel is named after an artist, many of whose drawings and paintings depict what town?"
+              },
+              "name": "key_word"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 36,
+        "prompt_token_count": 1593,
+        "total_token_count": 1629
+      },
+      "invocation_id": "e-0b5b6f39-462b-477d-abb2-ec44fc1d4eaf",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "3dc2b298-8c1b-41c0-b9e9-46e840e3e40a",
+      "timestamp": 1796134947.8653052
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_x13hrjos",
+              "name": "key_word",
+              "response": {
+                "result": [
+                  "Lowry",
+                  "artist",
+                  "drawings",
+                  "paintings",
+                  "town"
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-0b5b6f39-462b-477d-abb2-ec44fc1d4eaf",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "99632ccb-484c-4a13-acda-b9e78a9a903a",
+      "timestamp": 1796134951.812685
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The question cannot be answered from the retrieved evidence.\n\nThe question cannot be answered from the passages."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 80,
+        "prompt_token_count": 710,
+        "total_token_count": 790
+      },
+      "invocation_id": "e-0b5b6f39-462b-477d-abb2-ec44fc1d4eaf",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "e1f47cc5-ac65-40bc-ab50-e8866bb16cce",
+      "timestamp": 1796135118.1465971
+    }
+  ]
+}

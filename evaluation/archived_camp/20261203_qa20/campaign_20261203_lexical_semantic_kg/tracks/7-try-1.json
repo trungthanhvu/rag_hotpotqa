@@ -1,0 +1,39 @@
+{
+  "question_id": 7,
+  "try": 1,
+  "session_id": "1eb8bf2b-8e9c-4b76-9540-2142cd2ef10f",
+  "latency_s": 137.184,
+  "status": "completed",
+  "events": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The answer cannot be determined from the provided passages. The question cannot be answered from the retrieved evidence.\n\nThere are no passages to draw from, so the question cannot be answered."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 47,
+        "prompt_token_count": 2035,
+        "total_token_count": 2082
+      },
+      "invocation_id": "e-5103a6dd-3fa7-43c5-8f17-4c9981d0fcf2",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "1b2f52ca-e4aa-48c3-8baa-dc4366b69a39",
+      "timestamp": 1796289104.948619
+    }
+  ]
+}

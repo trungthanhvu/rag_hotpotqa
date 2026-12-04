@@ -16,6 +16,8 @@ _WORD = re.compile(r"\w+", re.UNICODE)
 _SEARCH_TERM = re.compile(r"\w+(?:[ \t]+\w+)*", re.UNICODE)
 _PLACEHOLDER_DOCUMENT = re.compile(r"^/path/to/document([1-9]\d*)$")
 MAX_DOCUMENTS_PER_KEYWORD_PER_CALL = 10
+MAX_SNIPPETS_PER_MATCH = 1
+MAX_SNIPPET_CHARS = 320
 BM25_K1 = 1.5
 BM25_B = 0.75
 
@@ -288,11 +290,30 @@ def key_word(prompt: str) -> list[str]:
     )
 
     # Keep the first search literal; related words belong to query expansion.
-    words = _model_words(result, "keywords")
+    # Some models still return phrase entries here; split them into words so
+    # lexical_semantic flows can continue without an avoidable tool failure.
+    raw_keywords = result.get("keywords")
+    if not isinstance(raw_keywords, list):
+        raise ValueError("Ollama response must contain a list named keywords")
+    split_words: list[str] = []
+    for keyword in raw_keywords:
+        if not isinstance(keyword, str):
+            continue
+        split_words.extend(_WORD.findall(keyword))
+    words: list[str] = []
+    seen_words: set[str] = set()
+    for keyword in split_words:
+        normalized = keyword.casefold()
+        if normalized not in seen_words:
+            words.append(keyword)
+            seen_words.add(normalized)
     prompt_words = _WORD.findall(prompt)
-    if not words or any(not _matches_prompt_word(word, prompt_words) for word in words):
+    if not words:
+        raise ValueError("Ollama did not return any keywords from the prompt")
+    valid_words = [word for word in words if _matches_prompt_word(word, prompt_words)]
+    if not valid_words:
         raise ValueError(f"Ollama did not return valid keywords from the prompt: {words!r}")
-    return words
+    return valid_words
 
 
 def rephrase_prompt(prompt: str) -> str:
@@ -400,7 +421,12 @@ def ranked_keyword_search(
                 continue
             start, end, text = paragraphs[paragraph_index]
             if start <= line_index < end and text and text not in snippets:
-                snippets.append(text)
+                normalized = " ".join(text.split())
+                if len(normalized) > MAX_SNIPPET_CHARS:
+                    normalized = normalized[:MAX_SNIPPET_CHARS].rstrip() + "…"
+                snippets.append(normalized)
+                if len(snippets) >= MAX_SNIPPETS_PER_MATCH:
+                    break
         return snippets
 
     def rank(path: str) -> tuple[float, str]:

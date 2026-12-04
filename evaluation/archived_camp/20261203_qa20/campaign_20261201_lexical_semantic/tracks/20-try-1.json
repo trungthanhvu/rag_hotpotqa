@@ -1,0 +1,495 @@
+{
+  "question_id": 20,
+  "try": 1,
+  "session_id": "1da3f756-dd84-454b-a856-63d6c1a9db60",
+  "latency_s": 117.871,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_wpoicoyc",
+              "args": {
+                "prompt": "Ellesmere Port Town Football Club are currently members of what English football league whose current principal sponsor is Carlsberg?"
+              },
+              "name": "key_word"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 40,
+        "prompt_token_count": 1826,
+        "total_token_count": 1866
+      },
+      "invocation_id": "e-a222ba85-fff1-41ec-b3cd-12347141486e",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "2e00ad0e-463d-4be9-b94f-9884f6f813bb",
+      "timestamp": 1796122734.8867378
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_wpoicoyc",
+              "name": "key_word",
+              "response": {
+                "result": [
+                  "Ellesmere",
+                  "Port",
+                  "Town",
+                  "Football",
+                  "Club",
+                  "Carlsberg"
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-a222ba85-fff1-41ec-b3cd-12347141486e",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "e38287e7-5fbc-4179-8519-36d4a5393995",
+      "timestamp": 1796122747.150474
+    },
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_eg6necqp",
+              "args": {
+                "query": "Ellesmere Port Town Football Club",
+                "keywords": [
+                  "Ellesmere",
+                  "Port",
+                  "Town",
+                  "Football",
+                  "Club",
+                  "Carlsberg"
+                ]
+              },
+              "name": "read_catalog"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 49,
+        "prompt_token_count": 781,
+        "total_token_count": 830
+      },
+      "invocation_id": "e-a222ba85-fff1-41ec-b3cd-12347141486e",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "9f955f27-b8a5-4c8c-a9b7-88b1a5c84441",
+      "timestamp": 1796122765.01541
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_eg6necqp",
+              "name": "read_catalog",
+              "response": {
+                "mode": "query",
+                "file_path": null,
+                "query": "Ellesmere Port Town Football Club",
+                "part_count_scanned": 3,
+                "result_count": 1,
+                "results": [
+                  {
+                    "document_id": 26681,
+                    "file_path": "validation/66/66182da2e4d9828906404099c4dd62c8914c0230a53db51e91f3394d67ef906f.md",
+                    "title": "Ellesmere Port Town F.C.",
+                    "summary": "Ellesmere Port Town Football Club is a football club based in Ellesmere Port, Cheshire, England.",
+                    "topics": [
+                      "ellesmere",
+                      "port",
+                      "football",
+                      "club"
+                    ],
+                    "keywords": [
+                      "ellesmere",
+                      "port",
+                      "football",
+                      "club",
+                      "cheshire",
+                      "town",
+                      "based",
+                      "england"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-a222ba85-fff1-41ec-b3cd-12347141486e",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "6910f0a9-76d7-4c78-ad8c-afded5ca8776",
+      "timestamp": 1796122765.436888
+    },
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_na0b2l4p",
+              "args": {
+                "query": "Ellesmere Port Town Football Club are currently members of what English football league whose current principal sponsor is Carlsberg?",
+                "keywords": [
+                  "Ellesmere",
+                  "Port",
+                  "Town",
+                  "Football",
+                  "Club",
+                  "Carlsberg"
+                ],
+                "top_k": "5"
+              },
+              "name": "hybrid_rrf_search"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 74,
+        "prompt_token_count": 1015,
+        "total_token_count": 1089
+      },
+      "invocation_id": "e-a222ba85-fff1-41ec-b3cd-12347141486e",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "2e163bf7-cf4a-4747-bb19-f42d6aaf43da",
+      "timestamp": 1796122771.0411782
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_na0b2l4p",
+              "name": "hybrid_rrf_search",
+              "response": {
+                "query": "Ellesmere Port Town Football Club are currently members of what English football league whose current principal sponsor is Carlsberg?",
+                "keywords": [
+                  "Ellesmere",
+                  "Port",
+                  "Town",
+                  "Football",
+                  "Club",
+                  "Carlsberg"
+                ],
+                "top_k": 5,
+                "semantic_top_k": 5,
+                "rrf_k": 60,
+                "total_candidates": 33,
+                "total_semantic_passages": 5,
+                "total_lexical_paragraphs": 59,
+                "result": [
+                  {
+                    "text": "Ellesmere Port Town Football Club is a football club based in Ellesmere Port, Cheshire, England. They are currently members of the West Cheshire League Division Two and play at Dunkirk Lane.",
+                    "metadata": {
+                      "source": "validation/66/66182da2e4d9828906404099c4dd62c8914c0230a53db51e91f3394d67ef906f.md",
+                      "title": "Ellesmere Port Town F.C."
+                    },
+                    "fused_score": 0.0819672131147541,
+                    "evidence": {
+                      "semantic": {
+                        "rank": null,
+                        "score": null
+                      },
+                      "lexical": {
+                        "ranks": {
+                          "Ellesmere": 1,
+                          "Port": 1,
+                          "Town": 1,
+                          "Football": 1,
+                          "Club": 1
+                        },
+                        "line_numbers": {
+                          "Ellesmere": [
+                            3
+                          ],
+                          "Port": [
+                            3
+                          ],
+                          "Town": [
+                            3
+                          ],
+                          "Football": [
+                            3
+                          ],
+                          "Club": [
+                            3
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "text": "Vauxhall Motors Football Club is a football club based in Ellesmere Port, Cheshire, England. The club are currently members of the West Cheshire League Division One and play at Rivacre Park.",
+                    "metadata": {
+                      "source": "validation/78/78f36e7b92677ae9763307e3b2cb6f0d2be168b63a2bcd581f5d65c66fa375dc.md",
+                      "title": "Vauxhall Motors F.C."
+                    },
+                    "fused_score": 0.06451612903225806,
+                    "evidence": {
+                      "semantic": {
+                        "rank": null,
+                        "score": null
+                      },
+                      "lexical": {
+                        "ranks": {
+                          "Ellesmere": 2,
+                          "Port": 2,
+                          "Football": 2,
+                          "Club": 2
+                        },
+                        "line_numbers": {
+                          "Ellesmere": [
+                            3
+                          ],
+                          "Port": [
+                            3
+                          ],
+                          "Football": [
+                            3
+                          ],
+                          "Club": [
+                            3
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "text": "Biggleswade Town Football Club is a football club based in Biggleswade, Bedfordshire, England. The club are currently members of the Southern League Premier Division and play at the Carlsberg Stadium.",
+                    "metadata": {
+                      "source": "validation/ff/ff5548ef7866adca18efe55ac089a4a2ba77b1e2514629873b3b0250ea1a4aa4.md",
+                      "title": "Biggleswade Town F.C."
+                    },
+                    "fused_score": 0.06426850662704708,
+                    "evidence": {
+                      "semantic": {
+                        "rank": null,
+                        "score": null
+                      },
+                      "lexical": {
+                        "ranks": {
+                          "Town": 2,
+                          "Football": 3,
+                          "Club": 3,
+                          "Carlsberg": 1
+                        },
+                        "line_numbers": {
+                          "Town": [
+                            3
+                          ],
+                          "Football": [
+                            3
+                          ],
+                          "Club": [
+                            3
+                          ],
+                          "Carlsberg": [
+                            3
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "text": "Alfred Bellis (8 October 1920 – 28 April 2013) was an English footballer who played at outside left in the Football League for Port Vale, Bury, Swansea Town, and Chesterfield. He also played for Ellesmere Port Town, Rochdale, Notts County, Manchester United and Manchester City during World War II.",
+                    "metadata": {
+                      "source": "validation/ba/ba40a613690de877709f9ca21270ecf8f24bbbde9e08d9757a0c463b17ab56b3.md",
+                      "title": "Alf Bellis"
+                    },
+                    "fused_score": 0.06324404761904762,
+                    "evidence": {
+                      "semantic": {
+                        "rank": null,
+                        "score": null
+                      },
+                      "lexical": {
+                        "ranks": {
+                          "Ellesmere": 3,
+                          "Port": 3,
+                          "Town": 3,
+                          "Football": 4
+                        },
+                        "line_numbers": {
+                          "Ellesmere": [
+                            3
+                          ],
+                          "Port": [
+                            3
+                          ],
+                          "Town": [
+                            3
+                          ],
+                          "Football": [
+                            3
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "text": "Luton Town Ladies Football Club was founded in 1997 and formed a partnership with its male counterpart, Luton Town F.C. in 2000. The club is currently a member of the FA Women's Premier League South East Division One and play home matches at The Carlsberg Stadium, home of Biggleswade Town F.C.",
+                    "metadata": {
+                      "source": "validation/24/24fd79c419290cd93e6696a81fa4e38ed38c6497ab25d846c1075f0819a0d298.md",
+                      "title": "Luton Town L.F.C."
+                    },
+                    "fused_score": 0.0627636476426799,
+                    "evidence": {
+                      "semantic": {
+                        "rank": null,
+                        "score": null
+                      },
+                      "lexical": {
+                        "ranks": {
+                          "Town": 4,
+                          "Football": 5,
+                          "Club": 4,
+                          "Carlsberg": 2
+                        },
+                        "line_numbers": {
+                          "Town": [
+                            3
+                          ],
+                          "Football": [
+                            3
+                          ],
+                          "Club": [
+                            3
+                          ],
+                          "Carlsberg": [
+                            3
+                          ]
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-a222ba85-fff1-41ec-b3cd-12347141486e",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "62cb5ff3-02c8-402d-baf6-ee20efa4977b",
+      "timestamp": 1796122791.0770361
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The question cannot be answered from the retrieved evidence.\n\nThe question cannot be answered from the passages."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 21,
+        "prompt_token_count": 2295,
+        "total_token_count": 2316
+      },
+      "invocation_id": "e-a222ba85-fff1-41ec-b3cd-12347141486e",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "ff3fc174-f28e-4d2c-959c-6ee61a791eb5",
+      "timestamp": 1796122810.676621
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "question_id": 5,
+  "try": 1,
+  "session_id": "2c1666ea-e475-4efd-9505-fb44bd68345f",
+  "latency_s": 236.472,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_xm1o5ong",
+              "args": {
+                "prompt": "Abba Kovner  was a Jewish Hebrew and Yiddish poet, writer and cousin of the youngest and longest surviving signatory of what?"
+              },
+              "name": "key_word"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 45,
+        "prompt_token_count": 2033,
+        "total_token_count": 2078
+      },
+      "invocation_id": "e-b39fc03c-7d39-4650-bea0-071506f70569",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "d54af442-b6a9-45cb-95d6-a8aff9d28efe",
+      "timestamp": 1796288941.097692
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_xm1o5ong",
+              "name": "key_word",
+              "response": {
+                "result": [
+                  "Abba",
+                  "Kovner",
+                  "Jewish",
+                  "Hebrew",
+                  "Yiddish",
+                  "poet",
+                  "writer",
+                  "cousin",
+                  "signatory"
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-b39fc03c-7d39-4650-bea0-071506f70569",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "3f7fc28c-a3b3-493f-9077-f0dc113f7d8d",
+      "timestamp": 1796288964.0550668
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The question cannot be answered from the retrieved evidence.\n\nThe question cannot be answered from the passages."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 120,
+        "prompt_token_count": 867,
+        "total_token_count": 987
+      },
+      "invocation_id": "e-b39fc03c-7d39-4650-bea0-071506f70569",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "25424cac-2352-4bca-97e6-ccc67dc481c1",
+      "timestamp": 1796289104.5150049
+    }
+  ]
+}

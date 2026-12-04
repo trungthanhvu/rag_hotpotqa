@@ -1,0 +1,544 @@
+{
+  "question_id": 4,
+  "try": 1,
+  "session_id": "01c04f30-30a2-474c-9937-64b2351fe421",
+  "latency_s": 178.672,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_if7tbyzs",
+              "args": {
+                "hop": "null",
+                "hops": "null",
+                "depth": "1",
+                "top_k": "5",
+                "query": "Which company is based in Kentucky, Vocelli Pizza or Fazoli",
+                "entities": "null"
+              },
+              "name": "kg_expand"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 62,
+        "prompt_token_count": 1059,
+        "total_token_count": 1121
+      },
+      "invocation_id": "e-5effb474-9181-4757-afbb-b30e9cbf72dd",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "a147668e-96a5-461d-98c6-bd901a970af6",
+      "timestamp": 1796209141.58471
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_if7tbyzs",
+              "name": "kg_expand",
+              "response": {
+                "query": "Which company is based in Kentucky, Vocelli Pizza or Fazoli",
+                "requested_entities": [
+                  "null"
+                ],
+                "seed_entities": [
+                  "Null",
+                  "Vocelli Pizza",
+                  "Based",
+                  "Company",
+                  "Fazoli",
+                  "Kentucky",
+                  "Pizza",
+                  "Which"
+                ],
+                "hops": 1,
+                "top_k": 5,
+                "expanded_entities": [
+                  {
+                    "entity": "American",
+                    "score": 12.25,
+                    "frequency": 12888
+                  },
+                  {
+                    "entity": "United States",
+                    "score": 10.450000000000001,
+                    "frequency": 5335
+                  },
+                  {
+                    "entity": "Virginia",
+                    "score": 7.649999999999999,
+                    "frequency": 465
+                  },
+                  {
+                    "entity": "New York",
+                    "score": 6.9,
+                    "frequency": 1613
+                  },
+                  {
+                    "entity": "August",
+                    "score": 6.749999999999999,
+                    "frequency": 3049
+                  },
+                  {
+                    "entity": "December",
+                    "score": 6.1499999999999995,
+                    "frequency": 3103
+                  },
+                  {
+                    "entity": "Ohio",
+                    "score": 5.949999999999999,
+                    "frequency": 411
+                  },
+                  {
+                    "entity": "Canadian",
+                    "score": 5.6499999999999995,
+                    "frequency": 1173
+                  },
+                  {
+                    "entity": "Inc",
+                    "score": 5.449999999999998,
+                    "frequency": 487
+                  },
+                  {
+                    "entity": "Illinois",
+                    "score": 5.3999999999999995,
+                    "frequency": 519
+                  },
+                  {
+                    "entity": "Its",
+                    "score": 5.35,
+                    "frequency": 1526
+                  },
+                  {
+                    "entity": "September",
+                    "score": 5.25,
+                    "frequency": 3626
+                  },
+                  {
+                    "entity": "Los Angeles",
+                    "score": 5.1499999999999995,
+                    "frequency": 758
+                  },
+                  {
+                    "entity": "May",
+                    "score": 5.1,
+                    "frequency": 3517
+                  },
+                  {
+                    "entity": "Chicago",
+                    "score": 5.0,
+                    "frequency": 587
+                  },
+                  {
+                    "entity": "July",
+                    "score": 5.0,
+                    "frequency": 3095
+                  },
+                  {
+                    "entity": "Tennessee",
+                    "score": 4.8999999999999995,
+                    "frequency": 324
+                  },
+                  {
+                    "entity": "April",
+                    "score": 4.85,
+                    "frequency": 3244
+                  },
+                  {
+                    "entity": "His",
+                    "score": 4.699999999999999,
+                    "frequency": 2401
+                  },
+                  {
+                    "entity": "June",
+                    "score": 4.55,
+                    "frequency": 3190
+                  },
+                  {
+                    "entity": "London",
+                    "score": 4.5,
+                    "frequency": 1196
+                  },
+                  {
+                    "entity": "University",
+                    "score": 4.3999999999999995,
+                    "frequency": 2096
+                  },
+                  {
+                    "entity": "After",
+                    "score": 4.35,
+                    "frequency": 2056
+                  },
+                  {
+                    "entity": "Louisville",
+                    "score": 4.300000000000001,
+                    "frequency": 88
+                  },
+                  {
+                    "entity": "British",
+                    "score": 4.3,
+                    "frequency": 2653
+                  }
+                ],
+                "candidate_documents": [
+                  {
+                    "source": "validation/44/449527485aac58997ef883f31d132123a666f7c7247d1996f09175659d1dce79.md",
+                    "score": 117.26624999999997,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/08/087c53f1a4d3bb2dff0ce764b0ea97d7bc1ace73a023875384f609fedc88dce5.md",
+                    "score": 109.9575,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/1e/1e4702af75dc8df3f217c68f788953115f40c19c06a9b81890cb52c6392b282e.md",
+                    "score": 106.32124999999999,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/02/02418c52d96c41b2423fc4e95ba2326bde0790d5bf7294daf26b79d6580f0b8f.md",
+                    "score": 101.09999999999998,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/02/02ff91834226d72193cf93e914f084b128a8e9a40844d170af2963451efae361.md",
+                    "score": 93.65125000000003,
+                    "paragraph_hits": 1
+                  }
+                ],
+                "candidate_paragraphs": [
+                  {
+                    "paragraph_id": "validation/44/449527485aac58997ef883f31d132123a666f7c7247d1996f09175659d1dce79.md#p1",
+                    "score": 117.26624999999997,
+                    "source": "validation/44/449527485aac58997ef883f31d132123a666f7c7247d1996f09175659d1dce79.md",
+                    "title": "Robert Nyce",
+                    "preview": "Robert E. Nyce is a former Republican member of the Pennsylvania House of Representatives. A graduate of Northampton Area Senior High School, Northampton, PA and Moravian College, Bethlehem, PA for over twenty years he was a tax professional working at Lehigh Portland Cement Comp",
+                    "entities": [
+                      "Accepted Masons",
+                      "Advanced Individual Training",
+                      "Allentown",
+                      "Arlington",
+                      "Arlington National Cemetery",
+                      "Army",
+                      "Asst",
+                      "Authority",
+                      "Bath Borough Municipal Authority",
+                      "Battalion",
+                      "Bethlehem",
+                      "Bethlehem Area Vocational Technical",
+                      "Bethlehem Steel Corporation",
+                      "Board",
+                      "Boat Commission",
+                      "Chairman",
+                      "Chrysler First",
+                      "City",
+                      "Commission",
+                      "Credit Taxes",
+                      "Directors",
+                      "East Allen Township",
+                      "East Allen Township Municipal",
+                      "Education",
+                      "Eisenhower",
+                      "Executive Director",
+                      "Finance",
+                      "Fish",
+                      "Following",
+                      "Fort Knox",
+                      "Fort Lewis",
+                      "Free",
+                      "Frick Company",
+                      "Funeral",
+                      "Game",
+                      "Having",
+                      "House",
+                      "Inauguration",
+                      "Inc",
+                      "Infantry Unit",
+                      "Insurance",
+                      "IRRC",
+                      "Kennedy",
+                      "Kentucky",
+                      "Lehigh Portland Cement Company",
+                      "Local Government",
+                      "Manager",
+                      "Monroe Counties",
+                      "Moravian College",
+                      "Northampton",
+                      "Northampton Area School District",
+                      "Northampton Area Senior High",
+                      "Northampton County",
+                      "Northampton Exchange Club",
+                      "Nyce",
+                      "Old Guard",
+                      "PA Auditor General",
+                      "PA Fish",
+                      "PA Game Commission",
+                      "PA House District",
+                      "PA IRRC",
+                      "Payroll",
+                      "Pennsylvania",
+                      "Pennsylvania House",
+                      "Pennsylvania Independent Regulatory Review",
+                      "President Dwight",
+                      "President Nixon",
+                      "Rajah Shrine",
+                      "Reading",
+                      "Regulatory Review Act",
+                      "Representatives",
+                      "Republican",
+                      "Robert",
+                      "School",
+                      "School Joint Operating Committee",
+                      "Senior Tax Accountant",
+                      "SSG Nyce",
+                      "Staff Sergeant",
+                      "State Representative",
+                      "State Tax Committee",
+                      "Tax Executives Institute",
+                      "Taxes",
+                      "Treasurer",
+                      "Vice Chairman",
+                      "Vice President",
+                      "Washington",
+                      "Waynesboro",
+                      "While"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/08/087c53f1a4d3bb2dff0ce764b0ea97d7bc1ace73a023875384f609fedc88dce5.md#p1",
+                    "score": 109.9575,
+                    "source": "validation/08/087c53f1a4d3bb2dff0ce764b0ea97d7bc1ace73a023875384f609fedc88dce5.md",
+                    "title": "Greg White (basketball)",
+                    "preview": "Greg White (born 1959 in Mullens, West Virginia) is an American basketball coach best known, as the head coach at Marshall University and assistant coach for the UCLA Bruins. He is also a well known motivational speaker on the speakers circuit in both the university and business ",
+                    "entities": [
+                      "Additionally",
+                      "Alabama",
+                      "America",
+                      "Attitude",
+                      "BMW",
+                      "Cam Henderson Center",
+                      "Catholic University",
+                      "Charleston",
+                      "Chevrolet",
+                      "Denver",
+                      "Detroit",
+                      "Division",
+                      "Everything",
+                      "Fame",
+                      "Georgia",
+                      "Greg",
+                      "Greg White",
+                      "Hall",
+                      "His",
+                      "Iowa State University",
+                      "Kansas State University",
+                      "Keith Veney",
+                      "Kentucky",
+                      "Louisville",
+                      "Marshall",
+                      "Marshall Basketball",
+                      "Marshall University",
+                      "Maryland",
+                      "Massachusetts",
+                      "Mercedes",
+                      "Mullens",
+                      "Mullens High School",
+                      "NCAA",
+                      "NCAA Division",
+                      "Nisource",
+                      "Ohio State University",
+                      "South Carolina",
+                      "State Farm",
+                      "Subway",
+                      "Success",
+                      "Tennessee",
+                      "Timken",
+                      "UCLA",
+                      "UCLA Bruins",
+                      "University",
+                      "Wake Forest University",
+                      "West Virginia",
+                      "Winning Edge"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/1e/1e4702af75dc8df3f217c68f788953115f40c19c06a9b81890cb52c6392b282e.md#p1",
+                    "score": 106.32124999999999,
+                    "source": "validation/1e/1e4702af75dc8df3f217c68f788953115f40c19c06a9b81890cb52c6392b282e.md",
+                    "title": "List of Italian-American neighborhoods",
+                    "preview": "In the United States there are large concentrations of Italians in many metropolitan areas of the United States. The most comprehensive look at all of these neighborhoods can be seen at the Italian Enclaves Facebook page. In particular, states such as New York, Rhode Island, Conn",
+                    "entities": [
+                      "According",
+                      "America",
+                      "Americans",
+                      "Baltimore",
+                      "Boston",
+                      "California",
+                      "Chicago",
+                      "Cleveland",
+                      "Connecticut",
+                      "Detroit",
+                      "Erie",
+                      "Florida",
+                      "Illinois",
+                      "Italian",
+                      "Italy",
+                      "Kansas City",
+                      "Louis",
+                      "Louisiana",
+                      "Massachusetts",
+                      "Michigan",
+                      "Milwaukee",
+                      "New Jersey",
+                      "New Orleans",
+                      "New York City",
+                      "Ohio",
+                      "Pennsylvania",
+                      "Philadelphia",
+                      "Pittsburgh",
+                      "Rhode Island",
+                      "Youngstown"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/02/02418c52d96c41b2423fc4e95ba2326bde0790d5bf7294daf26b79d6580f0b8f.md#p1",
+                    "score": 101.09999999999998,
+                    "source": "validation/02/02418c52d96c41b2423fc4e95ba2326bde0790d5bf7294daf26b79d6580f0b8f.md",
+                    "title": "Levette J. Davidson",
+                    "preview": "Levette J. Davidson was a nationally acclaimed expert in folklore, especially that of Colorado and the West. He was born in Eureka, Illinois May 16, 1894, one of four children. Because his grand uncle was past-President of Eureka College, a Christian seminary, Davidson was \"reare",
+                    "entities": [
+                      "Additionally",
+                      "August",
+                      "Because",
+                      "Before",
+                      "Chancellor",
+                      "Christian",
+                      "Colorado",
+                      "Davidson",
+                      "Denver",
+                      "England",
+                      "English",
+                      "His",
+                      "Illinois",
+                      "March",
+                      "Mary",
+                      "May",
+                      "Michigan",
+                      "President",
+                      "Shakespeare",
+                      "There",
+                      "University",
+                      "Western",
+                      "World War"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/02/02ff91834226d72193cf93e914f084b128a8e9a40844d170af2963451efae361.md#p1",
+                    "score": 93.65125000000003,
+                    "source": "validation/02/02ff91834226d72193cf93e914f084b128a8e9a40844d170af2963451efae361.md",
+                    "title": "R. Nicholas Burns",
+                    "preview": "R. Nicholas Burns (born January 28, 1956) is a university professor, columnist, lecturer and former American diplomat. He is currently Professor of the Practice of Diplomacy and International Politics at Harvard's John F. Kennedy School of Government and a member of the Board of ",
+                    "entities": [
+                      "American",
+                      "April",
+                      "Board",
+                      "Boston Globe",
+                      "Bush",
+                      "Center",
+                      "Congress",
+                      "Council",
+                      "Department",
+                      "Director",
+                      "Directors",
+                      "During",
+                      "Government",
+                      "In July",
+                      "Inc",
+                      "India",
+                      "January",
+                      "John",
+                      "March",
+                      "Middle East",
+                      "Science",
+                      "Senate",
+                      "State",
+                      "Study",
+                      "Vice Chairman",
+                      "Washington"
+                    ]
+                  }
+                ],
+                "total_candidates": 5
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-5effb474-9181-4757-afbb-b30e9cbf72dd",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "317598fe-54eb-4f3e-9acd-e5110f0d4bef",
+      "timestamp": 1796209143.794781
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The question cannot be answered from the retrieved evidence.\n\nNo information is provided about the locations of either company. The question cannot be answered from the passages."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 39,
+        "prompt_token_count": 3278,
+        "total_token_count": 3317
+      },
+      "invocation_id": "e-5effb474-9181-4757-afbb-b30e9cbf72dd",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "36f8e1d6-82c7-49e1-9f12-c9003b32ed71",
+      "timestamp": 1796209259.302688
+    }
+  ]
+}

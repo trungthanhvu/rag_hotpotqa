@@ -1,0 +1,942 @@
+{
+  "question_id": 17,
+  "try": 1,
+  "session_id": "7b6ca845-e7ff-43f4-a276-04b54dfd1715",
+  "latency_s": 580.35,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_ju5lpazf",
+              "args": {
+                "prompt": "What was the occupation of the man who founded the Huffman Historic District which is a part of the Historic Inner East neighborhood in Dayton, Ohio, Unoited States?"
+              },
+              "name": "key_word"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 48,
+        "prompt_token_count": 1464,
+        "total_token_count": 1512
+      },
+      "invocation_id": "e-5cfcf93c-9ed1-4e42-998d-134d90e9c821",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "c43e8f9d-1164-43e2-bb56-d3016fada54e",
+      "timestamp": 1796117959.654617
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_ju5lpazf",
+              "name": "key_word",
+              "response": {
+                "result": [
+                  "Huffman",
+                  "Historic",
+                  "District",
+                  "Dayton",
+                  "Ohio",
+                  "United",
+                  "States"
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-5cfcf93c-9ed1-4e42-998d-134d90e9c821",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "9f4a9c4a-f546-4c67-bfc2-e06e84629730",
+      "timestamp": 1796118017.2246459
+    },
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_cmwmac8g",
+              "args": {
+                "query": "occupation founder Huffman Historic District Dayton Ohio",
+                "keywords": "['Huffman', 'Historic', 'District', 'Dayton', 'Ohio', 'United', 'States']"
+              },
+              "name": "read_catalog"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 52,
+        "prompt_token_count": 703,
+        "total_token_count": 755
+      },
+      "invocation_id": "e-5cfcf93c-9ed1-4e42-998d-134d90e9c821",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "00046afe-f6ce-44f5-8be4-1fa1a1a6eefc",
+      "timestamp": 1796118207.220931
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_cmwmac8g",
+              "name": "read_catalog",
+              "response": {
+                "mode": "query",
+                "file_path": null,
+                "query": "occupation founder Huffman Historic District Dayton Ohio",
+                "part_count_scanned": 3,
+                "result_count": 0,
+                "results": []
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-5cfcf93c-9ed1-4e42-998d-134d90e9c821",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "3a512088-9fd1-4100-ad8b-fef0e184d63c",
+      "timestamp": 1796118214.057364
+    },
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_6wv003bf",
+              "args": {
+                "keywords": "['Huffman', 'Historic', 'District', 'Dayton', 'Ohio', 'United', 'States']"
+              },
+              "name": "ranked_keyword_search"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 42,
+        "prompt_token_count": 807,
+        "total_token_count": 849
+      },
+      "invocation_id": "e-5cfcf93c-9ed1-4e42-998d-134d90e9c821",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "c8305cde-da36-4239-9abb-99071e6257f4",
+      "timestamp": 1796118249.7984068
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_6wv003bf",
+              "name": "ranked_keyword_search",
+              "response": {
+                "matches": {
+                  "Huffman": [
+                    {
+                      "path": "validation/47/473cb7521676556ff69d527a6a6d975c1b5078835dd9f9cb46a79f6605ce2d57.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Historic Inner East, Dayton, Ohio",
+                      "snippets": [
+                        "The Historic Inner East neighborhood is located in Dayton, Ohio, United States. The neighborhood boundaries include two historic districts: Saint Anne's Hill Historic District and Huffman Historic District. The neighborhood has a population of a little over 3,000 (as of 2010 census)."
+                      ]
+                    },
+                    {
+                      "path": "validation/61/61c984832c17016645c38719659aa933093a37c98810c22caa6f23e5eb557b44.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Huffman Historic District",
+                      "snippets": [
+                        "The Huffman Historic District is a historic neighborhood in eastern Dayton, Ohio, United States. Formed at the end of the nineteenth century primarily by a wealthy businessman, it has long been home to people of many different occupations and numerous places on the social ladder. After seeing very few changes throughout the twentieth century, it was named a historic site in the 1980s."
+                      ]
+                    },
+                    {
+                      "path": "validation/0e/0e0c4fa79bd97837cdf98f707a88178490f7683c47d20e2608afdadb34b7eaf3.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Torrence Huffman",
+                      "snippets": [
+                        "Torrence Huffman was a banker in Dayton, Ohio who loaned pasture land to the Wright brothers where they perfected their first airplanes and started the first pilot training school. \"As their flights grew ever longer in September and October 1905, local citizens and area journalists finally realized that something extraordinary was taking place in the sky over Torrence Huffman’s pasture,\" notes aviation historian Tom Crouch. The 84-acre field has since been known as Huffman Prairie and is designated a National Historic Landmark and part of Ohio's Dayton Aviation Heritage National Historical Park."
+                      ]
+                    },
+                    {
+                      "path": "validation/f1/f16fd530f2a522b93b2e0ecad1e99c428613267b44e0aac1e2ec892ad0afce1d.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Huffman Aviation",
+                      "snippets": [
+                        "Huffman Aviation was a flight-training school in Venice, Florida at Venice Municipal Airport This flight school has no affiliation with a flight school in Texas with the same name."
+                      ]
+                    },
+                    {
+                      "path": "validation/f6/f61c143bdd91b0f72aa7a0f711415edae0b0c4dd96bdefd1d5450b4cd43d91b5.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Joey Huffman",
+                      "snippets": [
+                        "Joey Huffman (born August 4, 1962) is an American musician. Primarily known as a keyboard and organ player, Huffman has performed with many artists, both in the studio and live. He was a member of Witness, Drivin' N Cryin', and the Georgia Satellites. Joey has recorded on over 125 records as a musician and producer/engineer during his career including Bowling for Soup's \"A Hangover You Don't Deserve\", Skinny Molly's \"Here For A Good Time\", Miranda Lambert' \"Kerosene\", Soul Asylum's \"Let Your Dim Light Shine\", \"After the Flood: Live from Grand Forks Prom\", \"Black Gold: The Best of Soul Asylum\" and \"Silver Lining\", Meat Puppets' \"No Joke\", Matchbox Twenty's \"Live From Down Under\" DVD, Butch Walker's \"Letters\", Cee-lo Green's \"Cee-Lo Green and His Perfect Imperfections\", Collective Soul's \"Youth\", Izzy Stradlin's \"Miami\", Blackberry Smoke's \"New Honky Tonk Bootlegs\" to name a few. He has also toured with Isaac Hayes (1989) Michelle Malone and Drag the River (1990-1991), The Georgia Satellites (1992-2004), Drivin N Cryin (1994-2006), Izzy Stradlin, (1993), Matchbox Twenty (1998), Soul Asylum (1993–1997). in 2008, he performed live with Lynyrd Skynyrd, filling-in for Billy Powell. He is currently a member of Hank Williams, Jr.'s touring band."
+                      ]
+                    },
+                    {
+                      "path": "validation/0e/0e178fd5c7d54e8af205c333941e7f826548050c69976ea410a3450960537060.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Kathryn Doby",
+                      "snippets": [
+                        "Kathryn Doby is an American dancer, actresses, choreographer, and assistant to Bob Fosse. She made her Broadway debut in the ensemble of Fosse’s \"Sweet Charity\" in January 1966 at the Palace Theatre in Times Square. Aside from her performance in the musical \"Gregory\" (1970), Doby’s work on Broadway continued with Fosse as a Player and Dance Captain in \"Pippin\" (1972) and as an assistant to Mr. Fosse for \"Chicago\" (1975) and \"Dancin’\" (1978). Her film credits include \"The Night They Raided Minsky's\" - “Minsky Girl” (1968), \"The Handmaid's Tale (film)\" - Aunt Elizabeth (1990), and again worked with Fosse as a dancer in \"Sweet Charity\" (1969), \"Cabaret\" – Kit Kat Dancer (1972), and \"All That Jazz\" – Kathryn (1979). She also re-set the Fosse direction and choreography for the 1981 stage production of \"Pippin\", starring Ben Vereen, William Katt, and Chita Rivera that was filmed for TV. She was also slated to recreate the choreography for \"Dancin\" to be revived by the Roundabout Theatre Company in 2009. This production was postponed and, as of the date of this entry, does not have a projected start date. In 2012 Doby returned to New York from her home in California to restage the \"Dancin’\" Act One finale, “Beat Me Daddy Eight to the Bar” for the American Dance Machine for the 21st Century (ADM21). She was joined by original cast members Lloyd Culbreath, Valarie Pettiford, Cady Huffman, Roumel Reaux, and Candace Tovar."
+                      ]
+                    }
+                  ],
+                  "Historic": [
+                    {
+                      "path": "validation/47/473cb7521676556ff69d527a6a6d975c1b5078835dd9f9cb46a79f6605ce2d57.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Historic Inner East, Dayton, Ohio",
+                      "snippets": [
+                        "The Historic Inner East neighborhood is located in Dayton, Ohio, United States. The neighborhood boundaries include two historic districts: Saint Anne's Hill Historic District and Huffman Historic District. The neighborhood has a population of a little over 3,000 (as of 2010 census)."
+                      ]
+                    },
+                    {
+                      "path": "validation/61/61c984832c17016645c38719659aa933093a37c98810c22caa6f23e5eb557b44.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Huffman Historic District",
+                      "snippets": [
+                        "The Huffman Historic District is a historic neighborhood in eastern Dayton, Ohio, United States. Formed at the end of the nineteenth century primarily by a wealthy businessman, it has long been home to people of many different occupations and numerous places on the social ladder. After seeing very few changes throughout the twentieth century, it was named a historic site in the 1980s."
+                      ]
+                    },
+                    {
+                      "path": "validation/0e/0e0c4fa79bd97837cdf98f707a88178490f7683c47d20e2608afdadb34b7eaf3.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Torrence Huffman",
+                      "snippets": [
+                        "Torrence Huffman was a banker in Dayton, Ohio who loaned pasture land to the Wright brothers where they perfected their first airplanes and started the first pilot training school. \"As their flights grew ever longer in September and October 1905, local citizens and area journalists finally realized that something extraordinary was taking place in the sky over Torrence Huffman’s pasture,\" notes aviation historian Tom Crouch. The 84-acre field has since been known as Huffman Prairie and is designated a National Historic Landmark and part of Ohio's Dayton Aviation Heritage National Historical Park."
+                      ]
+                    },
+                    {
+                      "path": "validation/64/6490a17620c68092982bc947975aafa7d95703a7bc2932fa0262bb989e487c6a.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Central Avenue Historic District (Dayton, Ohio)",
+                      "snippets": [
+                        "The Central Avenue Historic District is a small segment of the larger Grafton Hill neighborhood of Dayton, Ohio, United States. Composed of just two blocks near the border between Grafton Hill and Dayton View, the historic district comprises a cohesive collection of houses dating primarily from the turn of the 20th century, and it has been named a historic site."
+                      ]
+                    },
+                    {
+                      "path": "validation/99/9995401ce6083c3908c68b9cef470c6b7d557c7d49db14d6f0050f67d695e70d.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Saint Anne's Hill Historic District",
+                      "snippets": [
+                        "Saint Anne's Hill Historic District is part of the Historic Inner East neighborhood in Dayton, Ohio, United States. St. Anne's Hill constitutes a grouping of both vernacular and high style Victorian residences which date roughly from 1860 to the early 20th century. The neighborhood is significant for its German heritage."
+                      ]
+                    },
+                    {
+                      "path": "validation/c2/c2577ce3348067bcb45442266ed12695f10c63ffca527413f5b8f4809a7e5f6d.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Center Street Historic District (Ashland, Ohio)",
+                      "snippets": [
+                        "Center Street Historic District is a historic district in Ashland, Ohio, United States. Placed on the National Register of Historic Places in 1976 with a boundary increase that took place in 1992, Center Street features Victorian homes built in the late 19th and early 20th centuries. The district is established between Town Creek and Vernon Avenue on the east side of Center Street and between the theater and Morgan Avenue on the west side. Once known as Huron Road, Center Street runs current with Ohio State Route 511 and Ohio State Route 60, which travels the entire length of Ohio. The Center Street Historic District Association is the homeowners' association for the district."
+                      ]
+                    },
+                    {
+                      "path": "validation/6e/6ea6d75d5b6e4141070aeeffe03aac5e76831bb33232404f419574c0e379efb9.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Terrace Park Historic District",
+                      "snippets": [
+                        "The Terrace Park Historic District is a nationally recognized historic district located in Marion, Iowa, United States. It was listed on the National Register of Historic Places in 2006. At the time of its nomination it consisted of 27 resources, which included 20 contributing buildings and seven non-contributing buildings. The historic district is a residential area north of Marion's central business district. Like the nearby Pucker Street Historic District, Terrace Park is where the city's wealthy and influential citizens built their houses."
+                      ]
+                    },
+                    {
+                      "path": "validation/04/04bee646efa9eb21914ead9a676c9e71934640f757bfdc8e6e49c59d1f8f96ab.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Moline Downtown Commercial Historic District",
+                      "snippets": [
+                        "Moline Downtown Commercial Historic District is a historic district located in Moline, Illinois, United States. Centered on 5th Avenue, it is roughly bounded by 12th Street to 18th Street, 4th Avenue to 7th Avenue. The distinct covers 33 acres and includes 114 buildings. One hundred of the buildings contribute to the significance of the district because they retain their historic and architectural integrity and reflect the character of the historic downtown."
+                      ]
+                    },
+                    {
+                      "path": "validation/bc/bc6e0108273704ab5c247aa2ff0cc8a602abb9f2a1829bfa83c26708e9bb8714.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "William Burnett House",
+                      "snippets": [
+                        "The William Burnett House was a historic farmhouse located near the city of Washington Court House in Fayette County, Ohio, United States. Constructed in the nineteenth century, it was once a masterpiece of multiple architectural styles, and it was designated a historic site because of its architectural distinction."
+                      ]
+                    },
+                    {
+                      "path": "validation/32/328b23ad3da7e8c72612c4687348c3ab95900d841960ea872e7d617485fa9310.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Rising Sun Historic District",
+                      "snippets": [
+                        "Rising Sun Historic District is a national historic district located at Rising Sun, Ohio County, Indiana. The district encompasses 322 contributing buildings, 2 contributing sites, and 2 contributing objects in Rising Sun. It developed between about 1810 and 1955, and includes notable examples of Federal, Italianate, and Classical Revival style architecture. Located in the district are the separately listed Clore Plow Works-J.W. Whitlock and Company buildings. Other notable contributing resources include the First Presbyterian Church (1843), Ohio County Courthouse (1845), Alexander C. Downey House (c. 1850), Rising Sun Cemetery (aka Union and Soldier's Cemeteries; c. 1810), and Robert E. Covington House (c. 1885)."
+                      ]
+                    }
+                  ],
+                  "District": [
+                    {
+                      "path": "validation/47/473cb7521676556ff69d527a6a6d975c1b5078835dd9f9cb46a79f6605ce2d57.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Historic Inner East, Dayton, Ohio",
+                      "snippets": [
+                        "The Historic Inner East neighborhood is located in Dayton, Ohio, United States. The neighborhood boundaries include two historic districts: Saint Anne's Hill Historic District and Huffman Historic District. The neighborhood has a population of a little over 3,000 (as of 2010 census)."
+                      ]
+                    },
+                    {
+                      "path": "validation/61/61c984832c17016645c38719659aa933093a37c98810c22caa6f23e5eb557b44.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Huffman Historic District",
+                      "snippets": [
+                        "The Huffman Historic District is a historic neighborhood in eastern Dayton, Ohio, United States. Formed at the end of the nineteenth century primarily by a wealthy businessman, it has long been home to people of many different occupations and numerous places on the social ladder. After seeing very few changes throughout the twentieth century, it was named a historic site in the 1980s."
+                      ]
+                    },
+                    {
+                      "path": "validation/64/6490a17620c68092982bc947975aafa7d95703a7bc2932fa0262bb989e487c6a.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Central Avenue Historic District (Dayton, Ohio)",
+                      "snippets": [
+                        "The Central Avenue Historic District is a small segment of the larger Grafton Hill neighborhood of Dayton, Ohio, United States. Composed of just two blocks near the border between Grafton Hill and Dayton View, the historic district comprises a cohesive collection of houses dating primarily from the turn of the 20th century, and it has been named a historic site."
+                      ]
+                    },
+                    {
+                      "path": "validation/99/9995401ce6083c3908c68b9cef470c6b7d557c7d49db14d6f0050f67d695e70d.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Saint Anne's Hill Historic District",
+                      "snippets": [
+                        "Saint Anne's Hill Historic District is part of the Historic Inner East neighborhood in Dayton, Ohio, United States. St. Anne's Hill constitutes a grouping of both vernacular and high style Victorian residences which date roughly from 1860 to the early 20th century. The neighborhood is significant for its German heritage."
+                      ]
+                    },
+                    {
+                      "path": "validation/c2/c2577ce3348067bcb45442266ed12695f10c63ffca527413f5b8f4809a7e5f6d.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Center Street Historic District (Ashland, Ohio)",
+                      "snippets": [
+                        "Center Street Historic District is a historic district in Ashland, Ohio, United States. Placed on the National Register of Historic Places in 1976 with a boundary increase that took place in 1992, Center Street features Victorian homes built in the late 19th and early 20th centuries. The district is established between Town Creek and Vernon Avenue on the east side of Center Street and between the theater and Morgan Avenue on the west side. Once known as Huron Road, Center Street runs current with Ohio State Route 511 and Ohio State Route 60, which travels the entire length of Ohio. The Center Street Historic District Association is the homeowners' association for the district."
+                      ]
+                    },
+                    {
+                      "path": "validation/75/753cc487180a45240d4e0ed4cce26e59397843034ebead5826f43d25f2d979c1.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Mike Turner",
+                      "snippets": [
+                        "Michael Ray Turner (born January 11, 1960) is the U.S. Representative for Ohio 's 10 congressional district , serving in Congress since 2003. He is a member of the Republican Party. Turner's district, numbered as the 3rd District from 2003 to 2013, is based in Dayton and consists of Montgomery, Greene and Fayette counties."
+                      ]
+                    },
+                    {
+                      "path": "validation/6e/6ea6d75d5b6e4141070aeeffe03aac5e76831bb33232404f419574c0e379efb9.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Terrace Park Historic District",
+                      "snippets": [
+                        "The Terrace Park Historic District is a nationally recognized historic district located in Marion, Iowa, United States. It was listed on the National Register of Historic Places in 2006. At the time of its nomination it consisted of 27 resources, which included 20 contributing buildings and seven non-contributing buildings. The historic district is a residential area north of Marion's central business district. Like the nearby Pucker Street Historic District, Terrace Park is where the city's wealthy and influential citizens built their houses."
+                      ]
+                    },
+                    {
+                      "path": "validation/04/04bee646efa9eb21914ead9a676c9e71934640f757bfdc8e6e49c59d1f8f96ab.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Moline Downtown Commercial Historic District",
+                      "snippets": [
+                        "Moline Downtown Commercial Historic District is a historic district located in Moline, Illinois, United States. Centered on 5th Avenue, it is roughly bounded by 12th Street to 18th Street, 4th Avenue to 7th Avenue. The distinct covers 33 acres and includes 114 buildings. One hundred of the buildings contribute to the significance of the district because they retain their historic and architectural integrity and reflect the character of the historic downtown."
+                      ]
+                    },
+                    {
+                      "path": "validation/32/328b23ad3da7e8c72612c4687348c3ab95900d841960ea872e7d617485fa9310.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Rising Sun Historic District",
+                      "snippets": [
+                        "Rising Sun Historic District is a national historic district located at Rising Sun, Ohio County, Indiana. The district encompasses 322 contributing buildings, 2 contributing sites, and 2 contributing objects in Rising Sun. It developed between about 1810 and 1955, and includes notable examples of Federal, Italianate, and Classical Revival style architecture. Located in the district are the separately listed Clore Plow Works-J.W. Whitlock and Company buildings. Other notable contributing resources include the First Presbyterian Church (1843), Ohio County Courthouse (1845), Alexander C. Downey House (c. 1850), Rising Sun Cemetery (aka Union and Soldier's Cemeteries; c. 1810), and Robert E. Covington House (c. 1885)."
+                      ]
+                    },
+                    {
+                      "path": "validation/a4/a4d30bcc3cbd6c7be4f68c420921a017f2f6f532a3c20f0f6130d0e460dcbd6c.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Alabama A&amp;M University",
+                      "snippets": [
+                        "Alabama A&M University is a public, historically black, land-grant university located in Normal, a neighborhood of Huntsville, Alabama, United States. AAMU is a member-school of the Thurgood Marshall College Fund and has been accredited by the Southern Association of Colleges and Schools. Founded in the 1870s as a normal school, it took its present name in 1969. Alabama Agricultural and Mechanical University Historic District, also known as Normal Hill College Historic District, has 28 buildings and 4 structures listed in the United States National Register of Historic Places."
+                      ]
+                    }
+                  ],
+                  "Dayton": [
+                    {
+                      "path": "validation/47/473cb7521676556ff69d527a6a6d975c1b5078835dd9f9cb46a79f6605ce2d57.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Historic Inner East, Dayton, Ohio",
+                      "snippets": [
+                        "The Historic Inner East neighborhood is located in Dayton, Ohio, United States. The neighborhood boundaries include two historic districts: Saint Anne's Hill Historic District and Huffman Historic District. The neighborhood has a population of a little over 3,000 (as of 2010 census)."
+                      ]
+                    },
+                    {
+                      "path": "validation/61/61c984832c17016645c38719659aa933093a37c98810c22caa6f23e5eb557b44.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Huffman Historic District",
+                      "snippets": [
+                        "The Huffman Historic District is a historic neighborhood in eastern Dayton, Ohio, United States. Formed at the end of the nineteenth century primarily by a wealthy businessman, it has long been home to people of many different occupations and numerous places on the social ladder. After seeing very few changes throughout the twentieth century, it was named a historic site in the 1980s."
+                      ]
+                    },
+                    {
+                      "path": "validation/0e/0e0c4fa79bd97837cdf98f707a88178490f7683c47d20e2608afdadb34b7eaf3.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Torrence Huffman",
+                      "snippets": [
+                        "Torrence Huffman was a banker in Dayton, Ohio who loaned pasture land to the Wright brothers where they perfected their first airplanes and started the first pilot training school. \"As their flights grew ever longer in September and October 1905, local citizens and area journalists finally realized that something extraordinary was taking place in the sky over Torrence Huffman’s pasture,\" notes aviation historian Tom Crouch. The 84-acre field has since been known as Huffman Prairie and is designated a National Historic Landmark and part of Ohio's Dayton Aviation Heritage National Historical Park."
+                      ]
+                    },
+                    {
+                      "path": "validation/64/6490a17620c68092982bc947975aafa7d95703a7bc2932fa0262bb989e487c6a.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Central Avenue Historic District (Dayton, Ohio)",
+                      "snippets": [
+                        "The Central Avenue Historic District is a small segment of the larger Grafton Hill neighborhood of Dayton, Ohio, United States. Composed of just two blocks near the border between Grafton Hill and Dayton View, the historic district comprises a cohesive collection of houses dating primarily from the turn of the 20th century, and it has been named a historic site."
+                      ]
+                    },
+                    {
+                      "path": "validation/99/9995401ce6083c3908c68b9cef470c6b7d557c7d49db14d6f0050f67d695e70d.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Saint Anne's Hill Historic District",
+                      "snippets": [
+                        "Saint Anne's Hill Historic District is part of the Historic Inner East neighborhood in Dayton, Ohio, United States. St. Anne's Hill constitutes a grouping of both vernacular and high style Victorian residences which date roughly from 1860 to the early 20th century. The neighborhood is significant for its German heritage."
+                      ]
+                    },
+                    {
+                      "path": "validation/4a/4af84652812234e9094055cb99716e5898d430a7c276baa73173039d725f44e3.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Moraine, Ohio",
+                      "snippets": [
+                        "Moraine is a city in Montgomery County, Ohio, United States. The population was 6,307 at the 2010 census. The city is part of the Dayton Metropolitan Statistical Area, which includes Montgomery County. Moraine, as part of the Dayton area, is situated within the Miami Valley region of Ohio, just north of the Cincinnati metropolitan area."
+                      ]
+                    },
+                    {
+                      "path": "validation/75/753cc487180a45240d4e0ed4cce26e59397843034ebead5826f43d25f2d979c1.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Mike Turner",
+                      "snippets": [
+                        "Michael Ray Turner (born January 11, 1960) is the U.S. Representative for Ohio 's 10 congressional district , serving in Congress since 2003. He is a member of the Republican Party. Turner's district, numbered as the 3rd District from 2003 to 2013, is based in Dayton and consists of Montgomery, Greene and Fayette counties."
+                      ]
+                    },
+                    {
+                      "path": "validation/14/14301984e0645858062f10a55f60bb8481b8f13f38e2ef51f614190d02228899.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Dayton Demonz",
+                      "snippets": [
+                        "The Dayton Demonz were a professional ice hockey team based in Dayton, Ohio, in the Federal Hockey League. After the Dayton Gems of the Central Hockey League ceased operations, the Demonz were created as an expansion team in the FHL. The team played their home games at the Hara Arena in nearby Trotwood. The team was originally known as the Dayton Devils before changing names prior to their inaugural season."
+                      ]
+                    },
+                    {
+                      "path": "validation/fb/fb0ba6a3251ffd5aa0a37b42925009f84345e6fa1dd54e5d8a2b36593643454c.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "George D. Dayton House",
+                      "snippets": [
+                        "The George Draper Dayton House was built in 1890 in Worthington, Minnesota, United States. George Dayton hired the Sioux Falls architect Wallace L. Dow to design his grand home on a parcel that took up eight lots."
+                      ]
+                    },
+                    {
+                      "path": "validation/df/dfb47acd880bafcb3d1d93512ccef94323754e4e4bfe259c1ad4eb825aab6ca8.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Dayton, Maine",
+                      "snippets": [
+                        "Dayton is a town in York County, Maine, United States. The population was 1,965 at the 2010 census. It is part of the Portland–South Portland–Biddeford, Maine metropolitan statistical area. Dayton is one of the smallest towns in York County."
+                      ]
+                    }
+                  ],
+                  "Ohio": [
+                    {
+                      "path": "validation/47/473cb7521676556ff69d527a6a6d975c1b5078835dd9f9cb46a79f6605ce2d57.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Historic Inner East, Dayton, Ohio",
+                      "snippets": [
+                        "The Historic Inner East neighborhood is located in Dayton, Ohio, United States. The neighborhood boundaries include two historic districts: Saint Anne's Hill Historic District and Huffman Historic District. The neighborhood has a population of a little over 3,000 (as of 2010 census)."
+                      ]
+                    },
+                    {
+                      "path": "validation/61/61c984832c17016645c38719659aa933093a37c98810c22caa6f23e5eb557b44.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Huffman Historic District",
+                      "snippets": [
+                        "The Huffman Historic District is a historic neighborhood in eastern Dayton, Ohio, United States. Formed at the end of the nineteenth century primarily by a wealthy businessman, it has long been home to people of many different occupations and numerous places on the social ladder. After seeing very few changes throughout the twentieth century, it was named a historic site in the 1980s."
+                      ]
+                    },
+                    {
+                      "path": "validation/0e/0e0c4fa79bd97837cdf98f707a88178490f7683c47d20e2608afdadb34b7eaf3.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Torrence Huffman",
+                      "snippets": [
+                        "Torrence Huffman was a banker in Dayton, Ohio who loaned pasture land to the Wright brothers where they perfected their first airplanes and started the first pilot training school. \"As their flights grew ever longer in September and October 1905, local citizens and area journalists finally realized that something extraordinary was taking place in the sky over Torrence Huffman’s pasture,\" notes aviation historian Tom Crouch. The 84-acre field has since been known as Huffman Prairie and is designated a National Historic Landmark and part of Ohio's Dayton Aviation Heritage National Historical Park."
+                      ]
+                    },
+                    {
+                      "path": "validation/64/6490a17620c68092982bc947975aafa7d95703a7bc2932fa0262bb989e487c6a.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Central Avenue Historic District (Dayton, Ohio)",
+                      "snippets": [
+                        "The Central Avenue Historic District is a small segment of the larger Grafton Hill neighborhood of Dayton, Ohio, United States. Composed of just two blocks near the border between Grafton Hill and Dayton View, the historic district comprises a cohesive collection of houses dating primarily from the turn of the 20th century, and it has been named a historic site."
+                      ]
+                    },
+                    {
+                      "path": "validation/99/9995401ce6083c3908c68b9cef470c6b7d557c7d49db14d6f0050f67d695e70d.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Saint Anne's Hill Historic District",
+                      "snippets": [
+                        "Saint Anne's Hill Historic District is part of the Historic Inner East neighborhood in Dayton, Ohio, United States. St. Anne's Hill constitutes a grouping of both vernacular and high style Victorian residences which date roughly from 1860 to the early 20th century. The neighborhood is significant for its German heritage."
+                      ]
+                    },
+                    {
+                      "path": "validation/c2/c2577ce3348067bcb45442266ed12695f10c63ffca527413f5b8f4809a7e5f6d.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Center Street Historic District (Ashland, Ohio)",
+                      "snippets": [
+                        "Center Street Historic District is a historic district in Ashland, Ohio, United States. Placed on the National Register of Historic Places in 1976 with a boundary increase that took place in 1992, Center Street features Victorian homes built in the late 19th and early 20th centuries. The district is established between Town Creek and Vernon Avenue on the east side of Center Street and between the theater and Morgan Avenue on the west side. Once known as Huron Road, Center Street runs current with Ohio State Route 511 and Ohio State Route 60, which travels the entire length of Ohio. The Center Street Historic District Association is the homeowners' association for the district."
+                      ]
+                    },
+                    {
+                      "path": "validation/4a/4af84652812234e9094055cb99716e5898d430a7c276baa73173039d725f44e3.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Moraine, Ohio",
+                      "snippets": [
+                        "Moraine is a city in Montgomery County, Ohio, United States. The population was 6,307 at the 2010 census. The city is part of the Dayton Metropolitan Statistical Area, which includes Montgomery County. Moraine, as part of the Dayton area, is situated within the Miami Valley region of Ohio, just north of the Cincinnati metropolitan area."
+                      ]
+                    },
+                    {
+                      "path": "validation/75/753cc487180a45240d4e0ed4cce26e59397843034ebead5826f43d25f2d979c1.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Mike Turner",
+                      "snippets": [
+                        "Michael Ray Turner (born January 11, 1960) is the U.S. Representative for Ohio 's 10 congressional district , serving in Congress since 2003. He is a member of the Republican Party. Turner's district, numbered as the 3rd District from 2003 to 2013, is based in Dayton and consists of Montgomery, Greene and Fayette counties."
+                      ]
+                    },
+                    {
+                      "path": "validation/14/14301984e0645858062f10a55f60bb8481b8f13f38e2ef51f614190d02228899.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Dayton Demonz",
+                      "snippets": [
+                        "The Dayton Demonz were a professional ice hockey team based in Dayton, Ohio, in the Federal Hockey League. After the Dayton Gems of the Central Hockey League ceased operations, the Demonz were created as an expansion team in the FHL. The team played their home games at the Hara Arena in nearby Trotwood. The team was originally known as the Dayton Devils before changing names prior to their inaugural season."
+                      ]
+                    },
+                    {
+                      "path": "validation/bc/bc6e0108273704ab5c247aa2ff0cc8a602abb9f2a1829bfa83c26708e9bb8714.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "William Burnett House",
+                      "snippets": [
+                        "The William Burnett House was a historic farmhouse located near the city of Washington Court House in Fayette County, Ohio, United States. Constructed in the nineteenth century, it was once a masterpiece of multiple architectural styles, and it was designated a historic site because of its architectural distinction."
+                      ]
+                    }
+                  ],
+                  "United": [
+                    {
+                      "path": "validation/47/473cb7521676556ff69d527a6a6d975c1b5078835dd9f9cb46a79f6605ce2d57.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Historic Inner East, Dayton, Ohio",
+                      "snippets": [
+                        "The Historic Inner East neighborhood is located in Dayton, Ohio, United States. The neighborhood boundaries include two historic districts: Saint Anne's Hill Historic District and Huffman Historic District. The neighborhood has a population of a little over 3,000 (as of 2010 census)."
+                      ]
+                    },
+                    {
+                      "path": "validation/61/61c984832c17016645c38719659aa933093a37c98810c22caa6f23e5eb557b44.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Huffman Historic District",
+                      "snippets": [
+                        "The Huffman Historic District is a historic neighborhood in eastern Dayton, Ohio, United States. Formed at the end of the nineteenth century primarily by a wealthy businessman, it has long been home to people of many different occupations and numerous places on the social ladder. After seeing very few changes throughout the twentieth century, it was named a historic site in the 1980s."
+                      ]
+                    },
+                    {
+                      "path": "validation/64/6490a17620c68092982bc947975aafa7d95703a7bc2932fa0262bb989e487c6a.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Central Avenue Historic District (Dayton, Ohio)",
+                      "snippets": [
+                        "The Central Avenue Historic District is a small segment of the larger Grafton Hill neighborhood of Dayton, Ohio, United States. Composed of just two blocks near the border between Grafton Hill and Dayton View, the historic district comprises a cohesive collection of houses dating primarily from the turn of the 20th century, and it has been named a historic site."
+                      ]
+                    },
+                    {
+                      "path": "validation/99/9995401ce6083c3908c68b9cef470c6b7d557c7d49db14d6f0050f67d695e70d.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Saint Anne's Hill Historic District",
+                      "snippets": [
+                        "Saint Anne's Hill Historic District is part of the Historic Inner East neighborhood in Dayton, Ohio, United States. St. Anne's Hill constitutes a grouping of both vernacular and high style Victorian residences which date roughly from 1860 to the early 20th century. The neighborhood is significant for its German heritage."
+                      ]
+                    },
+                    {
+                      "path": "validation/c2/c2577ce3348067bcb45442266ed12695f10c63ffca527413f5b8f4809a7e5f6d.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Center Street Historic District (Ashland, Ohio)",
+                      "snippets": [
+                        "Center Street Historic District is a historic district in Ashland, Ohio, United States. Placed on the National Register of Historic Places in 1976 with a boundary increase that took place in 1992, Center Street features Victorian homes built in the late 19th and early 20th centuries. The district is established between Town Creek and Vernon Avenue on the east side of Center Street and between the theater and Morgan Avenue on the west side. Once known as Huron Road, Center Street runs current with Ohio State Route 511 and Ohio State Route 60, which travels the entire length of Ohio. The Center Street Historic District Association is the homeowners' association for the district."
+                      ]
+                    },
+                    {
+                      "path": "validation/4a/4af84652812234e9094055cb99716e5898d430a7c276baa73173039d725f44e3.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Moraine, Ohio",
+                      "snippets": [
+                        "Moraine is a city in Montgomery County, Ohio, United States. The population was 6,307 at the 2010 census. The city is part of the Dayton Metropolitan Statistical Area, which includes Montgomery County. Moraine, as part of the Dayton area, is situated within the Miami Valley region of Ohio, just north of the Cincinnati metropolitan area."
+                      ]
+                    },
+                    {
+                      "path": "validation/6e/6ea6d75d5b6e4141070aeeffe03aac5e76831bb33232404f419574c0e379efb9.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Terrace Park Historic District",
+                      "snippets": [
+                        "The Terrace Park Historic District is a nationally recognized historic district located in Marion, Iowa, United States. It was listed on the National Register of Historic Places in 2006. At the time of its nomination it consisted of 27 resources, which included 20 contributing buildings and seven non-contributing buildings. The historic district is a residential area north of Marion's central business district. Like the nearby Pucker Street Historic District, Terrace Park is where the city's wealthy and influential citizens built their houses."
+                      ]
+                    },
+                    {
+                      "path": "validation/fb/fb0ba6a3251ffd5aa0a37b42925009f84345e6fa1dd54e5d8a2b36593643454c.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "George D. Dayton House",
+                      "snippets": [
+                        "The George Draper Dayton House was built in 1890 in Worthington, Minnesota, United States. George Dayton hired the Sioux Falls architect Wallace L. Dow to design his grand home on a parcel that took up eight lots."
+                      ]
+                    },
+                    {
+                      "path": "validation/04/04bee646efa9eb21914ead9a676c9e71934640f757bfdc8e6e49c59d1f8f96ab.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Moline Downtown Commercial Historic District",
+                      "snippets": [
+                        "Moline Downtown Commercial Historic District is a historic district located in Moline, Illinois, United States. Centered on 5th Avenue, it is roughly bounded by 12th Street to 18th Street, 4th Avenue to 7th Avenue. The distinct covers 33 acres and includes 114 buildings. One hundred of the buildings contribute to the significance of the district because they retain their historic and architectural integrity and reflect the character of the historic downtown."
+                      ]
+                    },
+                    {
+                      "path": "validation/bc/bc6e0108273704ab5c247aa2ff0cc8a602abb9f2a1829bfa83c26708e9bb8714.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "William Burnett House",
+                      "snippets": [
+                        "The William Burnett House was a historic farmhouse located near the city of Washington Court House in Fayette County, Ohio, United States. Constructed in the nineteenth century, it was once a masterpiece of multiple architectural styles, and it was designated a historic site because of its architectural distinction."
+                      ]
+                    }
+                  ],
+                  "States": [
+                    {
+                      "path": "validation/47/473cb7521676556ff69d527a6a6d975c1b5078835dd9f9cb46a79f6605ce2d57.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Historic Inner East, Dayton, Ohio",
+                      "snippets": [
+                        "The Historic Inner East neighborhood is located in Dayton, Ohio, United States. The neighborhood boundaries include two historic districts: Saint Anne's Hill Historic District and Huffman Historic District. The neighborhood has a population of a little over 3,000 (as of 2010 census)."
+                      ]
+                    },
+                    {
+                      "path": "validation/61/61c984832c17016645c38719659aa933093a37c98810c22caa6f23e5eb557b44.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Huffman Historic District",
+                      "snippets": [
+                        "The Huffman Historic District is a historic neighborhood in eastern Dayton, Ohio, United States. Formed at the end of the nineteenth century primarily by a wealthy businessman, it has long been home to people of many different occupations and numerous places on the social ladder. After seeing very few changes throughout the twentieth century, it was named a historic site in the 1980s."
+                      ]
+                    },
+                    {
+                      "path": "validation/64/6490a17620c68092982bc947975aafa7d95703a7bc2932fa0262bb989e487c6a.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Central Avenue Historic District (Dayton, Ohio)",
+                      "snippets": [
+                        "The Central Avenue Historic District is a small segment of the larger Grafton Hill neighborhood of Dayton, Ohio, United States. Composed of just two blocks near the border between Grafton Hill and Dayton View, the historic district comprises a cohesive collection of houses dating primarily from the turn of the 20th century, and it has been named a historic site."
+                      ]
+                    },
+                    {
+                      "path": "validation/99/9995401ce6083c3908c68b9cef470c6b7d557c7d49db14d6f0050f67d695e70d.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Saint Anne's Hill Historic District",
+                      "snippets": [
+                        "Saint Anne's Hill Historic District is part of the Historic Inner East neighborhood in Dayton, Ohio, United States. St. Anne's Hill constitutes a grouping of both vernacular and high style Victorian residences which date roughly from 1860 to the early 20th century. The neighborhood is significant for its German heritage."
+                      ]
+                    },
+                    {
+                      "path": "validation/c2/c2577ce3348067bcb45442266ed12695f10c63ffca527413f5b8f4809a7e5f6d.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Center Street Historic District (Ashland, Ohio)",
+                      "snippets": [
+                        "Center Street Historic District is a historic district in Ashland, Ohio, United States. Placed on the National Register of Historic Places in 1976 with a boundary increase that took place in 1992, Center Street features Victorian homes built in the late 19th and early 20th centuries. The district is established between Town Creek and Vernon Avenue on the east side of Center Street and between the theater and Morgan Avenue on the west side. Once known as Huron Road, Center Street runs current with Ohio State Route 511 and Ohio State Route 60, which travels the entire length of Ohio. The Center Street Historic District Association is the homeowners' association for the district."
+                      ]
+                    },
+                    {
+                      "path": "validation/4a/4af84652812234e9094055cb99716e5898d430a7c276baa73173039d725f44e3.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Moraine, Ohio",
+                      "snippets": [
+                        "Moraine is a city in Montgomery County, Ohio, United States. The population was 6,307 at the 2010 census. The city is part of the Dayton Metropolitan Statistical Area, which includes Montgomery County. Moraine, as part of the Dayton area, is situated within the Miami Valley region of Ohio, just north of the Cincinnati metropolitan area."
+                      ]
+                    },
+                    {
+                      "path": "validation/6e/6ea6d75d5b6e4141070aeeffe03aac5e76831bb33232404f419574c0e379efb9.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Terrace Park Historic District",
+                      "snippets": [
+                        "The Terrace Park Historic District is a nationally recognized historic district located in Marion, Iowa, United States. It was listed on the National Register of Historic Places in 2006. At the time of its nomination it consisted of 27 resources, which included 20 contributing buildings and seven non-contributing buildings. The historic district is a residential area north of Marion's central business district. Like the nearby Pucker Street Historic District, Terrace Park is where the city's wealthy and influential citizens built their houses."
+                      ]
+                    },
+                    {
+                      "path": "validation/fb/fb0ba6a3251ffd5aa0a37b42925009f84345e6fa1dd54e5d8a2b36593643454c.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "George D. Dayton House",
+                      "snippets": [
+                        "The George Draper Dayton House was built in 1890 in Worthington, Minnesota, United States. George Dayton hired the Sioux Falls architect Wallace L. Dow to design his grand home on a parcel that took up eight lots."
+                      ]
+                    },
+                    {
+                      "path": "validation/04/04bee646efa9eb21914ead9a676c9e71934640f757bfdc8e6e49c59d1f8f96ab.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Moline Downtown Commercial Historic District",
+                      "snippets": [
+                        "Moline Downtown Commercial Historic District is a historic district located in Moline, Illinois, United States. Centered on 5th Avenue, it is roughly bounded by 12th Street to 18th Street, 4th Avenue to 7th Avenue. The distinct covers 33 acres and includes 114 buildings. One hundred of the buildings contribute to the significance of the district because they retain their historic and architectural integrity and reflect the character of the historic downtown."
+                      ]
+                    },
+                    {
+                      "path": "validation/bc/bc6e0108273704ab5c247aa2ff0cc8a602abb9f2a1829bfa83c26708e9bb8714.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "William Burnett House",
+                      "snippets": [
+                        "The William Burnett House was a historic farmhouse located near the city of Washington Court House in Fayette County, Ohio, United States. Constructed in the nineteenth century, it was once a masterpiece of multiple architectural styles, and it was designated a historic site because of its architectural distinction."
+                      ]
+                    }
+                  ]
+                },
+                "total_matches": {
+                  "Huffman": 6,
+                  "Historic": 1075,
+                  "District": 2219,
+                  "Dayton": 40,
+                  "Ohio": 534,
+                  "United": 8131,
+                  "States": 7077
+                },
+                "next_offset": 10
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-5cfcf93c-9ed1-4e42-998d-134d90e9c821",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "24e2ac9a-999c-440a-a0f7-5e3c512d8bb3",
+      "timestamp": 1796118269.5211678
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Sufficient\n\nThe passage from id 3 states that Torrence Huffman was a banker in Dayton, Ohio. This is sufficient evidence to answer the question. Passage from id 3: [3, 'path': 'validation/0e/0e0c4fa79bd97837cdf98f707a88178490f7683c47d20e2608afdadb34b7eaf3.md', 'title': 'Torrence Huffman', 'text': 'Torrence Huffman was a banker in Dayton, Ohio who loaned pasture land to the Wright brothers where they perfected their first airplanes and started the first pilot training school.']\n\nSources:\n- Torrence Huffman — validation/0e/0e0c4fa79bd97837cdf98f707a88178490f7683c47d20e2608afdadb34b7eaf3.md\n  \"Torrence Huffman was a banker in Dayton, Ohio who loaned pasture land to the Wright brothers where they perfected their first airplanes and started the first pilot training school.\"\n  Paragraph:\n    Torrence Huffman was a banker in Dayton, Ohio who loaned pasture land to the Wright brothers where they perfected their first airplanes and started the first pilot training school. \"As their flights grew ever longer in September and October 1905, local citizens and area journalists finally realized that something extraordinary was taking place in the sky over Torrence Huffman’s pasture,\" notes aviation historian Tom Crouch. The 84-acre field has since been known as Huffman Prairie and is designated a National Historic Landmark and part of Ohio's Dayton Aviation Heritage National Historical Park."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 85,
+        "prompt_token_count": 2050,
+        "total_token_count": 2135
+      },
+      "invocation_id": "e-5cfcf93c-9ed1-4e42-998d-134d90e9c821",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "e632b198-532e-4d52-b828-93443a789c91",
+      "timestamp": 1796118403.459393
+    }
+  ]
+}

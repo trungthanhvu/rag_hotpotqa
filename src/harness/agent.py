@@ -7,13 +7,11 @@ from google.adk.agents.llm_agent import ToolUnion
 from google.adk.models.lite_llm import LiteLlm
 
 from .citations import CitationGuard
-from .catalog.catalog_tools import catalog_is_available
 from .config import load_config
 from .controls import ToolBudget, normalize_read_arguments, report_lexical_input_error
 from .lexical_tools import (
     key_word,
     ranked_keyword_search,
-    read_catalog,
     read_document,
     rephrase_prompt,
     similar_word,
@@ -37,7 +35,6 @@ instructions = {
 tool_registry: dict[str, ToolUnion] = {
     "key_word": key_word,
     "ranked_keyword_search": ranked_keyword_search,
-    "read_catalog": read_catalog,
     "read_document": read_document,
     "rephrase_prompt": rephrase_prompt,
     "similar_word": similar_word,
@@ -45,20 +42,11 @@ tool_registry: dict[str, ToolUnion] = {
     "cross_encoder_rerank": cross_encoder_rerank,
 }
 SYSTEM_INSTRUCTION = instructions[search_mode]
-catalog_available = catalog_is_available()
-enabled_tool_names = tuple(
-    name for name in config.tools
-    if name != "read_catalog" or catalog_available
-)
+enabled_tool_names = tuple(config.tools)
 tools: list[ToolUnion] = [tool_registry[name] for name in enabled_tool_names]
-if not catalog_available:
-    SYSTEM_INSTRUCTION += (
-        "\nCatalog files are unavailable, so read_catalog is disabled for this run. "
-        "Continue without catalog pre-filtering."
-    )
 if "cross_encoder_rerank" in enabled_tool_names:
     SYSTEM_INSTRUCTION += (
-        "\nYou may call cross_encoder_rerank only when needed to disambiguate multiple "
+        "\nYou may call cross_encoder_rerank to disambiguate multiple "
         f"plausible passages. Keep at most {DEFAULT_RERANK_TOP_K} top-ranked passages "
         "as context before final answering."
     )

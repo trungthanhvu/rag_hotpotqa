@@ -1,0 +1,427 @@
+{
+  "question_id": 9,
+  "try": 1,
+  "session_id": "27b81937-5e83-4778-9a95-4ce8a4488e8e",
+  "latency_s": 208.206,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_vasf33yb",
+              "args": {
+                "top_k": "5",
+                "query": "For which team does Mads Bødker player that is controlled by Danmarks Ishockey Union?",
+                "entities": "null",
+                "hop": "null",
+                "hops": "null",
+                "depth": "1"
+              },
+              "name": "kg_expand"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 71,
+        "prompt_token_count": 1063,
+        "total_token_count": 1134
+      },
+      "invocation_id": "e-c9fd4826-f134-4852-80b7-41ae4b9c10c0",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "5646b8c1-2c49-4a49-8574-720c9ef3e749",
+      "timestamp": 1796209624.6104162
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_vasf33yb",
+              "name": "kg_expand",
+              "response": {
+                "query": "For which team does Mads Bødker player that is controlled by Danmarks Ishockey Union?",
+                "requested_entities": [
+                  "null"
+                ],
+                "seed_entities": [
+                  "Null",
+                  "Danmarks Ishockey Union",
+                  "Controlled",
+                  "Danmarks",
+                  "Ishockey",
+                  "Mads",
+                  "Player",
+                  "TEAM",
+                  "Union",
+                  "Which"
+                ],
+                "hops": 1,
+                "top_k": 5,
+                "expanded_entities": [
+                  {
+                    "entity": "American",
+                    "score": 6.299999999999999,
+                    "frequency": 12888
+                  },
+                  {
+                    "entity": "Danish",
+                    "score": 5.25,
+                    "frequency": 345
+                  },
+                  {
+                    "entity": "Confederate",
+                    "score": 4.949999999999999,
+                    "frequency": 65
+                  },
+                  {
+                    "entity": "United States",
+                    "score": 4.45,
+                    "frequency": 5335
+                  },
+                  {
+                    "entity": "Battle",
+                    "score": 4.449999999999999,
+                    "frequency": 585
+                  },
+                  {
+                    "entity": "After",
+                    "score": 4.3999999999999995,
+                    "frequency": 2056
+                  },
+                  {
+                    "entity": "Year",
+                    "score": 4.3999999999999995,
+                    "frequency": 532
+                  },
+                  {
+                    "entity": "December",
+                    "score": 4.35,
+                    "frequency": 3103
+                  },
+                  {
+                    "entity": "American Civil War",
+                    "score": 3.8999999999999995,
+                    "frequency": 199
+                  },
+                  {
+                    "entity": "November",
+                    "score": 3.5,
+                    "frequency": 3302
+                  },
+                  {
+                    "entity": "Ohio",
+                    "score": 3.5,
+                    "frequency": 411
+                  },
+                  {
+                    "entity": "September",
+                    "score": 3.45,
+                    "frequency": 3626
+                  },
+                  {
+                    "entity": "July",
+                    "score": 3.3,
+                    "frequency": 3095
+                  },
+                  {
+                    "entity": "May",
+                    "score": 3.3,
+                    "frequency": 3517
+                  },
+                  {
+                    "entity": "August",
+                    "score": 3.1500000000000004,
+                    "frequency": 3049
+                  },
+                  {
+                    "entity": "America",
+                    "score": 2.9000000000000004,
+                    "frequency": 722
+                  },
+                  {
+                    "entity": "Denmark",
+                    "score": 2.8500000000000005,
+                    "frequency": 261
+                  },
+                  {
+                    "entity": "Los Angeles",
+                    "score": 2.8500000000000005,
+                    "frequency": 758
+                  },
+                  {
+                    "entity": "English",
+                    "score": 2.85,
+                    "frequency": 3327
+                  },
+                  {
+                    "entity": "February",
+                    "score": 2.8,
+                    "frequency": 2859
+                  },
+                  {
+                    "entity": "January",
+                    "score": 2.8,
+                    "frequency": 3303
+                  },
+                  {
+                    "entity": "March",
+                    "score": 2.8,
+                    "frequency": 3347
+                  },
+                  {
+                    "entity": "April",
+                    "score": 2.75,
+                    "frequency": 3244
+                  },
+                  {
+                    "entity": "October",
+                    "score": 2.7,
+                    "frequency": 3362
+                  },
+                  {
+                    "entity": "Acts",
+                    "score": 2.6500000000000004,
+                    "frequency": 23
+                  }
+                ],
+                "candidate_documents": [
+                  {
+                    "source": "validation/6a/6ae49380743c9e4ee480e7ab830e80c5df3b94e4f76c0a706a4b7d4f74faed16.md",
+                    "score": 54.34625,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/02/02ff91834226d72193cf93e914f084b128a8e9a40844d170af2963451efae361.md",
+                    "score": 49.275000000000006,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/02/02418c52d96c41b2423fc4e95ba2326bde0790d5bf7294daf26b79d6580f0b8f.md",
+                    "score": 46.95,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/0c/0cb7214858f5fd6bc080b2af4497343e2feb44cc56c209c6d94156d0c017ec30.md",
+                    "score": 45.073750000000004,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/0b/0b6c670ab4030c0f46c2246c8fe4312b18ef1b34cb8e4ac409f661b8704576d0.md",
+                    "score": 44.025000000000006,
+                    "paragraph_hits": 1
+                  }
+                ],
+                "candidate_paragraphs": [
+                  {
+                    "paragraph_id": "validation/6a/6ae49380743c9e4ee480e7ab830e80c5df3b94e4f76c0a706a4b7d4f74faed16.md#p1",
+                    "score": 54.34625,
+                    "source": "validation/6a/6ae49380743c9e4ee480e7ab830e80c5df3b94e4f76c0a706a4b7d4f74faed16.md",
+                    "title": "Battle of Appomattox Court House",
+                    "preview": "The Battle of Appomattox Court House (Virginia, U.S.), fought on the morning of April 9th, 1865, was one of the last battles of the American Civil War (1861-1865). It was the final engagement of Confederate States Army general Robert E. Lee's Army of Northern Virginia before it s",
+                    "entities": [
+                      "American Civil War",
+                      "Appomattox Court House",
+                      "Army",
+                      "Chief Ulysses",
+                      "Confederate",
+                      "Confederate States Army",
+                      "Confederates",
+                      "Federal",
+                      "Gen",
+                      "General",
+                      "Grant",
+                      "Johnston",
+                      "Joseph",
+                      "Lee",
+                      "North Carolina",
+                      "Northern Virginia",
+                      "Petersburg",
+                      "Phillip Sheridan",
+                      "Potomac",
+                      "Richmond",
+                      "Robert",
+                      "Siege",
+                      "Tennessee",
+                      "Union",
+                      "Union Army",
+                      "Virginia"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/02/02ff91834226d72193cf93e914f084b128a8e9a40844d170af2963451efae361.md#p1",
+                    "score": 49.275000000000006,
+                    "source": "validation/02/02ff91834226d72193cf93e914f084b128a8e9a40844d170af2963451efae361.md",
+                    "title": "R. Nicholas Burns",
+                    "preview": "R. Nicholas Burns (born January 28, 1956) is a university professor, columnist, lecturer and former American diplomat. He is currently Professor of the Practice of Diplomacy and International Politics at Harvard's John F. Kennedy School of Government and a member of the Board of ",
+                    "entities": [
+                      "American",
+                      "April",
+                      "Board",
+                      "Burns",
+                      "Center",
+                      "Congress",
+                      "Department",
+                      "Director",
+                      "Directors",
+                      "During",
+                      "Future",
+                      "Government",
+                      "In July",
+                      "Inc",
+                      "India",
+                      "January",
+                      "John",
+                      "March",
+                      "Secretary",
+                      "Senate",
+                      "State",
+                      "Washington"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/02/02418c52d96c41b2423fc4e95ba2326bde0790d5bf7294daf26b79d6580f0b8f.md#p1",
+                    "score": 46.95,
+                    "source": "validation/02/02418c52d96c41b2423fc4e95ba2326bde0790d5bf7294daf26b79d6580f0b8f.md",
+                    "title": "Levette J. Davidson",
+                    "preview": "Levette J. Davidson was a nationally acclaimed expert in folklore, especially that of Colorado and the West. He was born in Eureka, Illinois May 16, 1894, one of four children. Because his grand uncle was past-President of Eureka College, a Christian seminary, Davidson was \"reare",
+                    "entities": [
+                      "Additionally",
+                      "August",
+                      "Before",
+                      "Christian",
+                      "Colorado",
+                      "Davidson",
+                      "Denver",
+                      "England",
+                      "English",
+                      "His",
+                      "Illinois",
+                      "March",
+                      "Mary",
+                      "May",
+                      "Michigan",
+                      "Once",
+                      "President",
+                      "There",
+                      "University",
+                      "West",
+                      "Western",
+                      "World War"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/0c/0cb7214858f5fd6bc080b2af4497343e2feb44cc56c209c6d94156d0c017ec30.md#p1",
+                    "score": 45.073750000000004,
+                    "source": "validation/0c/0cb7214858f5fd6bc080b2af4497343e2feb44cc56c209c6d94156d0c017ec30.md",
+                    "title": "Pee Dee Light Artillery",
+                    "preview": "The Pee Dee Light Artillery was a distinguished Confederate light artillery battery during the American Civil War. The origins of the battery began as the Darlington Guards, a local militia of Darlington, South Carolina. The Darlington Guards volunteered their service to South Ca",
+                    "entities": [
+                      "After",
+                      "America",
+                      "American Civil War",
+                      "August",
+                      "Charleston",
+                      "Civil War",
+                      "Company",
+                      "Confederate",
+                      "Confederate States",
+                      "January",
+                      "South Carolina",
+                      "Virginia",
+                      "While"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/0b/0b6c670ab4030c0f46c2246c8fe4312b18ef1b34cb8e4ac409f661b8704576d0.md#p1",
+                    "score": 44.025000000000006,
+                    "source": "validation/0b/0b6c670ab4030c0f46c2246c8fe4312b18ef1b34cb8e4ac409f661b8704576d0.md",
+                    "title": "9th Virginia Regiment",
+                    "preview": "The 9th Virginia Regiment was authorized in the Virginia State Troops on January 11, 1776. It was subsequently organized between February 5 and March 16, 1776, and comprised seven companies of troops from easternmost Virginia. The unit was adopted into the Continental Army on May",
+                    "entities": [
+                      "After",
+                      "Battle",
+                      "British",
+                      "Charleston",
+                      "February",
+                      "Four",
+                      "Hill",
+                      "January",
+                      "March",
+                      "May",
+                      "November",
+                      "Siege",
+                      "Virginia"
+                    ]
+                  }
+                ],
+                "total_candidates": 5
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-c9fd4826-f134-4852-80b7-41ae4b9c10c0",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "2a285ec8-41eb-4c1b-a9aa-2dc63958d579",
+      "timestamp": 1796209624.79162
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The question cannot be answered from the passages.\n\nThere is no information about Mads Bødker or the team he plays for in the provided passages."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 73,
+        "prompt_token_count": 2833,
+        "total_token_count": 2906
+      },
+      "invocation_id": "e-c9fd4826-f134-4852-80b7-41ae4b9c10c0",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "2cf3eb42-040b-4de2-b534-0bc480d7e09f",
+      "timestamp": 1796209695.521889
+    }
+  ]
+}

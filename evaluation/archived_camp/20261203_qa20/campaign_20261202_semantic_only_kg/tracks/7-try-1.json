@@ -1,0 +1,646 @@
+{
+  "question_id": 7,
+  "try": 1,
+  "session_id": "ed67fb21-aa75-4ed6-ac79-d845898e5e1c",
+  "latency_s": 449.44,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_buiadi7g",
+              "args": {
+                "entities": "null",
+                "hop": "null",
+                "hops": "null",
+                "depth": "null",
+                "top_k": "5",
+                "query": "What was the nickname of Anthony Corallo, boss to "
+              },
+              "name": "kg_expand"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 59,
+        "prompt_token_count": 1074,
+        "total_token_count": 1133
+      },
+      "invocation_id": "e-29aa5fa0-70fc-44bf-9fa9-b746cb348b13",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "a4b099ec-3d9a-4846-82c7-f94f2f4e4cb5",
+      "timestamp": 1796209317.201626
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_buiadi7g",
+              "name": "kg_expand",
+              "response": {
+                "query": "What was the nickname of Anthony Corallo, boss to",
+                "requested_entities": [
+                  "null"
+                ],
+                "seed_entities": [
+                  "Null",
+                  "Anthony",
+                  "Boss",
+                  "Corallo",
+                  "THE",
+                  "Was"
+                ],
+                "hops": 1,
+                "top_k": 5,
+                "expanded_entities": [
+                  {
+                    "entity": "American",
+                    "score": 4.949999999999999,
+                    "frequency": 12888
+                  },
+                  {
+                    "entity": "July",
+                    "score": 3.4000000000000004,
+                    "frequency": 3095
+                  },
+                  {
+                    "entity": "His",
+                    "score": 2.9000000000000004,
+                    "frequency": 2401
+                  },
+                  {
+                    "entity": "English",
+                    "score": 2.8500000000000005,
+                    "frequency": 3327
+                  },
+                  {
+                    "entity": "June",
+                    "score": 2.5999999999999996,
+                    "frequency": 3190
+                  },
+                  {
+                    "entity": "Tony Ducks",
+                    "score": 2.5,
+                    "frequency": 3
+                  },
+                  {
+                    "entity": "After",
+                    "score": 2.45,
+                    "frequency": 2056
+                  },
+                  {
+                    "entity": "August",
+                    "score": 2.4000000000000004,
+                    "frequency": 3049
+                  },
+                  {
+                    "entity": "German",
+                    "score": 2.35,
+                    "frequency": 1614
+                  },
+                  {
+                    "entity": "January",
+                    "score": 2.3499999999999996,
+                    "frequency": 3303
+                  },
+                  {
+                    "entity": "February",
+                    "score": 2.3,
+                    "frequency": 2859
+                  },
+                  {
+                    "entity": "British",
+                    "score": 2.25,
+                    "frequency": 2653
+                  },
+                  {
+                    "entity": "December",
+                    "score": 2.2,
+                    "frequency": 3103
+                  },
+                  {
+                    "entity": "Massachusetts",
+                    "score": 2.2,
+                    "frequency": 438
+                  },
+                  {
+                    "entity": "United States",
+                    "score": 2.0999999999999996,
+                    "frequency": 5335
+                  },
+                  {
+                    "entity": "University",
+                    "score": 1.9,
+                    "frequency": 2096
+                  },
+                  {
+                    "entity": "October",
+                    "score": 1.8499999999999999,
+                    "frequency": 3362
+                  },
+                  {
+                    "entity": "James",
+                    "score": 1.8,
+                    "frequency": 337
+                  },
+                  {
+                    "entity": "March",
+                    "score": 1.8,
+                    "frequency": 3347
+                  },
+                  {
+                    "entity": "Lucchese",
+                    "score": 1.7999999999999998,
+                    "frequency": 6
+                  },
+                  {
+                    "entity": "Kansas",
+                    "score": 1.7500000000000002,
+                    "frequency": 215
+                  },
+                  {
+                    "entity": "May",
+                    "score": 1.7500000000000002,
+                    "frequency": 3517
+                  },
+                  {
+                    "entity": "November",
+                    "score": 1.7500000000000002,
+                    "frequency": 3302
+                  },
+                  {
+                    "entity": "Australia",
+                    "score": 1.75,
+                    "frequency": 1219
+                  },
+                  {
+                    "entity": "New York",
+                    "score": 1.75,
+                    "frequency": 1613
+                  }
+                ],
+                "candidate_documents": [
+                  {
+                    "source": "validation/57/57b129592e21b1a18bec87b6af664316423ea61df6701183150a812542792003.md",
+                    "score": 43.833749999999995,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/6a/6ac4099b2e184f42a527975938826dd713430d1f5f702ebd9590c443971f297d.md",
+                    "score": 37.92374999999999,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/a1/a1fbed38440565e169cd2060f38193a8dc3489436109d3c0d2eff1973c2963e6.md",
+                    "score": 30.62249999999999,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/61/61722b532e0059b915924f99caf0b8265482082acc73a0af1584b3ac2ea5aaad.md",
+                    "score": 30.601249999999993,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/0a/0a4f6f64772ab8a91e483ea7f1f3ad780dbf79d3f4abf77d1035241d2020e1c0.md",
+                    "score": 30.075,
+                    "paragraph_hits": 1
+                  }
+                ],
+                "candidate_paragraphs": [
+                  {
+                    "paragraph_id": "validation/57/57b129592e21b1a18bec87b6af664316423ea61df6701183150a812542792003.md#p1",
+                    "score": 43.833749999999995,
+                    "source": "validation/57/57b129592e21b1a18bec87b6af664316423ea61df6701183150a812542792003.md",
+                    "title": "Fred Hageman",
+                    "preview": "Fred John Hageman (born June 30, 1937 in Bunkie, Louisiana) is a former American football linebacker in the National Football League for the Washington Redskins. He played college football at the University of Arkansas and University of Kansas, and was drafted in the 2nd round in",
+                    "entities": [
+                      "All Americans",
+                      "All Big",
+                      "Arkansas",
+                      "Arkansas Area Sports Hall",
+                      "Batesville",
+                      "Big",
+                      "Bunkie",
+                      "Captain",
+                      "Center",
+                      "Century",
+                      "Championship",
+                      "Chicago Bears",
+                      "College All",
+                      "Education",
+                      "Fame",
+                      "Fred",
+                      "Fred John Hageman",
+                      "Gayle Sayers",
+                      "John Hadl",
+                      "Kansas",
+                      "Kansas University",
+                      "Known",
+                      "Louisiana",
+                      "National Football League",
+                      "New York Giants",
+                      "NFL",
+                      "NFL Draft",
+                      "Oakland Raiders",
+                      "Pappy",
+                      "Ranking",
+                      "Rookie",
+                      "Some",
+                      "Star",
+                      "State Athlete",
+                      "Time KU Football Team",
+                      "Tri",
+                      "Tribe",
+                      "Was",
+                      "Washington Redskins",
+                      "Year"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/6a/6ac4099b2e184f42a527975938826dd713430d1f5f702ebd9590c443971f297d.md#p1",
+                    "score": 37.92374999999999,
+                    "source": "validation/6a/6ac4099b2e184f42a527975938826dd713430d1f5f702ebd9590c443971f297d.md",
+                    "title": "Avengers: Infinity War",
+                    "preview": "Avengers: Infinity War is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers, produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures. It is intended to be the sequel to 2012's \"Marvel's The Avengers\" and 2015's \"\"",
+                    "entities": [
+                      "Anthony",
+                      "Anthony Mackie",
+                      "Avengers",
+                      "Benedict Cumberbatch",
+                      "Benedict Wong",
+                      "Benicio",
+                      "Bradley Cooper",
+                      "Chadwick Boseman",
+                      "Chris Evans",
+                      "Chris Hemsworth",
+                      "Chris Pratt",
+                      "Christopher Markus",
+                      "Cobie Smulders",
+                      "Danai Gurira",
+                      "Dave Bautista",
+                      "Don Cheadle",
+                      "Elizabeth Olsen",
+                      "Galaxy",
+                      "Guardians",
+                      "Infinity Stones",
+                      "Infinity War",
+                      "Jeremy Renner",
+                      "Joe Russo",
+                      "Josh Brolin",
+                      "Karen Gillan",
+                      "Mark Ruffalo",
+                      "Marvel",
+                      "Marvel Cinematic Universe",
+                      "Marvel Comics",
+                      "Marvel Studios",
+                      "MCU",
+                      "Paul Bettany",
+                      "Paul Rudd",
+                      "Pictures",
+                      "Pom Klementieff",
+                      "Robert Downey Jr",
+                      "Scarlett Johansson",
+                      "Sebastian Stan",
+                      "Stephen",
+                      "Thanos",
+                      "Tom Hiddleston",
+                      "Tom Holland",
+                      "Toro",
+                      "Vin Diesel",
+                      "Walt Disney Studios Motion",
+                      "Zoe Saldana"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/a1/a1fbed38440565e169cd2060f38193a8dc3489436109d3c0d2eff1973c2963e6.md#p1",
+                    "score": 30.62249999999999,
+                    "source": "validation/a1/a1fbed38440565e169cd2060f38193a8dc3489436109d3c0d2eff1973c2963e6.md",
+                    "title": "Untitled Avengers film",
+                    "preview": "The untitled Avengers film is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers, produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures. It is intended to be the direct sequel to 2018's \"\", as well as the sequel ",
+                    "entities": [
+                      "Anthony",
+                      "Anthony Mackie",
+                      "Avengers",
+                      "Benedict Cumberbatch",
+                      "Chris Evans",
+                      "Chris Hemsworth",
+                      "Chris Pratt",
+                      "Christopher Markus",
+                      "Dave Bautista",
+                      "Don Cheadle",
+                      "Elizabeth Olsen",
+                      "Evangeline Lilly",
+                      "Gwyneth Paltrow",
+                      "Jeremy Renner",
+                      "Joe Russo",
+                      "Jon Favreau",
+                      "Josh Brolin",
+                      "Karen Gillan",
+                      "Mark Ruffalo",
+                      "Marvel",
+                      "Marvel Cinematic Universe",
+                      "Marvel Comics",
+                      "Marvel Studios",
+                      "MCU",
+                      "Paul Bettany",
+                      "Pictures",
+                      "Pom Klementieff",
+                      "Robert Downey",
+                      "Scarlett Johansson",
+                      "Sebastian Stan",
+                      "Stephen",
+                      "Tom Hiddleston",
+                      "Tom Holland",
+                      "Walt Disney Studios Motion",
+                      "Zoe Saldana"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/61/61722b532e0059b915924f99caf0b8265482082acc73a0af1584b3ac2ea5aaad.md#p1",
+                    "score": 30.601249999999993,
+                    "source": "validation/61/61722b532e0059b915924f99caf0b8265482082acc73a0af1584b3ac2ea5aaad.md",
+                    "title": "Luis Manuel Ávila",
+                    "preview": "Luis Manuel Ávila (was born in January 30, in Mexico City) is a Mexican actor, comedian and singer of film and television who is best known for his roles of \"Tomás Mora\" in \"La fea más bella\" and \"Junior P. Luche\" in \"La familia P. Luche\". Was named best actor in the First Festiv",
+                    "entities": [
+                      "Al Cielo",
+                      "Alcoba",
+                      "Amor",
+                      "Bella",
+                      "Camaleones",
+                      "Debo No Niego",
+                      "Divina",
+                      "Don Juan Tenorio",
+                      "El Octavo Pasajero",
+                      "El Riesgo",
+                      "En La Tierra",
+                      "Esperando",
+                      "Film",
+                      "First Festival",
+                      "Julieta",
+                      "Junior",
+                      "La Caja",
+                      "La Familia Peluche",
+                      "La Fea",
+                      "Las Tontas No Van",
+                      "Lately",
+                      "Librado",
+                      "LOS LUISES",
+                      "Luche",
+                      "Luis Manuel",
+                      "Macbeth",
+                      "Mexican",
+                      "Mexico",
+                      "Mexico City",
+                      "Mora",
+                      "Politico",
+                      "Por Ella Soy Eva",
+                      "Romeo",
+                      "Theater",
+                      "Triunfo",
+                      "University Theatre UNAM He",
+                      "USA",
+                      "Was",
+                      "Yo Madre Yo Hija",
+                      "Zamora",
+                      "Zurdo"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/0a/0a4f6f64772ab8a91e483ea7f1f3ad780dbf79d3f4abf77d1035241d2020e1c0.md#p1",
+                    "score": 30.075,
+                    "source": "validation/0a/0a4f6f64772ab8a91e483ea7f1f3ad780dbf79d3f4abf77d1035241d2020e1c0.md",
+                    "title": "List of Neighbours characters (2007)",
+                    "preview": "\"Neighbours\" is an Australian television soap opera that was first broadcast on 18 March 1985. The following is a list of characters that first appeared on the show in 2007, by order of first appearance. All characters were introduced by the show's executive producer Ric Pellizze",
+                    "entities": [
+                      "All",
+                      "August",
+                      "Australian",
+                      "January",
+                      "July",
+                      "June",
+                      "March",
+                      "November",
+                      "October",
+                      "September"
+                    ]
+                  }
+                ],
+                "total_candidates": 5,
+                "input_warnings": [
+                  "hops value 'null' was invalid; using default 1. Valid range is 1..4."
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-29aa5fa0-70fc-44bf-9fa9-b746cb348b13",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "92ea056b-6250-4c08-8f34-2d74b8cfb4cb",
+      "timestamp": 1796209317.4701262
+    },
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_7oj8k1fl",
+              "args": {
+                "query": "What was the nickname of Anthony Corallo, boss to ",
+                "top_k": "5"
+              },
+              "name": "semantic_search"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 34,
+        "prompt_token_count": 3286,
+        "total_token_count": 3320
+      },
+      "invocation_id": "e-29aa5fa0-70fc-44bf-9fa9-b746cb348b13",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "2c098acc-0372-4f10-abdc-fa0a43ce99eb",
+      "timestamp": 1796209440.859599
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_7oj8k1fl",
+              "name": "semantic_search",
+              "response": {
+                "result": [
+                  {
+                    "chunk_id": "validation/6b/6bf242934e1e306ccafa92ccb42fe263ba3a07a9809c73e1c27f466d793b0d7a.md#p1-c1",
+                    "text": "Anthony Corallo\n\nAntonio \"Tony Ducks\" Corallo (February 12, 1913 – August 23, 2000) was a New York City mobster and boss of the Lucchese crime family. Corallo exercised a tremendous control over trucking and construction unions in New York.",
+                    "metadata": {
+                      "source": "validation/6b/6bf242934e1e306ccafa92ccb42fe263ba3a07a9809c73e1c27f466d793b0d7a.md",
+                      "title": "Anthony Corallo",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.657474160194397
+                  },
+                  {
+                    "chunk_id": "validation/3f/3f1433830530496a0b97422b12cf765ba51ecc7821ae810ecbac6e7ec0804282.md#p1-c1",
+                    "text": "Salvatore Avellino\n\nSalvatore Avellino Jr. (born November 19, 1935 St. James, New York), also known as \"Sal\" is a mobster and former caporegime in the Lucchese crime family who was involved in labor racketeering in the garbage and waste management industry in Long Island, New York. Avellino also served as right-hand man and chauffeur to boss Anthony \"Tony Ducks\" Corallo.",
+                    "metadata": {
+                      "source": "validation/3f/3f1433830530496a0b97422b12cf765ba51ecc7821ae810ecbac6e7ec0804282.md",
+                      "title": "Salvatore Avellino",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.5389785766601562
+                  },
+                  {
+                    "chunk_id": "validation/e7/e7b28c68a82ec435ad9469e297be689372d6d3fe82c4a3947da37b8757be08a3.md#p1-c1",
+                    "text": "Aniello Migliore\n\nAniello \"Neil\" Migliore (born October 2, 1933) is a New York City mobster, and acting leader of the Lucchese crime family. Migliore was a close associate of family bosses Gaetano \"Tommy\" Lucchese and Anthony \"Tony Ducks\" Corallo.",
+                    "metadata": {
+                      "source": "validation/e7/e7b28c68a82ec435ad9469e297be689372d6d3fe82c4a3947da37b8757be08a3.md",
+                      "title": "Aniello Migliore",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.5285618305206299
+                  },
+                  {
+                    "chunk_id": "validation/88/88787a21f4fd2be268255a6c7de2ed4671f2a2a6bec8f764fb6a0be58690dedb.md#p1-c1",
+                    "text": "Aniello Dellacroce\n\nAniello John \"Neil\" Dellacroce (March 15, 1914 – December 2, 1985), also known as \"Mr. Neil,\" \"Father O'Neil\" and \"The Tall Guy\", was an Italian-American gangster and underboss of the Gambino crime family. He rose to the position of underboss when Carlo Gambino moved Joseph Biondo aside. Dellacroce was a mentor to Gambino crime family boss John Gotti.",
+                    "metadata": {
+                      "source": "validation/88/88787a21f4fd2be268255a6c7de2ed4671f2a2a6bec8f764fb6a0be58690dedb.md",
+                      "title": "Aniello Dellacroce",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.4758530557155609
+                  },
+                  {
+                    "chunk_id": "validation/4e/4e2b3ed91fe69795d9694d992b736519d27ee0bf99381932c683c56db80126e6.md#p1-c1",
+                    "text": "Anthony Casso\n\nAnthony Salvatore \"Gaspipe\" Casso (born May 21, 1940 in Brooklyn, New York City) is an Italian-American mobster and former underboss of the Lucchese crime family. During his career in organized crime, Casso was regarded as a \"homicidal maniac\" in the American Mafia, single-handedly killing over 40 to 50 people, and ordering as many as 100 or more murders. Former Lucchese captain and government witness Anthony Accetturo once said of Casso, \"all he wanted to do is kill, kill, get what you can, even if you didn't earn it.\" In interviews and on the witness stand, Casso has confessed involvement in the murders of Frank DeCicco, Roy DeMeo, and Vladimir Reznikov. Casso has also admitted to several attempts to murder Gambino family boss John Gotti.",
+                    "metadata": {
+                      "source": "validation/4e/4e2b3ed91fe69795d9694d992b736519d27ee0bf99381932c683c56db80126e6.md",
+                      "title": "Anthony Casso",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.4534114599227905
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-29aa5fa0-70fc-44bf-9fa9-b746cb348b13",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "458bb699-7a2f-46a6-8fad-20932a94525c",
+      "timestamp": 1796209487.192445
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Tony Ducks\n\nThe nickname of Anthony Corallo is mentioned in passages 1 and 3. Passage 1 states: \"Tony Ducks Corallo (February 12, 1913 – August 23, 2000) was a New York City mobster and boss of the Lucchese crime family.\" Passage 3 states: \"Migliore was a close associate of family bosses Gaetano \"Tommy\" Lucchese and Anthony \"Tony Ducks\" Corallo.\" Therefore, the nickname of Anthony Corallo is \"Tony Ducks\".\n\nSources:\n- Anthony Corallo — validation/6b/6bf242934e1e306ccafa92ccb42fe263ba3a07a9809c73e1c27f466d793b0d7a.md\n  \"Tony Ducks Corallo (February 12, 1913 – August 23, 2000) was a New York City mobster and boss of the Lucchese crime family.\"\n  Paragraph:\n    Anthony Corallo\n    \n    Antonio \"Tony Ducks\" Corallo (February 12, 1913 – August 23, 2000) was a New York City mobster and boss of the Lucchese crime family. Corallo exercised a tremendous control over trucking and construction unions in New York.\n- Aniello Migliore — validation/e7/e7b28c68a82ec435ad9469e297be689372d6d3fe82c4a3947da37b8757be08a3.md\n  \"Migliore was a close associate of family bosses Gaetano \"Tommy\" Lucchese and Anthony \"Tony Ducks\" Corallo.\"\n  Paragraph:\n    Aniello Migliore\n    \n    Aniello \"Neil\" Migliore (born October 2, 1933) is a New York City mobster, and acting leader of the Lucchese crime family. Migliore was a close associate of family bosses Gaetano \"Tommy\" Lucchese and Anthony \"Tony Ducks\" Corallo."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 23,
+        "prompt_token_count": 1714,
+        "total_token_count": 1737
+      },
+      "invocation_id": "e-29aa5fa0-70fc-44bf-9fa9-b746cb348b13",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {
+          "citation_warnings": [
+            {
+              "type": "non_verbatim_quote",
+              "source_id": 1,
+              "path": "validation/6b/6bf242934e1e306ccafa92ccb42fe263ba3a07a9809c73e1c27f466d793b0d7a.md",
+              "quote": "Tony Ducks Corallo (February 12, 1913 – August 23, 2000) was a New York City mobster and boss of the Lucchese crime family.",
+              "message": "Quote is not an exact substring of the cited passage"
+            }
+          ]
+        },
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "efeb3ccf-95ea-4fb5-9f41-50b714db9a6b",
+      "timestamp": 1796209709.1899679
+    }
+  ],
+  "warnings": [
+    {
+      "type": "non_verbatim_quote",
+      "source_id": 1,
+      "path": "validation/6b/6bf242934e1e306ccafa92ccb42fe263ba3a07a9809c73e1c27f466d793b0d7a.md",
+      "quote": "Tony Ducks Corallo (February 12, 1913 – August 23, 2000) was a New York City mobster and boss of the Lucchese crime family.",
+      "message": "Quote is not an exact substring of the cited passage"
+    }
+  ]
+}

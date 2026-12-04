@@ -5,7 +5,6 @@ max_tool_calls: 25          # Maximum tool calls per user question
 tools:
   - key_word
   - ranked_keyword_search
-  - read_catalog
   - read_document
   - rephrase_prompt
   - similar_word

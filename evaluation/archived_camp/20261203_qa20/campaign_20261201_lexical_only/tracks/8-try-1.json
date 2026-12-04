@@ -1,0 +1,112 @@
+{
+  "question_id": 8,
+  "try": 1,
+  "session_id": "829179c0-eabf-48b7-ab3f-1f5e9cf111c3",
+  "latency_s": 135.357,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_c1o6j9r8",
+              "args": {
+                "prompt": "How are Ceephax Acid Crew  and Squarepusher"
+              },
+              "name": "key_word"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 28,
+        "prompt_token_count": 1448,
+        "total_token_count": 1476
+      },
+      "invocation_id": "e-d81804dd-4896-4188-8a1a-f1a5857e0425",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "06b75531-f0a4-41fb-967d-7b7959a10412",
+      "timestamp": 1796116817.801079
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_c1o6j9r8",
+              "name": "key_word",
+              "response": {
+                "result": [
+                  "Ceephax",
+                  "Acid",
+                  "Crew",
+                  "Squarepusher"
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-d81804dd-4896-4188-8a1a-f1a5857e0425",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "b4f1dd99-b3af-41d1-a7f1-727dad75cad1",
+      "timestamp": 1796116827.207978
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The question cannot be answered from the passages.\n\nThere is no evidence in the provided passages to compare the music of Ceephax Acid Crew and Squarepusher."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 21,
+        "prompt_token_count": 661,
+        "total_token_count": 682
+      },
+      "invocation_id": "e-d81804dd-4896-4188-8a1a-f1a5857e0425",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "67ee637c-74f7-45c8-a0db-22711b20e0b1",
+      "timestamp": 1796116902.93908
+    }
+  ]
+}

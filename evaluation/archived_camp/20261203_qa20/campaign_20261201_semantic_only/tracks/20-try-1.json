@@ -1,0 +1,164 @@
+{
+  "question_id": 20,
+  "try": 1,
+  "session_id": "dde7c870-2629-491d-9ef0-217bc13ca942",
+  "latency_s": 239.842,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_2e2cq80n",
+              "args": {
+                "query": "Ellesmere Port Town Football Club English football league Carlsberg principal sponsor",
+                "top_k": "5"
+              },
+              "name": "semantic_search"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 38,
+        "prompt_token_count": 866,
+        "total_token_count": 904
+      },
+      "invocation_id": "e-2f7c89e6-a629-4e33-bdf1-d60d1e347e9e",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "874ead21-4fca-42f5-93d2-67ead0237ff0",
+      "timestamp": 1796119904.6080441
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_2e2cq80n",
+              "name": "semantic_search",
+              "response": {
+                "result": [
+                  {
+                    "chunk_id": "validation/66/66182da2e4d9828906404099c4dd62c8914c0230a53db51e91f3394d67ef906f.md#p1-c1",
+                    "text": "Ellesmere Port Town F.C.\n\nEllesmere Port Town Football Club is a football club based in Ellesmere Port, Cheshire, England. They are currently members of the West Cheshire League Division Two and play at Dunkirk Lane.",
+                    "metadata": {
+                      "source": "validation/66/66182da2e4d9828906404099c4dd62c8914c0230a53db51e91f3394d67ef906f.md",
+                      "title": "Ellesmere Port Town F.C.",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.6181379556655884
+                  },
+                  {
+                    "chunk_id": "validation/78/78f36e7b92677ae9763307e3b2cb6f0d2be168b63a2bcd581f5d65c66fa375dc.md#p1-c1",
+                    "text": "Vauxhall Motors F.C.\n\nVauxhall Motors Football Club is a football club based in Ellesmere Port, Cheshire, England. The club are currently members of the West Cheshire League Division One and play at Rivacre Park.",
+                    "metadata": {
+                      "source": "validation/78/78f36e7b92677ae9763307e3b2cb6f0d2be168b63a2bcd581f5d65c66fa375dc.md",
+                      "title": "Vauxhall Motors F.C.",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.5334404110908508
+                  },
+                  {
+                    "chunk_id": "validation/a2/a2828e2129b2ec8a622a09e1a0907881f50ccfda418f0e90a4352695c392dae8.md#p1-c1",
+                    "text": "Poole Town F.C.\n\nPoole Town Football Club is a football club based in Poole, Dorset, England. They currently compete in the National League South, the sixth tier of English football, after being promoted as champions of the Southern League Premier Division in the 2015–16 season. They were established in 1880 and joined the Western League Division Two in 1930. The club is affiliated to the Dorset County Football Association and is a FA Charter Standard Community Club. They won the Western League title in 1957 and reached the First Round Proper of the FA Cup four times in their history and the Third Round once, losing to Everton at Goodison. They play at the Black Gold Stadium, at Tatnam, Poole, and finished the 2008–09 season as \"Double\" winners – champions and Dorset Senior Cup winners. In 2009–10 they became back-to-back champions of the Wessex League and completed an unprecedented treble winning the League for the 3rd time in a row in 2010–11. Promotion to the Southern League was finally achieved after an upgrade to the Tatnam facilities. Poole were second in their first season, losing to Gosport in a playoff final and then Champions and promoted to the Southern League Premier Division the following season. In 2015-2016 they were promoted to the National League South after finishing as champions of the Southern League. In the 2016/17 season there were on course to finish in the playoffs after a prolonged stay in the top 7 places. After it was announced they could not participate in the playoff games due to not meeting ground grading requirements by 21st March they suffered a dip in form. A late resurgence ensured they finished 5th and had to relinquish the playoff place they had subsequently earned.",
+                    "metadata": {
+                      "source": "validation/a2/a2828e2129b2ec8a622a09e1a0907881f50ccfda418f0e90a4352695c392dae8.md",
+                      "title": "Poole Town F.C.",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.5207857489585876
+                  },
+                  {
+                    "chunk_id": "validation/f6/f6aa4b9e9fdae3c17dcca88f8a6b4e070012c15f48caea600efb694ddc6884c6.md#p1-c1",
+                    "text": "West Cheshire Association Football League\n\nThe West Cheshire Association Football League (commonly known as the West Cheshire League) is an English football league in the county of Cheshire. Its current principal sponsor is \"Carlsberg\", also sponsor of the South West Peninsula League. It has a Division One, Divisions Two and Division Three. Division One sits at step 7 (or level 11) of the National League System.",
+                    "metadata": {
+                      "source": "validation/f6/f6aa4b9e9fdae3c17dcca88f8a6b4e070012c15f48caea600efb694ddc6884c6.md",
+                      "title": "West Cheshire Association Football League",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.5202114582061768
+                  },
+                  {
+                    "chunk_id": "validation/ff/ff5548ef7866adca18efe55ac089a4a2ba77b1e2514629873b3b0250ea1a4aa4.md#p1-c1",
+                    "text": "Biggleswade Town F.C.\n\nBiggleswade Town Football Club is a football club based in Biggleswade, Bedfordshire, England. The club are currently members of the Southern League Premier Division and play at the Carlsberg Stadium.",
+                    "metadata": {
+                      "source": "validation/ff/ff5548ef7866adca18efe55ac089a4a2ba77b1e2514629873b3b0250ea1a4aa4.md",
+                      "title": "Biggleswade Town F.C.",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.5191588401794434
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-2f7c89e6-a629-4e33-bdf1-d60d1e347e9e",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "c1b73e5e-c268-43c0-a384-f53e52496cf2",
+      "timestamp": 1796119908.471467
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The question cannot be answered from the passages.\n\nThe passages do not mention Ellesmere Port Town Football Club's current league membership or principal sponsor. Passage 1 mentions Ellesmere Port Town F.C. as a member of the West Cheshire League Division Two, but does not mention the principal sponsor. Passage 4 mentions Carlsberg as the principal sponsor of the West Cheshire League, but does not mention Ellesmere Port Town F.C. Passage 5 mentions the Carlsberg Stadium, but it is associated with Biggleswade Town F.C., not Ellesmere Port Town F.C. Passage 3 mentions Poole Town F.C. and its league membership, but it is not relevant to Ellesmere Port Town F.C. Passage 2 mentions Vauxhall Motors F.C. and its league membership, but it is not relevant to Ellesmere Port Town F.C. Therefore, the question cannot be answered from the passages."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 37,
+        "prompt_token_count": 1794,
+        "total_token_count": 1831
+      },
+      "invocation_id": "e-2f7c89e6-a629-4e33-bdf1-d60d1e347e9e",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "a897dcdb-caae-46e2-90a4-877fb9f78e1b",
+      "timestamp": 1796120090.483238
+    }
+  ]
+}

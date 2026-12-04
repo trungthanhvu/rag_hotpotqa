@@ -1,0 +1,932 @@
+{
+  "question_id": 20,
+  "try": 1,
+  "session_id": "17a78c68-1f83-4f89-af59-e412d701e9ac",
+  "latency_s": 347.659,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_pbakny49",
+              "args": {
+                "prompt": "Ellesmere Port Town Football Club are currently members of what English football league whose current principal sponsor is Carlsberg?"
+              },
+              "name": "key_word"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 40,
+        "prompt_token_count": 2028,
+        "total_token_count": 2068
+      },
+      "invocation_id": "e-7ae18afe-3c00-45a7-86ef-511072798df7",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "d90d0cdc-538c-4904-8cb2-a3e5ec1555fd",
+      "timestamp": 1796289802.272119
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_pbakny49",
+              "name": "key_word",
+              "response": {
+                "result": [
+                  "Ellesmere",
+                  "Port",
+                  "Town",
+                  "Football",
+                  "Club",
+                  "Carlsberg"
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-7ae18afe-3c00-45a7-86ef-511072798df7",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "8d34a4b9-6f6f-455b-8fce-5dfc7e1714a3",
+      "timestamp": 1796289808.547498
+    },
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_b1rgxi7s",
+              "args": {
+                "query": "Ellesmere Port Town Football Club are currently members of what English football league whose current principal sponsor is Carlsberg?",
+                "entities": [
+                  "Ellesmere",
+                  "Port",
+                  "Town",
+                  "Football",
+                  "Club",
+                  "Carlsberg"
+                ],
+                "hops": "2"
+              },
+              "name": "kg_expand"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 71,
+        "prompt_token_count": 841,
+        "total_token_count": 912
+      },
+      "invocation_id": "e-7ae18afe-3c00-45a7-86ef-511072798df7",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "0f981cb7-d4e0-408e-b394-c56fc925da42",
+      "timestamp": 1796289864.0790641
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_b1rgxi7s",
+              "name": "kg_expand",
+              "response": {
+                "query": "Ellesmere Port Town Football Club are currently members of what English football league whose current principal sponsor is Carlsberg?",
+                "requested_entities": [
+                  "Ellesmere",
+                  "Port",
+                  "Town",
+                  "Football",
+                  "Club",
+                  "Carlsberg"
+                ],
+                "seed_entities": [
+                  "Ellesmere",
+                  "PORT",
+                  "Town",
+                  "Football",
+                  "Club",
+                  "Carlsberg",
+                  "Ellesmere Port Town Football",
+                  "Ellesmere Port Town",
+                  "English Football League",
+                  "Ellesmere Port",
+                  "Football Club",
+                  "English Football",
+                  "Football League",
+                  "Are",
+                  "Current",
+                  "Currently",
+                  "English",
+                  "League",
+                  "Members",
+                  "Principal"
+                ],
+                "hops": 2,
+                "top_k": 10,
+                "expanded_entities": [
+                  {
+                    "entity": "English",
+                    "score": 6086.036666669885,
+                    "frequency": 3327
+                  },
+                  {
+                    "entity": "American",
+                    "score": 3657.185000000384,
+                    "frequency": 12888
+                  },
+                  {
+                    "entity": "United States",
+                    "score": 2202.8699999999344,
+                    "frequency": 5335
+                  },
+                  {
+                    "entity": "His",
+                    "score": 2199.9433333332126,
+                    "frequency": 2401
+                  },
+                  {
+                    "entity": "September",
+                    "score": 2050.1249999998245,
+                    "frequency": 3626
+                  },
+                  {
+                    "entity": "May",
+                    "score": 2040.6466666664878,
+                    "frequency": 3517
+                  },
+                  {
+                    "entity": "March",
+                    "score": 2013.9733333331476,
+                    "frequency": 3347
+                  },
+                  {
+                    "entity": "April",
+                    "score": 1972.6083333331655,
+                    "frequency": 3244
+                  },
+                  {
+                    "entity": "October",
+                    "score": 1965.918333333157,
+                    "frequency": 3362
+                  },
+                  {
+                    "entity": "January",
+                    "score": 1920.749999999839,
+                    "frequency": 3303
+                  },
+                  {
+                    "entity": "British",
+                    "score": 1916.9966666664805,
+                    "frequency": 2653
+                  },
+                  {
+                    "entity": "November",
+                    "score": 1913.3283333331751,
+                    "frequency": 3302
+                  },
+                  {
+                    "entity": "June",
+                    "score": 1892.826666666513,
+                    "frequency": 3190
+                  },
+                  {
+                    "entity": "December",
+                    "score": 1892.5049999998266,
+                    "frequency": 3103
+                  },
+                  {
+                    "entity": "July",
+                    "score": 1862.8899999998375,
+                    "frequency": 3095
+                  },
+                  {
+                    "entity": "August",
+                    "score": 1854.6533333331702,
+                    "frequency": 3049
+                  },
+                  {
+                    "entity": "February",
+                    "score": 1729.2649999998532,
+                    "frequency": 2859
+                  },
+                  {
+                    "entity": "After",
+                    "score": 1685.5783333331876,
+                    "frequency": 2056
+                  },
+                  {
+                    "entity": "University",
+                    "score": 1456.22499999992,
+                    "frequency": 2096
+                  },
+                  {
+                    "entity": "England",
+                    "score": 1367.1699999999287,
+                    "frequency": 1569
+                  },
+                  {
+                    "entity": "London",
+                    "score": 1273.081666666635,
+                    "frequency": 1196
+                  },
+                  {
+                    "entity": "French",
+                    "score": 1270.6799999999876,
+                    "frequency": 1603
+                  },
+                  {
+                    "entity": "German",
+                    "score": 1151.6283333333647,
+                    "frequency": 1614
+                  },
+                  {
+                    "entity": "New York",
+                    "score": 1144.1316666666826,
+                    "frequency": 1613
+                  },
+                  {
+                    "entity": "Her",
+                    "score": 1084.238333333386,
+                    "frequency": 865
+                  }
+                ],
+                "candidate_documents": [
+                  {
+                    "source": "validation/02/02418c52d96c41b2423fc4e95ba2326bde0790d5bf7294daf26b79d6580f0b8f.md",
+                    "score": 34439.03720833702,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/03/03858dd2da0565d86894dc04d4a0fea7ad993497a895e94c9e16c3a54baad0e2.md",
+                    "score": 29647.300083337213,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/02/02ff91834226d72193cf93e914f084b128a8e9a40844d170af2963451efae361.md",
+                    "score": 26478.746874999935,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/0a/0a4f6f64772ab8a91e483ea7f1f3ad780dbf79d3f4abf77d1035241d2020e1c0.md",
+                    "score": 26074.169416664816,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/00/00147d513319bb3eeac55e8ea429ff49af94830ee8c5defc41617342356b3ed6.md",
+                    "score": 23888.23300000438,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/03/0323f272567c9cc84eb253ea848ca12b0689b48e14ca1ecc03a155fa63e33f53.md",
+                    "score": 23808.168874999792,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/04/04242be415f52ddd42356712e3946785c20e54512dd5fb553cdcee23d9df2577.md",
+                    "score": 22586.021000004963,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/01/01d225882f3f24137f529241e94556fc4d4d7f9b0ef228446f50a3b1b3bfe008.md",
+                    "score": 22572.761416665675,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/0b/0b6c670ab4030c0f46c2246c8fe4312b18ef1b34cb8e4ac409f661b8704576d0.md",
+                    "score": 22391.789624998244,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/06/06f30796a12b2cc7d31f513675c1965fd0192e789f36dde01752f3bde7153366.md",
+                    "score": 21804.254124998268,
+                    "paragraph_hits": 1
+                  }
+                ],
+                "candidate_paragraphs": [
+                  {
+                    "paragraph_id": "validation/02/02418c52d96c41b2423fc4e95ba2326bde0790d5bf7294daf26b79d6580f0b8f.md#p1",
+                    "score": 34439.03720833702,
+                    "source": "validation/02/02418c52d96c41b2423fc4e95ba2326bde0790d5bf7294daf26b79d6580f0b8f.md",
+                    "title": "Levette J. Davidson",
+                    "preview": "Levette J. Davidson was a nationally acclaimed expert in folklore, especially that of Colorado and the West. He was born in Eureka, Illinois May 16, 1894, one of four children. Because his grand uncle was past-President of Eureka College, a Christian seminary, Davidson was \"reare",
+                    "entities": [
+                      "Additionally",
+                      "American Dialect Society",
+                      "American Folklore Society",
+                      "August",
+                      "Because",
+                      "Before",
+                      "Chancellor",
+                      "Christian",
+                      "Colorado",
+                      "Colorado State Historical Society",
+                      "Davidson",
+                      "Denver",
+                      "Denver Posse",
+                      "England",
+                      "English",
+                      "English Department",
+                      "Eureka",
+                      "Eureka College",
+                      "Forty",
+                      "Harvard University",
+                      "His",
+                      "Illinois",
+                      "Illinois May",
+                      "Intelligence",
+                      "Levette",
+                      "Levette Davidson",
+                      "March",
+                      "Mary",
+                      "May",
+                      "Michigan",
+                      "Modern Languages Association",
+                      "Once",
+                      "Phi Beta Kappa",
+                      "President",
+                      "Rocky Mountain Tales",
+                      "Shakespeare",
+                      "Shakespeare Quarterly",
+                      "Sixth Division",
+                      "Tenth Infantry",
+                      "There",
+                      "University",
+                      "University Lecturer",
+                      "University Senate",
+                      "West",
+                      "Western",
+                      "Western American",
+                      "Westerners",
+                      "World War"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/03/03858dd2da0565d86894dc04d4a0fea7ad993497a895e94c9e16c3a54baad0e2.md#p1",
+                    "score": 29647.300083337213,
+                    "source": "validation/03/03858dd2da0565d86894dc04d4a0fea7ad993497a895e94c9e16c3a54baad0e2.md",
+                    "title": "Kevin Ayers",
+                    "preview": "Kevin Ayers (16 August 1944 – 18 February 2013) was an English singer-songwriter who was a major influential force in the English psychedelic movement. Ayers was a founding member of the pioneering psychedelic band Soft Machine in the mid-1960s, and was closely associated with th",
+                    "entities": [
+                      "After",
+                      "Andy Summers",
+                      "August",
+                      "Ayers",
+                      "Brian Eno",
+                      "Bridget St John",
+                      "British",
+                      "Canterbury",
+                      "Elton John",
+                      "English",
+                      "Everything",
+                      "February",
+                      "France",
+                      "His",
+                      "John Cale",
+                      "Kevin Ayers",
+                      "London",
+                      "Majorca",
+                      "Mike Oldfield",
+                      "New York City",
+                      "Nick Kent",
+                      "Nico",
+                      "Ollie Halsall",
+                      "Robert Wyatt",
+                      "Soft Machine",
+                      "Syd Barrett",
+                      "Tucson",
+                      "Unfairground",
+                      "United Kingdom"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/02/02ff91834226d72193cf93e914f084b128a8e9a40844d170af2963451efae361.md#p1",
+                    "score": 26478.746874999935,
+                    "source": "validation/02/02ff91834226d72193cf93e914f084b128a8e9a40844d170af2963451efae361.md",
+                    "title": "R. Nicholas Burns",
+                    "preview": "R. Nicholas Burns (born January 28, 1956) is a university professor, columnist, lecturer and former American diplomat. He is currently Professor of the Practice of Diplomacy and International Politics at Harvard's John F. Kennedy School of Government and a member of the Board of ",
+                    "entities": [
+                      "American",
+                      "American Ditchley Foundation",
+                      "American Media Abroad",
+                      "Appeal",
+                      "Appointed",
+                      "April",
+                      "As Under Secretary",
+                      "Aspen Strategy Group",
+                      "Atlantic Council",
+                      "Belfer Center",
+                      "Board",
+                      "Boston Globe",
+                      "Burns",
+                      "Bush",
+                      "Center",
+                      "Chatham House",
+                      "Cohen Group",
+                      "Congress",
+                      "Conscience Foundation",
+                      "Council",
+                      "Department",
+                      "Diplomacy",
+                      "Diplomacy Project",
+                      "Director",
+                      "Directors",
+                      "During",
+                      "Entegris",
+                      "Faculty Chair",
+                      "Foreign Relations",
+                      "Foreign Service",
+                      "Future",
+                      "Gennadius Library",
+                      "Government",
+                      "Harvard",
+                      "Harvard Kennedy School",
+                      "In July",
+                      "Inc",
+                      "India",
+                      "International Affairs",
+                      "International Politics",
+                      "January",
+                      "John",
+                      "Kennedy School",
+                      "March",
+                      "Middle East",
+                      "Nicholas Burns",
+                      "Panel",
+                      "Political Affairs",
+                      "Practice",
+                      "Presidency",
+                      "President George",
+                      "Professor",
+                      "Richard Lounsberry Foundation",
+                      "Rockefeller Brothers Fund",
+                      "Royal Institute",
+                      "Science",
+                      "Secretary",
+                      "Senate",
+                      "Senior Advisors",
+                      "Senior Counselor",
+                      "South Asia",
+                      "Special Olympics",
+                      "State",
+                      "State Condoleezza Rice",
+                      "State Department",
+                      "Study",
+                      "United States Department",
+                      "United States Under Secretary",
+                      "Vice Chairman",
+                      "Visiting Scholar",
+                      "Washington",
+                      "Woodrow Wilson Center"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/0a/0a4f6f64772ab8a91e483ea7f1f3ad780dbf79d3f4abf77d1035241d2020e1c0.md#p1",
+                    "score": 26074.169416664816,
+                    "source": "validation/0a/0a4f6f64772ab8a91e483ea7f1f3ad780dbf79d3f4abf77d1035241d2020e1c0.md",
+                    "title": "List of Neighbours characters (2007)",
+                    "preview": "\"Neighbours\" is an Australian television soap opera that was first broadcast on 18 March 1985. The following is a list of characters that first appeared on the show in 2007, by order of first appearance. All characters were introduced by the show's executive producer Ric Pellizze",
+                    "entities": [
+                      "Adam Rhodes",
+                      "All",
+                      "August",
+                      "Australian",
+                      "Both Angus Henderson",
+                      "Brad Jordan",
+                      "Bridget Parker",
+                      "Charlotte Stone",
+                      "Con",
+                      "Declan Napier",
+                      "Holly Hoyland",
+                      "January",
+                      "Jessica Wallace",
+                      "Josh Taylor",
+                      "July",
+                      "June",
+                      "Justin Hunter",
+                      "Kirsten Gannon",
+                      "March",
+                      "Marco Silvani",
+                      "Mary Casey",
+                      "Mia Silvani",
+                      "Mickey Gannon",
+                      "Miranda Parker",
+                      "Neighbours",
+                      "November",
+                      "October",
+                      "Oliver",
+                      "Oliver Barnes",
+                      "Peggy Newton",
+                      "Prue Brown",
+                      "Rebecca",
+                      "Ric Pellizzeri",
+                      "Richard Aaronow",
+                      "Riley Parker",
+                      "Ringo Brown",
+                      "September",
+                      "Steve Parker",
+                      "Taylah Jordan",
+                      "Terrence Chesterton"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/00/00147d513319bb3eeac55e8ea429ff49af94830ee8c5defc41617342356b3ed6.md#p1",
+                    "score": 23888.23300000438,
+                    "source": "validation/00/00147d513319bb3eeac55e8ea429ff49af94830ee8c5defc41617342356b3ed6.md",
+                    "title": "Nick D'Aloisio",
+                    "preview": "Nick D'Aloisio (born November 1, 1995) is an English computer programmer, philosopher and internet entrepreneur. He is best known as the inventor of Summly, which is an automatic summarization algorithm, developed with SRI International. D'Aloisio has been recognised as the young",
+                    "entities": [
+                      "Airbnb",
+                      "Aloisio",
+                      "Antwerp",
+                      "Apple Design Award",
+                      "Blackwell",
+                      "Centre",
+                      "CES",
+                      "Computer Science",
+                      "During",
+                      "English",
+                      "Entrepreneur",
+                      "Francis",
+                      "Genius",
+                      "Hertford College",
+                      "Imagery",
+                      "In April",
+                      "Innovator",
+                      "March",
+                      "New York City",
+                      "Nick",
+                      "November",
+                      "Overflow",
+                      "Oxford University",
+                      "Philosophical Psychology",
+                      "Philosophy",
+                      "Psychology",
+                      "Publication",
+                      "Ratio",
+                      "Residence",
+                      "Review",
+                      "Routledge",
+                      "Secrets",
+                      "Springer",
+                      "SRI International",
+                      "Summly",
+                      "Taylor",
+                      "Time",
+                      "TIME Magazine",
+                      "University",
+                      "Until October",
+                      "Wall Street Journal",
+                      "We Report",
+                      "We See More Than",
+                      "Wiley",
+                      "WWDC",
+                      "Yahoo",
+                      "Yahoo News Digest",
+                      "Year"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/03/0323f272567c9cc84eb253ea848ca12b0689b48e14ca1ecc03a155fa63e33f53.md#p1",
+                    "score": 23808.168874999792,
+                    "source": "validation/03/0323f272567c9cc84eb253ea848ca12b0689b48e14ca1ecc03a155fa63e33f53.md",
+                    "title": "Theodore Wores",
+                    "preview": "Theodore Wores (August 1, 1859–September 11, 1939) was an American painter born in San Francisco, son of Joseph Wores and Gertrude Liebke. His father worked as a hat manufacturer in San Francisco. Wores began his art training at age twelve in the studio of Joseph Harrington, who ",
+                    "entities": [
+                      "After",
+                      "American",
+                      "August",
+                      "Carolyn Bauer",
+                      "Design",
+                      "Frank Duveneck",
+                      "Gertrude Liebke",
+                      "Hawaii",
+                      "His",
+                      "James Abbott",
+                      "Japan",
+                      "Japanese",
+                      "Joseph Harrington",
+                      "Joseph Wores",
+                      "London",
+                      "Munich",
+                      "New York City",
+                      "Oscar Wilde",
+                      "Royal Academy",
+                      "Samoa",
+                      "San Francisco",
+                      "San Francisco School",
+                      "San Francisco Sept",
+                      "September",
+                      "Theodore Wores",
+                      "Virgil Macey Williams",
+                      "Whistler",
+                      "William Merritt Chase",
+                      "Wores"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/04/04242be415f52ddd42356712e3946785c20e54512dd5fb553cdcee23d9df2577.md#p1",
+                    "score": 22586.021000004963,
+                    "source": "validation/04/04242be415f52ddd42356712e3946785c20e54512dd5fb553cdcee23d9df2577.md",
+                    "title": "Days of Wonder",
+                    "preview": "Days of Wonder is a board game publisher owned by Asmodee Group since 2014. Founded in 2002, Days of Wonder distributes its games to 25 countries. It specialises in German-style board games and have branched out to include some online games. Days of Wonder has published games in ",
+                    "entities": [
+                      "Asmodee Group",
+                      "Creative Director",
+                      "Cyrille Daujean",
+                      "Czech",
+                      "Danish",
+                      "Days",
+                      "Dutch",
+                      "English",
+                      "Eric Hautemont",
+                      "Finnish",
+                      "Founded",
+                      "French",
+                      "German",
+                      "Greek",
+                      "Hungarian",
+                      "Italian",
+                      "Japanese",
+                      "Korean",
+                      "Mark Kaufman",
+                      "Norwegian",
+                      "Pierre Gaubil",
+                      "Polish",
+                      "Portuguese",
+                      "Russian",
+                      "Spanish",
+                      "Swedish",
+                      "Under",
+                      "Wonder",
+                      "Yann Corno"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/01/01d225882f3f24137f529241e94556fc4d4d7f9b0ef228446f50a3b1b3bfe008.md#p1",
+                    "score": 22572.761416665675,
+                    "source": "validation/01/01d225882f3f24137f529241e94556fc4d4d7f9b0ef228446f50a3b1b3bfe008.md",
+                    "title": "Sati Shankar Singh",
+                    "preview": "Dr Sati Shankar Singh is currently Director, ICAR-Agricultural Technology Application Research Institute, Kolkata. He was born in 1959 in Gonda U.P. He is B.Sc. (Ag) from CSAUAT Kanpur U.P. and M.Sc. (Ag) & Ph.D. (Agronomy) from NDUAT Faizabad U.P. Dr. Singh was Junior Scientist-",
+                    "entities": [
+                      "Agricultural Extension",
+                      "Agricultural Technology Application Research",
+                      "Agronomy",
+                      "April",
+                      "Assistant Professor",
+                      "Australia",
+                      "Award",
+                      "Bangladesh",
+                      "Bihar",
+                      "BMGF",
+                      "Book Chapters",
+                      "CIMMYT",
+                      "CIMMYT Mexico",
+                      "Cornel University",
+                      "Crop Improvement",
+                      "Crop Management",
+                      "Crop Production",
+                      "Crop Research",
+                      "CSAUAT Kanpur",
+                      "December",
+                      "DFID",
+                      "Director",
+                      "Division",
+                      "Dr Sati Shankar Singh",
+                      "East Angelia",
+                      "Eastern India",
+                      "European Union",
+                      "Excellent Team Research Award",
+                      "Extension Folders",
+                      "FAI Award",
+                      "Farming System Research Extension",
+                      "Fellow",
+                      "Ford Foundation",
+                      "Gonda",
+                      "Govt",
+                      "Head",
+                      "His",
+                      "Home Affairs",
+                      "ICAR",
+                      "ICAR RCER",
+                      "ICAR Rothamsted",
+                      "IFAD",
+                      "IFS",
+                      "IIPR",
+                      "Improvement",
+                      "India",
+                      "Indian Society",
+                      "Institute",
+                      "Integrated Farming Systems",
+                      "IRRI",
+                      "IRRI Philippines",
+                      "IVLP",
+                      "January",
+                      "Junior Scientist",
+                      "Kanpur",
+                      "Kolkata",
+                      "Koraput",
+                      "Lab",
+                      "Land",
+                      "Livelihood Development",
+                      "Master Trainer",
+                      "Mexico",
+                      "Ministry",
+                      "NAIP III",
+                      "Natural Resource Management",
+                      "NDUAT Faizabad",
+                      "Nepal",
+                      "Odisha",
+                      "Of India",
+                      "Operational Research Project",
+                      "Papers",
+                      "Patna",
+                      "Philippines",
+                      "Popular Articles",
+                      "Proceedings",
+                      "Pusa",
+                      "Rajeev Gandhi Gyan Vigyan",
+                      "Rajendra Agriculture University",
+                      "Reading",
+                      "Research Papers",
+                      "RWC",
+                      "Senior Research Fellowship",
+                      "Singh",
+                      "TAR",
+                      "Technical Bulletins",
+                      "Thailand",
+                      "Training",
+                      "University",
+                      "USA",
+                      "USAID",
+                      "Visit",
+                      "West Bengal"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/0b/0b6c670ab4030c0f46c2246c8fe4312b18ef1b34cb8e4ac409f661b8704576d0.md#p1",
+                    "score": 22391.789624998244,
+                    "source": "validation/0b/0b6c670ab4030c0f46c2246c8fe4312b18ef1b34cb8e4ac409f661b8704576d0.md",
+                    "title": "9th Virginia Regiment",
+                    "preview": "The 9th Virginia Regiment was authorized in the Virginia State Troops on January 11, 1776. It was subsequently organized between February 5 and March 16, 1776, and comprised seven companies of troops from easternmost Virginia. The unit was adopted into the Continental Army on May",
+                    "entities": [
+                      "After",
+                      "At Germantown",
+                      "Battle",
+                      "Brandywine",
+                      "British",
+                      "British Army",
+                      "British Light Infantry Battalion",
+                      "Charles Grey",
+                      "Charleston",
+                      "Colonel George Mathews",
+                      "Continental Army",
+                      "Earl Grey",
+                      "February",
+                      "Four",
+                      "General Nathanael Greene",
+                      "Germantown",
+                      "Hill",
+                      "January",
+                      "Kelly",
+                      "March",
+                      "Mathews",
+                      "May",
+                      "November",
+                      "Siege",
+                      "Surprised",
+                      "Virginia",
+                      "Virginia Regiment",
+                      "Virginia State Troops",
+                      "Virginians"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/06/06f30796a12b2cc7d31f513675c1965fd0192e789f36dde01752f3bde7153366.md#p1",
+                    "score": 21804.254124998268,
+                    "source": "validation/06/06f30796a12b2cc7d31f513675c1965fd0192e789f36dde01752f3bde7153366.md",
+                    "title": "Erich Zoddel",
+                    "preview": "Erich Zoddel (August 9, 1913 – November 30, 1945) was a prisoner functionary at the Bergen-Belsen concentration camp. In 1941, Zoddel was sentenced to a year in prison for theft before being transferred to Sachsenhausen concentration camp in 1942. He worked as a forced laborer in",
+                    "entities": [
+                      "April",
+                      "August",
+                      "Belsen",
+                      "Bergen",
+                      "British",
+                      "Buchenwald",
+                      "By January",
+                      "Celle",
+                      "Dora",
+                      "Erich Zoddel",
+                      "Heinkel",
+                      "His",
+                      "In November",
+                      "March",
+                      "Mittelbau",
+                      "November",
+                      "October",
+                      "Oranienburg",
+                      "Sachsenhausen",
+                      "Two",
+                      "Zoddel"
+                    ]
+                  }
+                ],
+                "total_candidates": 10
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-7ae18afe-3c00-45a7-86ef-511072798df7",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "4ebc95f1-d348-4dbe-a18b-eb329346d27a",
+      "timestamp": 1796289868.1017962
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The question cannot be answered from the retrieved evidence.\n\nThe question cannot be answered from the passages."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 1029,
+        "prompt_token_count": 2050,
+        "total_token_count": 3079
+      },
+      "invocation_id": "e-7ae18afe-3c00-45a7-86ef-511072798df7",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "b1520657-fbbc-4d2d-8d9b-a03b67d4a0d1",
+      "timestamp": 1796290067.765625
+    }
+  ]
+}

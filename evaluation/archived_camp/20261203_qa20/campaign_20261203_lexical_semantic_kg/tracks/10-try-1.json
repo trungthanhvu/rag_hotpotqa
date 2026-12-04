@@ -1,0 +1,39 @@
+{
+  "question_id": 10,
+  "try": 1,
+  "session_id": "04869bcc-13e1-4403-8b61-4494983627c1",
+  "latency_s": 83.164,
+  "status": "completed",
+  "events": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The question cannot be answered from the retrieved evidence.\n\nThe question cannot be answered from the passages."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 34,
+        "prompt_token_count": 2022,
+        "total_token_count": 2056
+      },
+      "invocation_id": "e-66abed92-5d37-46d9-9892-7bf00126c460",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "98485b99-9ddf-4768-926d-040cc076cf12",
+      "timestamp": 1796289188.115499
+    }
+  ]
+}

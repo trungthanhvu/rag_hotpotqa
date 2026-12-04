@@ -13,13 +13,12 @@ SearchMode = Literal["lexical", "semantic", "lexical_semantic"]
 LEXICAL_TOOLS = {
     "key_word",
     "ranked_keyword_search",
-    "read_catalog",
     "read_document",
     "rephrase_prompt",
     "similar_word",
     "cross_encoder_rerank",
 }
-SEMANTIC_TOOLS = {"semantic_search", "read_catalog", "cross_encoder_rerank"}
+SEMANTIC_TOOLS = {"semantic_search", "cross_encoder_rerank"}
 
 # A mode's prompt and tool list must always describe the same capabilities.
 TOOLS_BY_MODE = {
@@ -27,7 +26,6 @@ TOOLS_BY_MODE = {
     "semantic": SEMANTIC_TOOLS,
     "lexical_semantic": LEXICAL_TOOLS | SEMANTIC_TOOLS,
 }
-
 
 @dataclass(frozen=True)
 class AgentConfig:
@@ -74,7 +72,7 @@ def load_config(config_path: str | Path | None = None) -> AgentConfig:
         raise ValueError(f"Invalid tools in {path}: expected a list of unique tool names")
     # Step 3: Keep each mode's prompt and registered tools in agreement.
     selected = set(tool_names)
-    expected_tools = TOOLS_BY_MODE[mode]
+    expected_tools = set(TOOLS_BY_MODE[mode])
     if selected != expected_tools:
         raise ValueError(f"Invalid tools in {path}: {mode} mode requires {sorted(expected_tools)}")
 

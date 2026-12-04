@@ -1,0 +1,749 @@
+{
+  "question_id": 13,
+  "try": 1,
+  "session_id": "f829316d-524b-48a9-b4d2-40a2169cab2d",
+  "latency_s": 1162.119,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_w2b5v0i8",
+              "args": {
+                "prompt": "Was Artie Ziff a good prom date for Marge?"
+              },
+              "name": "key_word"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 29,
+        "prompt_token_count": 1445,
+        "total_token_count": 1474
+      },
+      "invocation_id": "e-263b444d-983b-4b87-ad9d-cc4ef5471d52",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "d1c8396d-2aee-489a-88a3-45ca6c053747",
+      "timestamp": 1796116963.8285608
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_w2b5v0i8",
+              "name": "key_word",
+              "response": {
+                "result": [
+                  "Artie",
+                  "Ziff",
+                  "Marge",
+                  "prom",
+                  "date"
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-263b444d-983b-4b87-ad9d-cc4ef5471d52",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "b031e169-b7b5-4cdf-87c4-ac33cd778d27",
+      "timestamp": 1796116965.132611
+    },
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_m0e4otae",
+              "args": {
+                "query": "Artie Ziff Marge prom date",
+                "keywords": "['Artie', 'Ziff', 'Marge', 'prom', 'date']"
+              },
+              "name": "read_catalog"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 47,
+        "prompt_token_count": 659,
+        "total_token_count": 706
+      },
+      "invocation_id": "e-263b444d-983b-4b87-ad9d-cc4ef5471d52",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "73ba5c71-c52e-433d-a5d3-2821e840e4e9",
+      "timestamp": 1796117004.086775
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_m0e4otae",
+              "name": "read_catalog",
+              "response": {
+                "mode": "query",
+                "file_path": null,
+                "query": "Artie Ziff Marge prom date",
+                "part_count_scanned": 3,
+                "result_count": 0,
+                "results": []
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-263b444d-983b-4b87-ad9d-cc4ef5471d52",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "9ba1abd7-ec52-4e59-b8a0-f1138b23ea2d",
+      "timestamp": 1796117004.9684842
+    },
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_n0qg3wnt",
+              "args": {
+                "keywords": "['Artie', 'Ziff', 'Marge', 'prom', 'date']"
+              },
+              "name": "ranked_keyword_search"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 36,
+        "prompt_token_count": 759,
+        "total_token_count": 795
+      },
+      "invocation_id": "e-263b444d-983b-4b87-ad9d-cc4ef5471d52",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "930ab9ce-0fbf-4b6e-8704-47d9beddb3db",
+      "timestamp": 1796117110.9714189
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_n0qg3wnt",
+              "name": "ranked_keyword_search",
+              "response": {
+                "matches": {
+                  "Artie": [
+                    {
+                      "path": "validation/d7/d72d6862193f98644a7dcf8bfb559d0831bba58cf98c57e26d8e35aa5bb6f31b.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "The Way We Was",
+                      "snippets": [
+                        "\"The Way We Was\" is the twelfth episode of \"The Simpsons\"<nowiki>'</nowiki> second season. It originally aired on the Fox network in the United States on January 31, 1991. In the episode, Marge tells the story of how she and Homer first met and fell in love. Flashing back to 1974, we see how Homer falls in love with Marge in high school and tries to get close to her by enlisting her as his French tutor. After several hours of verb conjugation, Marge falls for Homer too, only to become enraged when he admits that he is not a French student. Marge rejects Homer's invitation to the prom and goes with Artie Ziff. Artie turns out to be a terrible date and Marge realizes that it is Homer she really wants."
+                      ]
+                    },
+                    {
+                      "path": "validation/e3/e37f35f388eef8386930b74c7c24938f99c1bf8d397d8568ccbd048d47034e6d.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Half-Decent Proposal",
+                      "snippets": [
+                        "\"Half-Decent Proposal\" is the tenth episode of \"The Simpsons\"<nowiki>'</nowiki> thirteenth season. It first aired on the Fox network in the United States on February 10, 2002. In the episode, to earn money for her husband Homer's snoring problem, Marge agrees to stay with her old prom date, Artie Ziff, for one weekend (on the grounds that he try not to grope her like he did in \"The Way We Was\"), but when Homer thinks Marge broke her promise, he runs away with Lenny to work on an oil rig."
+                      ]
+                    },
+                    {
+                      "path": "validation/03/038ead4f918ab3d9694b8446156f8d5a5b72c9885fb40d23af264313e2e85bae.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Time Sharing (novel)",
+                      "snippets": [
+                        "Time Sharing is a 1986 novel by Richard Krawiec, published by Viking Press. Taking place in Philadelphia, its main characters are Artie, a purse-snatcher, and Jolene, a single mother. Artie hopes that by pretending to befriend Jolene he can profit from her. Jolene tries to see good in Artie and hopes he can act as a father for her son, Dandy. In time, Artie genuinely cares for Jolene. The novel ends moments after Artie accidentally shoots a cashier in a holdup. As he waits to be apprehended, Artie feels no remorse for shooting the cashier, but he grieves over the impending loss of his relationship with Jolene."
+                      ]
+                    },
+                    {
+                      "path": "validation/50/500a987531d9eb053a286a9234567f52aa5f0ec2b94f097e3c68b76e7aa24807.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Born This Way (Glee)",
+                      "snippets": [
+                        "\"Born This Way\" is the eighteenth episode of the second season of the American television series \"Glee\", and the fortieth episode overall. It originally aired on Fox in the United States on April 26, 2011. The episode was written by Brad Falchuk and directed by Alfonso Gomez-Rejon, and is a tribute to Lady Gaga, the second such tribute to the artist in the show's history; the first one was \"Theatricality\". Most of the major plots of the episode center on the topic of homosexuality, as Kurt (Chris Colfer) lays the groundwork for his longtime bully Dave Karofsky (Max Adler) to come to terms with his sexuality, and Santana (Naya Rivera) plots to run for school prom queen in the hopes of winning her love interest Brittany (Heather Morris) from Artie (Kevin McHale)."
+                      ]
+                    },
+                    {
+                      "path": "validation/c7/c7ddaaab2e2c9bdebaf093d1bda9e325ed3a40c62a23ddc970756fbdbcf60827.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "The Artie Lange Show",
+                      "snippets": [
+                        "The Artie Lange Show was an American sports entertainment radio show hosted by comedian Artie Lange, airing from October 2011 to April 2014 on the Audience Network, DirecTV, SiriusXM Satellite Radio and several terrestrial radio stations by Premiere Radio Networks. It originally launched as \"The Nick & Artie Show\" with Lange co-hosting with comedian Nick DiPaolo until DiPaolo's departure in January 2013. The three-hour show aired live from New York City from Monday to Friday at 10:00 p.m EST. From September 7, 2012, the show aired live on the Audience Network on Fridays at 10:00 p.m. EST from Tuesday to Friday."
+                      ]
+                    },
+                    {
+                      "path": "validation/e8/e8c7db697dcd3114d4dd89cfa41a3347921144be7f32ddd5bd290cb6e9343941.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Rated X (film)",
+                      "snippets": [
+                        "Rated X is a 2000 American television film starring brothers Charlie Sheen and Emilio Estevez, with the latter also directing. Based on the nonfiction book \"X-Rated\" by David McCumber, the film chronicles the story of the Mitchell brothers, Jim and Artie Mitchell, who were pioneers in the pornography and strip club businesses in San Francisco in the 1970s and 1980s. The film focuses on the making of their most profitable film, \"Behind the Green Door\". It also portrays Artie's descent into drug addiction and increasingly erratic behavior, culminating in his murder at Jim's hands."
+                      ]
+                    },
+                    {
+                      "path": "validation/d0/d0bdd18a0921fdb5e516e1e82578892ed02dcc4bdee5c3465b49189c42d2d6c6.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Toby Huss",
+                      "snippets": [
+                        "Toby Huss (born December 9, 1966) is an American actor known for portraying Artie in the Nickelodeon series \"The Adventures of Pete & Pete\" (1993–1996). He is also known for his voice-over work on the long-running animated series \"King of the Hill\" (1997–2010) and his role as Felix \"Stumpy\" Dreifuss on HBO's \"Carnivàle\" (2003–2005). He currently plays John Bosworth on the AMC original period drama \"Halt and Catch Fire\"."
+                      ]
+                    },
+                    {
+                      "path": "validation/d4/d4b11478f1e32f2637a3822e97f44cae71cd9815404e04170e105188b153a0a5.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Identity Films",
+                      "snippets": [
+                        "Identity Films is a production company formed by Anthony Mastromauro in 2006. The company has most recently produced the upcoming independent coming-of-age drama \"As Cool As I Am\", directed by Max Mayer, starring James Marsden, Claire Danes and Sarah Bolger, as well as \"Moonlight Serenade\" directed by Giancarlo Tallarico and starring Amy Adams, Alec Newman, and Harriet Sansom Harris, as well as Artie Lange's \"Beer League\" directed by Frank Sebastiano, co-starring Lange and Ralph Macchio."
+                      ]
+                    },
+                    {
+                      "path": "validation/75/756caca1caffedcf00c0f69af1c709d73f006aad7837fbbf51a89c6de689af77.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Dirty Work (1998 film)",
+                      "snippets": [
+                        "Dirty Work is a 1998 American comedy buddy film starring Norm Macdonald, Artie Lange, Jack Warden, and Traylor Howard and directed by Bob Saget. In the film, long-time friends Mitch (Macdonald) and Sam (Lange) start a revenge-for-hire business, and work to fund heart surgery for Sam's father Pops (Warden). When they take on work for an unscrupulous businessman (Christopher McDonald), in order to be paid, they create a revenge scheme of their own. Adam Sandler makes a cameo appearance as Satan."
+                      ]
+                    },
+                    {
+                      "path": "validation/a3/a33cdfc4de045ebca5742771398b7e6436b35cc987a13ea85e8b8333708a6ddb.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "A Very Glee Christmas",
+                      "snippets": [
+                        "\"A Very Glee Christmas\" is the tenth episode of the second season of the American musical television series \"Glee\", and the thirty-second episode overall. It was written by series co-creator Ian Brennan, directed by Alfonso Gomez-Rejon, and premiered on Fox on December 7, 2010. It served as the mid-season finale of season two—nearly two months elapsed before the next episode was aired—and featured Artie (Kevin McHale) trying to keep his girlfriend Brittany's (Heather Morris) belief in Santa Claus intact, and Sue (Jane Lynch) rigging the faculty Secret Santa gift exchange so she gets all the gifts, though she later becomes a Grinch when the gifts are repossessed."
+                      ]
+                    }
+                  ],
+                  "Ziff": [
+                    {
+                      "path": "validation/d7/d72d6862193f98644a7dcf8bfb559d0831bba58cf98c57e26d8e35aa5bb6f31b.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "The Way We Was",
+                      "snippets": [
+                        "\"The Way We Was\" is the twelfth episode of \"The Simpsons\"<nowiki>'</nowiki> second season. It originally aired on the Fox network in the United States on January 31, 1991. In the episode, Marge tells the story of how she and Homer first met and fell in love. Flashing back to 1974, we see how Homer falls in love with Marge in high school and tries to get close to her by enlisting her as his French tutor. After several hours of verb conjugation, Marge falls for Homer too, only to become enraged when he admits that he is not a French student. Marge rejects Homer's invitation to the prom and goes with Artie Ziff. Artie turns out to be a terrible date and Marge realizes that it is Homer she really wants."
+                      ]
+                    },
+                    {
+                      "path": "validation/e3/e37f35f388eef8386930b74c7c24938f99c1bf8d397d8568ccbd048d47034e6d.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Half-Decent Proposal",
+                      "snippets": [
+                        "\"Half-Decent Proposal\" is the tenth episode of \"The Simpsons\"<nowiki>'</nowiki> thirteenth season. It first aired on the Fox network in the United States on February 10, 2002. In the episode, to earn money for her husband Homer's snoring problem, Marge agrees to stay with her old prom date, Artie Ziff, for one weekend (on the grounds that he try not to grope her like he did in \"The Way We Was\"), but when Homer thinks Marge broke her promise, he runs away with Lenny to work on an oil rig."
+                      ]
+                    },
+                    {
+                      "path": "validation/33/3321d1b27bd90727ef87fd3883b4cda8364cb58fe47aa081250d736da226e5c3.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Fantastic (magazine)",
+                      "snippets": [
+                        "Fantastic was an American digest size fantasy and science fiction magazine, published from 1952 to 1980. It was founded by Ziff Davis as a fantasy companion to \"Amazing Stories\". Early sales were good, and Ziff Davis quickly decided to switch \"Amazing\" from pulp format to digest, and to cease publication of their other science fiction pulp, \"Fantastic Adventures\". Within a few years sales fell, and Howard Browne, the editor, was forced to switch the focus to science fiction rather than fantasy. Browne lost interest in the magazine as a result and the magazine generally ran poor quality fiction in the mid-1950s, under Browne and his successor, Paul W. Fairman."
+                      ]
+                    },
+                    {
+                      "path": "validation/21/21d92198b27f424f1cc19f145bbe7c1aa592b94bd41302d00f21e025a7f51cc3.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Lorraine Ziff",
+                      "snippets": [
+                        "Lorraine Ziff (born in Bronx, New York) is an American actress She received a Bachelor of Arts double degree in theater and communications from Marymount College, Tarrytown and her master's degree in social work from Fordham. As an actress she stars alongside Robert Picardo and Gary Busey in \"Mansion of Blood\", which, originally planned for 2012, is now scheduled for a 2014 release. She also appears in \"Treachery\" with Michael Biehn and co-stars in the forthcoming supernatural Western \"Six Gun Savior\" with Eric Roberts."
+                      ]
+                    },
+                    {
+                      "path": "validation/2e/2e67501cb1b4a0cb564ecebaeed2e0cedc4e5088f34003b00221c408d4450246.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Center for Jewish History",
+                      "snippets": [
+                        "The Center for Jewish History is a partnership of five Jewish history, scholarship, and art organizations in New York City: American Jewish Historical Society, American Sephardi Federation, Leo Baeck Institute New York, Yeshiva University Museum, and YIVO Institute for Jewish Research. Together, housed in one location, the partners have separate governing bodies and finances, but collocate resources. The partners' collections make up the biggest repository of Jewish history in the United States. The Center for Jewish History serves as a centralized place of scholarly research, events, exhibitions, and performances. Located within the Center are the Lillian Goldman Reading Room, Ackman & Ziff Family Genealogy Institute and a Collection Management & Conservation Wing. The Center for Jewish History is also an affiliate of the Smithsonian Institution."
+                      ]
+                    },
+                    {
+                      "path": "validation/13/133819bc6c12259fadb1dea22151b7835e0fdcaca538586a83d6afd6c433593a.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Jiminy Peak (ski area)",
+                      "snippets": [
+                        "Jiminy Peak is a mid-sized ski resort in Hancock, Massachusetts in the Taconic Mountains. The peak of Jiminy Peak, which includes the Hendricks Summit Lodge, is located in Lanesborough, Massachusetts. The mountain is owned by Och-Ziff Capital Management but the operating company is owned and managed by Brian Fairbank, the longtime former owner of the Resort. During the winter Jiminy Peak offers activities for the whole family, including skiing, snowboarding, outdoor pools, and various restaurants. There are 45 trails and nine lifts, including a six-person, high speed chairlift. In the summer additional activities are offered at Mountain Adventure Park, such as an alpine super slide, mountain coaster, hiking, and mountain biking. The Aerial Adventure Park is a challenge course up in the trees. Five levels provide both physical and mental challenges for all levels. Courses range from 15–50 feet in the air. Jiminy Peak has installed the second mountain coaster in the country, and first on the East Coast. And is the first Alpine Super Slide in the nation (June, 1977)"
+                      ]
+                    }
+                  ],
+                  "Marge": [
+                    {
+                      "path": "validation/d7/d72d6862193f98644a7dcf8bfb559d0831bba58cf98c57e26d8e35aa5bb6f31b.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "The Way We Was",
+                      "snippets": [
+                        "\"The Way We Was\" is the twelfth episode of \"The Simpsons\"<nowiki>'</nowiki> second season. It originally aired on the Fox network in the United States on January 31, 1991. In the episode, Marge tells the story of how she and Homer first met and fell in love. Flashing back to 1974, we see how Homer falls in love with Marge in high school and tries to get close to her by enlisting her as his French tutor. After several hours of verb conjugation, Marge falls for Homer too, only to become enraged when he admits that he is not a French student. Marge rejects Homer's invitation to the prom and goes with Artie Ziff. Artie turns out to be a terrible date and Marge realizes that it is Homer she really wants."
+                      ]
+                    },
+                    {
+                      "path": "validation/e3/e37f35f388eef8386930b74c7c24938f99c1bf8d397d8568ccbd048d47034e6d.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Half-Decent Proposal",
+                      "snippets": [
+                        "\"Half-Decent Proposal\" is the tenth episode of \"The Simpsons\"<nowiki>'</nowiki> thirteenth season. It first aired on the Fox network in the United States on February 10, 2002. In the episode, to earn money for her husband Homer's snoring problem, Marge agrees to stay with her old prom date, Artie Ziff, for one weekend (on the grounds that he try not to grope her like he did in \"The Way We Was\"), but when Homer thinks Marge broke her promise, he runs away with Lenny to work on an oil rig."
+                      ]
+                    },
+                    {
+                      "path": "validation/9b/9b165a940cee46ab6bcb760c83466bac143c43d190d8a1908b518b245fb96a25.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Marge in Chains",
+                      "snippets": [
+                        "\"Marge in Chains\" is the 21st episode of \"The Simpsons\"<nowiki>'</nowiki> fourth season. It originally aired on the Fox network in the United States on May 6, 1993. In the episode, Marge is arrested for shoplifting after forgetting to pay for an item at the Kwik-E-Mart. The family hires attorney Lionel Hutz to defend her at trial, but she is found guilty and sentenced to 30 days imprisonment. Homer, and the rest of the family have trouble coping without Marge. The townspeople start a riot when an annual bake sale missing Marge fails to raise enough money for a statue of Abraham Lincoln and they have to settle for a statue of Jimmy Carter. Mayor Quimby has Marge released from jail in order to save his career and quell the riot."
+                      ]
+                    },
+                    {
+                      "path": "validation/62/628252b8d329e174bb1cb64355fd911d52df3bd55a838d91973d84c97a2389c6.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Vida (novel)",
+                      "snippets": [
+                        "Vida is a 1980 novel by Marge Piercy."
+                      ]
+                    },
+                    {
+                      "path": "validation/4d/4d032ffb9baea68790d24ea2f7016d0f58d37925ec40cee3a99e2370875c28eb.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Postcards from the Wedge",
+                      "snippets": [
+                        "\"Postcards from the Wedge\" is the fourteenth episode of \"The Simpsons\"<nowiki>'</nowiki> twenty-first season. It originally aired on the Fox network in the United States on March 14, 2010. In the episode, Homer and Marge once again try to discipline Bart after Mrs. Krabappel tells them that Bart has not been doing his homework, but Bart has a plan to manipulate Homer's strictness and Marge's sympathetic ear, which backfires when Homer and Marge see through the plan and decide to ignore Bart. These themes had been seeded in the previous season (e.g. \"Double, Double, Boy in Trouble\", and \"The Good, the Sad, and the Drugly\"), would culminate in the show's first ever true grounding, and the first to stand for the rest of the episode. It would also be the last episode to feature a grounding, until \"The Marge-ian Chronicles\" in Season 27, six years later (also written by Brian Kelley)."
+                      ]
+                    },
+                    {
+                      "path": "validation/43/43664fc3ff391fe3bb021f6939adef103920b564277e7a0d4d86062cd3e66da7.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Principal Charming",
+                      "snippets": [
+                        "\"Principal Charming\" is the fourteenth episode of \"The Simpsons\"<nowiki>'</nowiki> second season. It originally aired on the Fox network in the United States on February 14, 1991. In the episode, Marge's sister Selma is looking for a husband, so Marge orders Homer to help her find one. Things go wrong, however, when Homer invites Principal Skinner over for dinner and Skinner instead falls for Selma's twin sister Patty."
+                      ]
+                    },
+                    {
+                      "path": "validation/97/972f0de603f796c7f128bd875bd54d3c2c4ee55bcfb047faecebf6cdbda1bdc4.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Itchy &amp; Scratchy &amp; Marge",
+                      "snippets": [
+                        "\"Itchy & Scratchy & Marge\" is the ninth episode of \"The Simpsons\"<nowiki>'</nowiki> second season. It first aired on the Fox network in the United States on December 20, 1990. In the episode, which is a satire of censorship issues, Maggie attacks Homer with a mallet and Marge blames \"The Itchy & Scratchy Show\" for Maggie's actions. It was written by John Swartzwelder and was the first episode to be directed by Jim Reardon. Alex Rocco makes his first of three guest appearances as Roger Meyers, Jr."
+                      ]
+                    },
+                    {
+                      "path": "validation/fc/fc4a911151b5a246c69c0b577e58e5fbd583393c606a7808d9965be6d0ff9b6a.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Pay Pal (The Simpsons)",
+                      "snippets": [
+                        "\"Pay Pal\" is the twenty-first episode of the 25th season of the American animated sitcom \"The Simpsons\", and the 551st episode of the series. It first aired on the Fox network in the United States on May 11, 2014. It was written by David H. Steinberg and directed by Michael Polcino. In the episode, Marge swears off befriending any more couples when Homer offends their charming new British neighbors. But when Lisa declares that she, too, does not need friends, Marge realizes that she's setting a bad example for her daughter."
+                      ]
+                    },
+                    {
+                      "path": "validation/3a/3ab5b5c1c2f723bfd8d4317373e202178101e01c15516ed09cf90ac9170e1a8e.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Woman on the Edge of Time",
+                      "snippets": [
+                        "Woman on the Edge of Time (New York: Alfred A. Knopf, 1976) is a novel by Marge Piercy. It is considered a classic of utopian \"speculative\" science fiction as well as a feminist classic."
+                      ]
+                    },
+                    {
+                      "path": "validation/d0/d047a2dbd4fcd107a61f70560337a93d94bc6ada7384de690252414a87e5372e.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Marge Simpson",
+                      "snippets": [
+                        "Marjorie Jacqueline \"Marge\" Simpson (née Bouvier) is a fictional character in the American animated sitcom \"The Simpsons\" and part of the eponymous family. She is voiced by Julie Kavner and first appeared on television in \"The Tracey Ullman Show\" short \"Good Night\" on April 19, 1987. Marge was created and designed by cartoonist Matt Groening while he was waiting in the lobby of James L. Brooks' office. Groening had been called to pitch a series of shorts based on \"Life in Hell\" but instead decided to create a new set of characters. He named the character after his mother Margaret Groening. After appearing on \"The Tracey Ullman Show\" for three seasons, the Simpson family received their own series on Fox, which debuted December 17, 1989."
+                      ]
+                    }
+                  ],
+                  "prom": [
+                    {
+                      "path": "validation/d7/d72d6862193f98644a7dcf8bfb559d0831bba58cf98c57e26d8e35aa5bb6f31b.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "The Way We Was",
+                      "snippets": [
+                        "\"The Way We Was\" is the twelfth episode of \"The Simpsons\"<nowiki>'</nowiki> second season. It originally aired on the Fox network in the United States on January 31, 1991. In the episode, Marge tells the story of how she and Homer first met and fell in love. Flashing back to 1974, we see how Homer falls in love with Marge in high school and tries to get close to her by enlisting her as his French tutor. After several hours of verb conjugation, Marge falls for Homer too, only to become enraged when he admits that he is not a French student. Marge rejects Homer's invitation to the prom and goes with Artie Ziff. Artie turns out to be a terrible date and Marge realizes that it is Homer she really wants."
+                      ]
+                    },
+                    {
+                      "path": "validation/e3/e37f35f388eef8386930b74c7c24938f99c1bf8d397d8568ccbd048d47034e6d.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Half-Decent Proposal",
+                      "snippets": [
+                        "\"Half-Decent Proposal\" is the tenth episode of \"The Simpsons\"<nowiki>'</nowiki> thirteenth season. It first aired on the Fox network in the United States on February 10, 2002. In the episode, to earn money for her husband Homer's snoring problem, Marge agrees to stay with her old prom date, Artie Ziff, for one weekend (on the grounds that he try not to grope her like he did in \"The Way We Was\"), but when Homer thinks Marge broke her promise, he runs away with Lenny to work on an oil rig."
+                      ]
+                    },
+                    {
+                      "path": "validation/69/69972708699534ca39d12040000adbf917a8ca61c69aa1e1baef91be18c6cad3.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Prom Queen: The Marc Hall Story",
+                      "snippets": [
+                        "Prom Queen: The Marc Hall Story is a Canadian television film, which aired on CTV in 2004. The film is about Marc Hall, a gay Canadian teenager whose legal fight (\"Marc Hall v. Durham Catholic School Board\") to bring a same-sex date to his Catholic high school prom made headlines in 2002."
+                      ]
+                    },
+                    {
+                      "path": "validation/2a/2a0cd418ae9caba2f8572e7721b0eb8d5203f28d5b5ffa38613efd7ae21de19f.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Prom Queen (Glee)",
+                      "snippets": [
+                        "\"Prom Queen\" is the twentieth episode of the second season of the American musical television series \"Glee\", and the forty-second overall. It aired May 10, 2011 on Fox in the United States. The episode was written by series creator Ian Brennan, directed by Eric Stoltz, and featured the return of guest star Jonathan Groff. In \"Prom Queen\", the McKinley High School glee club New Directions is tapped to provide the music for the school's junior prom. The episode shows the myriad dramas surrounding a high school prom, with the high-stakes race for prom king and queen that involves five members of the glee club, students scrambling to find dates and outfits, and the delights and disappointments of the prom itself."
+                      ]
+                    },
+                    {
+                      "path": "validation/6e/6ec55a2d94fd9e281f7759d26a0ce254cde2e9337d5716ebc6e0eac6b981434c.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Robbie Tucker",
+                      "snippets": [
+                        "Robbie Tucker (born April 5, 2001) is an American actor. His best known role to date is that of Fenmore Baldwin on the CBS soap opera \"The Young and the Restless\". Tucker has also starred on other series, such as \"Criminal Minds\", \"FlashForward\" and \"It's Always Sunny in Philadelphia\". He has also appeared in the films \"Prom\" and \"Little Fockers\"."
+                      ]
+                    },
+                    {
+                      "path": "validation/fc/fccff019f19bc1ad3e1bb759e8b38d22e75b90e710890118bc0f16aa936ac044.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "The Night Before (1988 film)",
+                      "snippets": [
+                        "The Night Before is a 1988 film starring Keanu Reeves and Lori Loughlin. Reeves plays Winston Connelly, the so-called high school nerd and vice president of the astronomy club. Loughlin plays Tara Mitchell, the pretty and popular head cheerleader who also happens to be the local police chief's daughter. The Tagline was: \"You lost your father's car, sold your prom date and a guy called 'Tito' wants you dead. It's a date that's the time of your life.\" It was filmed and set entirely in Los Angeles, California."
+                      ]
+                    },
+                    {
+                      "path": "validation/50/500a987531d9eb053a286a9234567f52aa5f0ec2b94f097e3c68b76e7aa24807.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Born This Way (Glee)",
+                      "snippets": [
+                        "\"Born This Way\" is the eighteenth episode of the second season of the American television series \"Glee\", and the fortieth episode overall. It originally aired on Fox in the United States on April 26, 2011. The episode was written by Brad Falchuk and directed by Alfonso Gomez-Rejon, and is a tribute to Lady Gaga, the second such tribute to the artist in the show's history; the first one was \"Theatricality\". Most of the major plots of the episode center on the topic of homosexuality, as Kurt (Chris Colfer) lays the groundwork for his longtime bully Dave Karofsky (Max Adler) to come to terms with his sexuality, and Santana (Naya Rivera) plots to run for school prom queen in the hopes of winning her love interest Brittany (Heather Morris) from Artie (Kevin McHale)."
+                      ]
+                    },
+                    {
+                      "path": "validation/0e/0ed16f40d1922337c1e256b919ff54917be6e19203626fe02f4e1e476566dcf8.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Keith Slettedahl",
+                      "snippets": [
+                        "Keith Konrad Slettedahl (born August 9, 1973) is an American musician. He is the singer and songwriter for Los Angeles pop rock group The 88. In 2006, he appeared in the episode \"Best Prom Ever\" on the sitcom \"How I Met Your Mother\", playing a gig with his band on a High School-Prom."
+                      ]
+                    },
+                    {
+                      "path": "validation/1d/1dbb23520a04c351533ee580bf6a9b6fd847164b567ba9ad948d3d6051fa1582.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Drive Me Crazy",
+                      "snippets": [
+                        "Drive Me Crazy is a 1999 teen romantic comedy based on the novel \"How I Created My Perfect Prom Date\" by Todd Strasser. Originally entitled \"Next to You\", the movie's title was changed to \"Drive Me Crazy\" after the song from its soundtrack, Britney Spears's song, \"(You Drive Me) Crazy\". The movie grossed $22,593,409 worldwide, against an $8 million budget, making it a moderate box office success. The soundtrack featured The Donnas, who also appeared in the movie."
+                      ]
+                    },
+                    {
+                      "path": "validation/fb/fb71151d23e22622d2c270046fed505357e25392bde1399c01e423924da28085.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "William Katt",
+                      "snippets": [
+                        "William Theodore Katt (born February 16, 1951) is an American film and television actor, voice artist and musician best known as the star of the television series \"The Greatest American Hero\". He first became known for playing Tommy Ross, the ill-fated prom date of Carrie White in the film version of \"Carrie\" (1976) and subsequently starred in films such as \"First Love\" (1977), \"Big Wednesday\" (1978) and \"\" (1979). Between 1985 and 1988, he starred in nine Perry Mason television films alongside his mother Barbara Hale, who reprised her role as Della Street from the television series \"Perry Mason\"."
+                      ]
+                    }
+                  ],
+                  "date": [
+                    {
+                      "path": "validation/d7/d72d6862193f98644a7dcf8bfb559d0831bba58cf98c57e26d8e35aa5bb6f31b.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "The Way We Was",
+                      "snippets": [
+                        "\"The Way We Was\" is the twelfth episode of \"The Simpsons\"<nowiki>'</nowiki> second season. It originally aired on the Fox network in the United States on January 31, 1991. In the episode, Marge tells the story of how she and Homer first met and fell in love. Flashing back to 1974, we see how Homer falls in love with Marge in high school and tries to get close to her by enlisting her as his French tutor. After several hours of verb conjugation, Marge falls for Homer too, only to become enraged when he admits that he is not a French student. Marge rejects Homer's invitation to the prom and goes with Artie Ziff. Artie turns out to be a terrible date and Marge realizes that it is Homer she really wants."
+                      ]
+                    },
+                    {
+                      "path": "validation/e3/e37f35f388eef8386930b74c7c24938f99c1bf8d397d8568ccbd048d47034e6d.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Half-Decent Proposal",
+                      "snippets": [
+                        "\"Half-Decent Proposal\" is the tenth episode of \"The Simpsons\"<nowiki>'</nowiki> thirteenth season. It first aired on the Fox network in the United States on February 10, 2002. In the episode, to earn money for her husband Homer's snoring problem, Marge agrees to stay with her old prom date, Artie Ziff, for one weekend (on the grounds that he try not to grope her like he did in \"The Way We Was\"), but when Homer thinks Marge broke her promise, he runs away with Lenny to work on an oil rig."
+                      ]
+                    },
+                    {
+                      "path": "validation/69/69972708699534ca39d12040000adbf917a8ca61c69aa1e1baef91be18c6cad3.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Prom Queen: The Marc Hall Story",
+                      "snippets": [
+                        "Prom Queen: The Marc Hall Story is a Canadian television film, which aired on CTV in 2004. The film is about Marc Hall, a gay Canadian teenager whose legal fight (\"Marc Hall v. Durham Catholic School Board\") to bring a same-sex date to his Catholic high school prom made headlines in 2002."
+                      ]
+                    },
+                    {
+                      "path": "validation/6e/6ec55a2d94fd9e281f7759d26a0ce254cde2e9337d5716ebc6e0eac6b981434c.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Robbie Tucker",
+                      "snippets": [
+                        "Robbie Tucker (born April 5, 2001) is an American actor. His best known role to date is that of Fenmore Baldwin on the CBS soap opera \"The Young and the Restless\". Tucker has also starred on other series, such as \"Criminal Minds\", \"FlashForward\" and \"It's Always Sunny in Philadelphia\". He has also appeared in the films \"Prom\" and \"Little Fockers\"."
+                      ]
+                    },
+                    {
+                      "path": "validation/fc/fccff019f19bc1ad3e1bb759e8b38d22e75b90e710890118bc0f16aa936ac044.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "The Night Before (1988 film)",
+                      "snippets": [
+                        "The Night Before is a 1988 film starring Keanu Reeves and Lori Loughlin. Reeves plays Winston Connelly, the so-called high school nerd and vice president of the astronomy club. Loughlin plays Tara Mitchell, the pretty and popular head cheerleader who also happens to be the local police chief's daughter. The Tagline was: \"You lost your father's car, sold your prom date and a guy called 'Tito' wants you dead. It's a date that's the time of your life.\" It was filmed and set entirely in Los Angeles, California."
+                      ]
+                    },
+                    {
+                      "path": "validation/1d/1dbb23520a04c351533ee580bf6a9b6fd847164b567ba9ad948d3d6051fa1582.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Drive Me Crazy",
+                      "snippets": [
+                        "Drive Me Crazy is a 1999 teen romantic comedy based on the novel \"How I Created My Perfect Prom Date\" by Todd Strasser. Originally entitled \"Next to You\", the movie's title was changed to \"Drive Me Crazy\" after the song from its soundtrack, Britney Spears's song, \"(You Drive Me) Crazy\". The movie grossed $22,593,409 worldwide, against an $8 million budget, making it a moderate box office success. The soundtrack featured The Donnas, who also appeared in the movie."
+                      ]
+                    },
+                    {
+                      "path": "validation/fb/fb71151d23e22622d2c270046fed505357e25392bde1399c01e423924da28085.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "William Katt",
+                      "snippets": [
+                        "William Theodore Katt (born February 16, 1951) is an American film and television actor, voice artist and musician best known as the star of the television series \"The Greatest American Hero\". He first became known for playing Tommy Ross, the ill-fated prom date of Carrie White in the film version of \"Carrie\" (1976) and subsequently starred in films such as \"First Love\" (1977), \"Big Wednesday\" (1978) and \"\" (1979). Between 1985 and 1988, he starred in nine Perry Mason television films alongside his mother Barbara Hale, who reprised her role as Della Street from the television series \"Perry Mason\"."
+                      ]
+                    },
+                    {
+                      "path": "validation/e7/e7458e23758805ff7df0ce909b4e145e032f85ff0edd71dbc30a1f5d13976c00.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "2014 Monterrey Open – Doubles",
+                      "snippets": [
+                        "Tímea Babos and Kimiko Date-Krumm were the defending champions, but chose not to participate together. Babos played alongside Olga Govortsova, while Date-Krumm teamed up with Karolína Plíšková. The two teams were scheduled to meet in the semifinals, but Date-Krumm withdrew with a right leg injury.<br>"
+                      ]
+                    },
+                    {
+                      "path": "validation/78/78d4499d408d4fcfcda1cf90191bcf06929865ff5f3b794f40caabc4b037cf0f.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Arun Date",
+                      "snippets": [
+                        "Arun Date is a well known Marathi singer of Bhavageete. Originally a textile engineer, Arun Date left his high-profile job after 28 years of service for pursuing career in singing. The song \"Shukratara by Date\" was adjudged as song of the month by Mumbai Radio Station in 1962 and remains one of the most popular song in contemporary Marathi culture. Arun Date was first recipient of Gajananrav Vatave Purskar. His father Ramubhaiyya was a government officer in Indore, and was part of Marathi literary and music circles. Ramu-bhayya Date was friends with famous personalities like Kumar Gandharva, Pu La Deshpande, Va Pu Kale. He encouraged his children, Arun and Ravi, to learn music."
+                      ]
+                    },
+                    {
+                      "path": "validation/0d/0d06d97274c28211d92fad732a90f5f4e758c0bb04b198cb5873679f33f562a9.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Thomas D. Singleton",
+                      "snippets": [
+                        "Thomas Day Singleton (Birth date unknown – November 25, 1833) was a United States Representative from South Carolina. He was born near Kingstree, South Carolina but his birth date is unknown."
+                      ]
+                    }
+                  ]
+                },
+                "total_matches": {
+                  "Artie": 12,
+                  "Ziff": 6,
+                  "Marge": 42,
+                  "prom": 16,
+                  "date": 722
+                },
+                "next_offset": 10
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-263b444d-983b-4b87-ad9d-cc4ef5471d52",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "8d083e81-86ce-448b-b93e-99f920eb0b74",
+      "timestamp": 1796117157.491947
+    },
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "text": "The final answer is: William Katt"
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 9,
+        "prompt_token_count": 2050,
+        "total_token_count": 2059
+      },
+      "invocation_id": "e-263b444d-983b-4b87-ad9d-cc4ef5471d52",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {
+          "citation_warnings": [
+            {
+              "type": "citation_generation_error",
+              "message": "Unable to generate structured cited answer; using model answer without citation rewrite."
+            }
+          ]
+        },
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "85ee4c64-b246-401f-9fcb-c085203c98ca",
+      "timestamp": 1796118067.346842
+    }
+  ],
+  "warnings": [
+    {
+      "type": "citation_generation_error",
+      "message": "Unable to generate structured cited answer; using model answer without citation rewrite."
+    }
+  ]
+}

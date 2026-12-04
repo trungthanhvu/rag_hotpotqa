@@ -1,0 +1,958 @@
+{
+  "question_id": 1,
+  "try": 1,
+  "session_id": "02865174-eb96-47cf-849e-b9c1f37c09f8",
+  "latency_s": 224.575,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_pwd6shxf",
+              "args": {
+                "prompt": "Which continent have a distribution of both the Ternstroemia and Cussonia genus of plants?"
+              },
+              "name": "key_word"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 37,
+        "prompt_token_count": 2025,
+        "total_token_count": 2062
+      },
+      "invocation_id": "e-929ca190-1aa4-42b4-909f-1a2cddc43521",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "aa21ca04-d14b-4217-9181-e03d4b094b4d",
+      "timestamp": 1796288816.665604
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_pwd6shxf",
+              "name": "key_word",
+              "response": {
+                "result": [
+                  "continent",
+                  "Ternstroemia",
+                  "Cussonia"
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-929ca190-1aa4-42b4-909f-1a2cddc43521",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "8e828f05-f627-4be0-a346-acd519c04aae",
+      "timestamp": 1796288818.917161
+    },
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_xlqrrzlw",
+              "args": {
+                "query": "Which continent have a distribution of both the Ternstroemia and Cussonia genus of plants?",
+                "entities": [
+                  "continent",
+                  "Ternstroemia",
+                  "Cussonia"
+                ],
+                "hops": "2"
+              },
+              "name": "kg_expand"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 61,
+        "prompt_token_count": 828,
+        "total_token_count": 889
+      },
+      "invocation_id": "e-929ca190-1aa4-42b4-909f-1a2cddc43521",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "d76d5e9c-e5a0-4203-8336-b96b97430628",
+      "timestamp": 1796288859.230526
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_xlqrrzlw",
+              "name": "kg_expand",
+              "response": {
+                "query": "Which continent have a distribution of both the Ternstroemia and Cussonia genus of plants?",
+                "requested_entities": [
+                  "continent",
+                  "Ternstroemia",
+                  "Cussonia"
+                ],
+                "seed_entities": [
+                  "Continent",
+                  "Ternstroemia",
+                  "Cussonia",
+                  "Both",
+                  "Distribution",
+                  "Genus",
+                  "Have",
+                  "Plants",
+                  "THE",
+                  "Which"
+                ],
+                "hops": 2,
+                "top_k": 10,
+                "expanded_entities": [
+                  {
+                    "entity": "American",
+                    "score": 1346.0983333333165,
+                    "frequency": 12888
+                  },
+                  {
+                    "entity": "Both",
+                    "score": 1022.8916666667584,
+                    "frequency": 387
+                  },
+                  {
+                    "entity": "United States",
+                    "score": 923.9233333333794,
+                    "frequency": 5335
+                  },
+                  {
+                    "entity": "His",
+                    "score": 772.3466666667018,
+                    "frequency": 2401
+                  },
+                  {
+                    "entity": "September",
+                    "score": 759.2766666666965,
+                    "frequency": 3626
+                  },
+                  {
+                    "entity": "May",
+                    "score": 753.8283333333642,
+                    "frequency": 3517
+                  },
+                  {
+                    "entity": "March",
+                    "score": 744.8733333333626,
+                    "frequency": 3347
+                  },
+                  {
+                    "entity": "June",
+                    "score": 720.56666666669,
+                    "frequency": 3190
+                  },
+                  {
+                    "entity": "October",
+                    "score": 719.2250000000233,
+                    "frequency": 3362
+                  },
+                  {
+                    "entity": "July",
+                    "score": 716.0533333333582,
+                    "frequency": 3095
+                  },
+                  {
+                    "entity": "April",
+                    "score": 714.9583333333566,
+                    "frequency": 3244
+                  },
+                  {
+                    "entity": "November",
+                    "score": 710.8350000000221,
+                    "frequency": 3302
+                  },
+                  {
+                    "entity": "January",
+                    "score": 708.3400000000219,
+                    "frequency": 3303
+                  },
+                  {
+                    "entity": "December",
+                    "score": 688.6966666666884,
+                    "frequency": 3103
+                  },
+                  {
+                    "entity": "English",
+                    "score": 682.9016666666874,
+                    "frequency": 3327
+                  },
+                  {
+                    "entity": "August",
+                    "score": 680.6600000000204,
+                    "frequency": 3049
+                  },
+                  {
+                    "entity": "February",
+                    "score": 648.3583333333486,
+                    "frequency": 2859
+                  },
+                  {
+                    "entity": "After",
+                    "score": 643.9716666666815,
+                    "frequency": 2056
+                  },
+                  {
+                    "entity": "British",
+                    "score": 627.5766666666818,
+                    "frequency": 2653
+                  },
+                  {
+                    "entity": "University",
+                    "score": 583.8666666666738,
+                    "frequency": 2096
+                  },
+                  {
+                    "entity": "New York",
+                    "score": 481.98666666666435,
+                    "frequency": 1613
+                  },
+                  {
+                    "entity": "Its",
+                    "score": 429.6333333333304,
+                    "frequency": 1526
+                  },
+                  {
+                    "entity": "Her",
+                    "score": 420.70166666666313,
+                    "frequency": 865
+                  },
+                  {
+                    "entity": "California",
+                    "score": 417.88499999999704,
+                    "frequency": 1720
+                  },
+                  {
+                    "entity": "During",
+                    "score": 414.9733333333302,
+                    "frequency": 1141
+                  }
+                ],
+                "candidate_documents": [
+                  {
+                    "source": "validation/02/02418c52d96c41b2423fc4e95ba2326bde0790d5bf7294daf26b79d6580f0b8f.md",
+                    "score": 11518.764958333504,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/02/02ff91834226d72193cf93e914f084b128a8e9a40844d170af2963451efae361.md",
+                    "score": 11421.503708333375,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/0a/0a4f6f64772ab8a91e483ea7f1f3ad780dbf79d3f4abf77d1035241d2020e1c0.md",
+                    "score": 9975.034375000278,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/01/01d225882f3f24137f529241e94556fc4d4d7f9b0ef228446f50a3b1b3bfe008.md",
+                    "score": 9534.784583333445,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/03/0323f272567c9cc84eb253ea848ca12b0689b48e14ca1ecc03a155fa63e33f53.md",
+                    "score": 9139.911875000098,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/04/041387a54e6f0dd87460b9ae6a2de3a7c557ba1d6c081b8cfe53eb45b8044189.md",
+                    "score": 8766.65183333351,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/0b/0b6c670ab4030c0f46c2246c8fe4312b18ef1b34cb8e4ac409f661b8704576d0.md",
+                    "score": 8748.722541666886,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/03/03858dd2da0565d86894dc04d4a0fea7ad993497a895e94c9e16c3a54baad0e2.md",
+                    "score": 8673.64529166683,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/03/03a736ca06d0d74d44fd21c739f72ac31cfe3ca3523021d9e19c6089cf11face.md",
+                    "score": 8320.917583333461,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/1e/1e4702af75dc8df3f217c68f788953115f40c19c06a9b81890cb52c6392b282e.md",
+                    "score": 8185.497791666591,
+                    "paragraph_hits": 1
+                  }
+                ],
+                "candidate_paragraphs": [
+                  {
+                    "paragraph_id": "validation/02/02418c52d96c41b2423fc4e95ba2326bde0790d5bf7294daf26b79d6580f0b8f.md#p1",
+                    "score": 11518.764958333504,
+                    "source": "validation/02/02418c52d96c41b2423fc4e95ba2326bde0790d5bf7294daf26b79d6580f0b8f.md",
+                    "title": "Levette J. Davidson",
+                    "preview": "Levette J. Davidson was a nationally acclaimed expert in folklore, especially that of Colorado and the West. He was born in Eureka, Illinois May 16, 1894, one of four children. Because his grand uncle was past-President of Eureka College, a Christian seminary, Davidson was \"reare",
+                    "entities": [
+                      "Additionally",
+                      "American Dialect Society",
+                      "American Folklore Society",
+                      "August",
+                      "Because",
+                      "Before",
+                      "Chancellor",
+                      "Christian",
+                      "Colorado",
+                      "Colorado State Historical Society",
+                      "Davidson",
+                      "Denver",
+                      "Denver Posse",
+                      "England",
+                      "English",
+                      "English Department",
+                      "Eureka",
+                      "Eureka College",
+                      "Forty",
+                      "Harvard University",
+                      "His",
+                      "Illinois",
+                      "Illinois May",
+                      "Intelligence",
+                      "Levette",
+                      "Levette Davidson",
+                      "March",
+                      "Mary",
+                      "May",
+                      "Michigan",
+                      "Modern Languages Association",
+                      "Once",
+                      "Phi Beta Kappa",
+                      "President",
+                      "Rocky Mountain Tales",
+                      "Shakespeare",
+                      "Shakespeare Quarterly",
+                      "Sixth Division",
+                      "Tenth Infantry",
+                      "There",
+                      "University",
+                      "University Lecturer",
+                      "University Senate",
+                      "West",
+                      "Western",
+                      "Western American",
+                      "Westerners",
+                      "World War"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/02/02ff91834226d72193cf93e914f084b128a8e9a40844d170af2963451efae361.md#p1",
+                    "score": 11421.503708333375,
+                    "source": "validation/02/02ff91834226d72193cf93e914f084b128a8e9a40844d170af2963451efae361.md",
+                    "title": "R. Nicholas Burns",
+                    "preview": "R. Nicholas Burns (born January 28, 1956) is a university professor, columnist, lecturer and former American diplomat. He is currently Professor of the Practice of Diplomacy and International Politics at Harvard's John F. Kennedy School of Government and a member of the Board of ",
+                    "entities": [
+                      "American",
+                      "American Ditchley Foundation",
+                      "American Media Abroad",
+                      "Appeal",
+                      "Appointed",
+                      "April",
+                      "As Under Secretary",
+                      "Aspen Strategy Group",
+                      "Atlantic Council",
+                      "Belfer Center",
+                      "Board",
+                      "Boston Globe",
+                      "Burns",
+                      "Bush",
+                      "Center",
+                      "Chatham House",
+                      "Cohen Group",
+                      "Congress",
+                      "Conscience Foundation",
+                      "Council",
+                      "Department",
+                      "Diplomacy",
+                      "Diplomacy Project",
+                      "Director",
+                      "Directors",
+                      "During",
+                      "Entegris",
+                      "Faculty Chair",
+                      "Foreign Relations",
+                      "Foreign Service",
+                      "Future",
+                      "Gennadius Library",
+                      "Government",
+                      "Harvard",
+                      "Harvard Kennedy School",
+                      "In July",
+                      "Inc",
+                      "India",
+                      "International Affairs",
+                      "International Politics",
+                      "January",
+                      "John",
+                      "Kennedy School",
+                      "March",
+                      "Middle East",
+                      "Nicholas Burns",
+                      "Panel",
+                      "Political Affairs",
+                      "Practice",
+                      "Presidency",
+                      "President George",
+                      "Professor",
+                      "Richard Lounsberry Foundation",
+                      "Rockefeller Brothers Fund",
+                      "Royal Institute",
+                      "Science",
+                      "Secretary",
+                      "Senate",
+                      "Senior Advisors",
+                      "Senior Counselor",
+                      "South Asia",
+                      "Special Olympics",
+                      "State",
+                      "State Condoleezza Rice",
+                      "State Department",
+                      "Study",
+                      "United States Department",
+                      "United States Under Secretary",
+                      "Vice Chairman",
+                      "Visiting Scholar",
+                      "Washington",
+                      "Woodrow Wilson Center"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/0a/0a4f6f64772ab8a91e483ea7f1f3ad780dbf79d3f4abf77d1035241d2020e1c0.md#p1",
+                    "score": 9975.034375000278,
+                    "source": "validation/0a/0a4f6f64772ab8a91e483ea7f1f3ad780dbf79d3f4abf77d1035241d2020e1c0.md",
+                    "title": "List of Neighbours characters (2007)",
+                    "preview": "\"Neighbours\" is an Australian television soap opera that was first broadcast on 18 March 1985. The following is a list of characters that first appeared on the show in 2007, by order of first appearance. All characters were introduced by the show's executive producer Ric Pellizze",
+                    "entities": [
+                      "Adam Rhodes",
+                      "All",
+                      "August",
+                      "Australian",
+                      "Both Angus Henderson",
+                      "Brad Jordan",
+                      "Bridget Parker",
+                      "Charlotte Stone",
+                      "Con",
+                      "Declan Napier",
+                      "Holly Hoyland",
+                      "January",
+                      "Jessica Wallace",
+                      "Josh Taylor",
+                      "July",
+                      "June",
+                      "Justin Hunter",
+                      "Kirsten Gannon",
+                      "March",
+                      "Marco Silvani",
+                      "Mary Casey",
+                      "Mia Silvani",
+                      "Mickey Gannon",
+                      "Miranda Parker",
+                      "Neighbours",
+                      "November",
+                      "October",
+                      "Oliver",
+                      "Oliver Barnes",
+                      "Peggy Newton",
+                      "Prue Brown",
+                      "Rebecca",
+                      "Ric Pellizzeri",
+                      "Richard Aaronow",
+                      "Riley Parker",
+                      "Ringo Brown",
+                      "September",
+                      "Steve Parker",
+                      "Taylah Jordan",
+                      "Terrence Chesterton"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/01/01d225882f3f24137f529241e94556fc4d4d7f9b0ef228446f50a3b1b3bfe008.md#p1",
+                    "score": 9534.784583333445,
+                    "source": "validation/01/01d225882f3f24137f529241e94556fc4d4d7f9b0ef228446f50a3b1b3bfe008.md",
+                    "title": "Sati Shankar Singh",
+                    "preview": "Dr Sati Shankar Singh is currently Director, ICAR-Agricultural Technology Application Research Institute, Kolkata. He was born in 1959 in Gonda U.P. He is B.Sc. (Ag) from CSAUAT Kanpur U.P. and M.Sc. (Ag) & Ph.D. (Agronomy) from NDUAT Faizabad U.P. Dr. Singh was Junior Scientist-",
+                    "entities": [
+                      "Agricultural Extension",
+                      "Agricultural Technology Application Research",
+                      "Agronomy",
+                      "April",
+                      "Assistant Professor",
+                      "Australia",
+                      "Award",
+                      "Bangladesh",
+                      "Bihar",
+                      "BMGF",
+                      "Book Chapters",
+                      "CIMMYT",
+                      "CIMMYT Mexico",
+                      "Cornel University",
+                      "Crop Improvement",
+                      "Crop Management",
+                      "Crop Production",
+                      "Crop Research",
+                      "CSAUAT Kanpur",
+                      "December",
+                      "DFID",
+                      "Director",
+                      "Division",
+                      "Dr Sati Shankar Singh",
+                      "East Angelia",
+                      "Eastern India",
+                      "European Union",
+                      "Excellent Team Research Award",
+                      "Extension Folders",
+                      "FAI Award",
+                      "Farming System Research Extension",
+                      "Fellow",
+                      "Ford Foundation",
+                      "Gonda",
+                      "Govt",
+                      "Head",
+                      "His",
+                      "Home Affairs",
+                      "ICAR",
+                      "ICAR RCER",
+                      "ICAR Rothamsted",
+                      "IFAD",
+                      "IFS",
+                      "IIPR",
+                      "Improvement",
+                      "India",
+                      "Indian Society",
+                      "Institute",
+                      "Integrated Farming Systems",
+                      "IRRI",
+                      "IRRI Philippines",
+                      "IVLP",
+                      "January",
+                      "Junior Scientist",
+                      "Kanpur",
+                      "Kolkata",
+                      "Koraput",
+                      "Lab",
+                      "Land",
+                      "Livelihood Development",
+                      "Master Trainer",
+                      "Mexico",
+                      "Ministry",
+                      "NAIP III",
+                      "Natural Resource Management",
+                      "NDUAT Faizabad",
+                      "Nepal",
+                      "Odisha",
+                      "Of India",
+                      "Operational Research Project",
+                      "Papers",
+                      "Patna",
+                      "Philippines",
+                      "Popular Articles",
+                      "Proceedings",
+                      "Pusa",
+                      "Rajeev Gandhi Gyan Vigyan",
+                      "Rajendra Agriculture University",
+                      "Reading",
+                      "Research Papers",
+                      "RWC",
+                      "Senior Research Fellowship",
+                      "Singh",
+                      "TAR",
+                      "Technical Bulletins",
+                      "Thailand",
+                      "Training",
+                      "University",
+                      "USA",
+                      "USAID",
+                      "Visit",
+                      "West Bengal"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/03/0323f272567c9cc84eb253ea848ca12b0689b48e14ca1ecc03a155fa63e33f53.md#p1",
+                    "score": 9139.911875000098,
+                    "source": "validation/03/0323f272567c9cc84eb253ea848ca12b0689b48e14ca1ecc03a155fa63e33f53.md",
+                    "title": "Theodore Wores",
+                    "preview": "Theodore Wores (August 1, 1859–September 11, 1939) was an American painter born in San Francisco, son of Joseph Wores and Gertrude Liebke. His father worked as a hat manufacturer in San Francisco. Wores began his art training at age twelve in the studio of Joseph Harrington, who ",
+                    "entities": [
+                      "After",
+                      "American",
+                      "August",
+                      "Carolyn Bauer",
+                      "Design",
+                      "Frank Duveneck",
+                      "Gertrude Liebke",
+                      "Hawaii",
+                      "His",
+                      "James Abbott",
+                      "Japan",
+                      "Japanese",
+                      "Joseph Harrington",
+                      "Joseph Wores",
+                      "London",
+                      "Munich",
+                      "New York City",
+                      "Oscar Wilde",
+                      "Royal Academy",
+                      "Samoa",
+                      "San Francisco",
+                      "San Francisco School",
+                      "San Francisco Sept",
+                      "September",
+                      "Theodore Wores",
+                      "Virgil Macey Williams",
+                      "Whistler",
+                      "William Merritt Chase",
+                      "Wores"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/04/041387a54e6f0dd87460b9ae6a2de3a7c557ba1d6c081b8cfe53eb45b8044189.md#p1",
+                    "score": 8766.65183333351,
+                    "source": "validation/04/041387a54e6f0dd87460b9ae6a2de3a7c557ba1d6c081b8cfe53eb45b8044189.md",
+                    "title": "Constitutional process in Turkey",
+                    "preview": "The constitutional process in Turkey begins with Sened-i İttifak in 1808 and continues today. Sened-i İttifak prepared by Alemdar Mustafa Pasha, in period of Mahmut II was signed on September 29, 1808 among Rumelian and Anatolian chief men and the Ottoman State in order to make t",
+                    "entities": [
+                      "After Damad Ferid Pasha",
+                      "Alemdar Mustafa Pasha",
+                      "Anatolian",
+                      "Ankara",
+                      "April",
+                      "Army",
+                      "Assembly",
+                      "Chamber",
+                      "Chief",
+                      "Constitution",
+                      "Constitutionalism II",
+                      "Council Consultation Assembly",
+                      "Demirel",
+                      "Deputies",
+                      "Eggheads",
+                      "Esasi",
+                      "Europe",
+                      "Force Commanders",
+                      "Founder Assembly",
+                      "Grand National Assembly",
+                      "Hatt",
+                      "Imperial Edict",
+                      "June",
+                      "Kanun",
+                      "Law",
+                      "Mahmut II",
+                      "March",
+                      "March Diplomatic Note",
+                      "March Incident",
+                      "Mebusan",
+                      "Meclis",
+                      "Mithat Pasha",
+                      "Mustafa Reshid Pasha",
+                      "National Union Committee",
+                      "New Law",
+                      "November",
+                      "On December",
+                      "On July",
+                      "On May",
+                      "Ottoman",
+                      "Ottoman Empire",
+                      "Ottoman State",
+                      "Reorganization",
+                      "Republic",
+                      "Rumelian",
+                      "Russian",
+                      "Sened",
+                      "September",
+                      "Staff President",
+                      "Tanzimat",
+                      "Turkey",
+                      "Turkish",
+                      "Turkish Constitution",
+                      "Turkish National Security",
+                      "With Demiral",
+                      "World War",
+                      "Young Ottomans"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/0b/0b6c670ab4030c0f46c2246c8fe4312b18ef1b34cb8e4ac409f661b8704576d0.md#p1",
+                    "score": 8748.722541666886,
+                    "source": "validation/0b/0b6c670ab4030c0f46c2246c8fe4312b18ef1b34cb8e4ac409f661b8704576d0.md",
+                    "title": "9th Virginia Regiment",
+                    "preview": "The 9th Virginia Regiment was authorized in the Virginia State Troops on January 11, 1776. It was subsequently organized between February 5 and March 16, 1776, and comprised seven companies of troops from easternmost Virginia. The unit was adopted into the Continental Army on May",
+                    "entities": [
+                      "After",
+                      "At Germantown",
+                      "Battle",
+                      "Brandywine",
+                      "British",
+                      "British Army",
+                      "British Light Infantry Battalion",
+                      "Charles Grey",
+                      "Charleston",
+                      "Colonel George Mathews",
+                      "Continental Army",
+                      "Earl Grey",
+                      "February",
+                      "Four",
+                      "General Nathanael Greene",
+                      "Germantown",
+                      "Hill",
+                      "January",
+                      "Kelly",
+                      "March",
+                      "Mathews",
+                      "May",
+                      "November",
+                      "Siege",
+                      "Surprised",
+                      "Virginia",
+                      "Virginia Regiment",
+                      "Virginia State Troops",
+                      "Virginians"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/03/03858dd2da0565d86894dc04d4a0fea7ad993497a895e94c9e16c3a54baad0e2.md#p1",
+                    "score": 8673.64529166683,
+                    "source": "validation/03/03858dd2da0565d86894dc04d4a0fea7ad993497a895e94c9e16c3a54baad0e2.md",
+                    "title": "Kevin Ayers",
+                    "preview": "Kevin Ayers (16 August 1944 – 18 February 2013) was an English singer-songwriter who was a major influential force in the English psychedelic movement. Ayers was a founding member of the pioneering psychedelic band Soft Machine in the mid-1960s, and was closely associated with th",
+                    "entities": [
+                      "After",
+                      "Andy Summers",
+                      "August",
+                      "Ayers",
+                      "Brian Eno",
+                      "Bridget St John",
+                      "British",
+                      "Canterbury",
+                      "Elton John",
+                      "English",
+                      "Everything",
+                      "February",
+                      "France",
+                      "His",
+                      "John Cale",
+                      "Kevin Ayers",
+                      "London",
+                      "Majorca",
+                      "Mike Oldfield",
+                      "New York City",
+                      "Nick Kent",
+                      "Nico",
+                      "Ollie Halsall",
+                      "Robert Wyatt",
+                      "Soft Machine",
+                      "Syd Barrett",
+                      "Tucson",
+                      "Unfairground",
+                      "United Kingdom"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/03/03a736ca06d0d74d44fd21c739f72ac31cfe3ca3523021d9e19c6089cf11face.md#p1",
+                    "score": 8320.917583333461,
+                    "source": "validation/03/03a736ca06d0d74d44fd21c739f72ac31cfe3ca3523021d9e19c6089cf11face.md",
+                    "title": "James P. Comer",
+                    "preview": "James P. Comer (born James Pierpont Comer, September 25, 1934 in East Chicago, Indiana) is currently the Maurice Falk Professor of Child Psychiatry at the Yale Child Study Center and has been since 1976. He is also an associate dean at the Yale School of Medicine. As one of the w",
+                    "entities": [
+                      "America",
+                      "American Dream",
+                      "Australia",
+                      "Black Family",
+                      "Black Psychiatrists",
+                      "Child Development",
+                      "Child Psychiatry",
+                      "Children",
+                      "Comer",
+                      "Comer School Development Program",
+                      "Dakar",
+                      "East Chicago",
+                      "Electric Company",
+                      "His",
+                      "Indiana",
+                      "James",
+                      "James Pierpont Comer",
+                      "Learned",
+                      "Leave No Child Behind",
+                      "Life",
+                      "London",
+                      "Maggie",
+                      "Maurice Falk Professor",
+                      "Medicine",
+                      "Parents",
+                      "Paris",
+                      "Preparing Today",
+                      "Race",
+                      "Reflections",
+                      "School",
+                      "School Reform",
+                      "Senegal",
+                      "September",
+                      "Sesame Street",
+                      "Sesame Workshop",
+                      "Sydney",
+                      "Television Workshop",
+                      "Times",
+                      "Tokyo",
+                      "Tomorrow",
+                      "United States",
+                      "World",
+                      "Yale Child Study Center",
+                      "Yale School",
+                      "Youth"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/1e/1e4702af75dc8df3f217c68f788953115f40c19c06a9b81890cb52c6392b282e.md#p1",
+                    "score": 8185.497791666591,
+                    "source": "validation/1e/1e4702af75dc8df3f217c68f788953115f40c19c06a9b81890cb52c6392b282e.md",
+                    "title": "List of Italian-American neighborhoods",
+                    "preview": "In the United States there are large concentrations of Italians in many metropolitan areas of the United States. The most comprehensive look at all of these neighborhoods can be seen at the Italian Enclaves Facebook page. In particular, states such as New York, Rhode Island, Conn",
+                    "entities": [
+                      "According",
+                      "America",
+                      "Americans",
+                      "Baltimore",
+                      "Boston",
+                      "Buffalo",
+                      "California",
+                      "Chicago",
+                      "Cleveland",
+                      "Communities",
+                      "Connecticut",
+                      "Detroit",
+                      "Erie",
+                      "Florida",
+                      "Illinois",
+                      "Italian",
+                      "Italian Americans",
+                      "Italian Enclaves Facebook",
+                      "Italians",
+                      "Italy",
+                      "Kansas City",
+                      "Louis",
+                      "Louisiana",
+                      "Massachusetts",
+                      "Michigan",
+                      "Milwaukee",
+                      "New Jersey",
+                      "New Orleans",
+                      "New York City",
+                      "New York Harbor",
+                      "New York Metropolitan Area",
+                      "North End",
+                      "Ohio",
+                      "Pennsylvania",
+                      "Philadelphia",
+                      "Pittsburgh",
+                      "Providence",
+                      "Rhode Island",
+                      "South Philadelphia",
+                      "United Census Bureau",
+                      "Youngstown"
+                    ]
+                  }
+                ],
+                "total_candidates": 10
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-929ca190-1aa4-42b4-909f-1a2cddc43521",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "9d1c138e-6d23-4416-99a3-2c04e0b3483d",
+      "timestamp": 1796288863.6273239
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The question cannot be answered from the passages.\n\nNo passages are provided to establish the distribution of the Ternstroemia and Cussonia genus of plants on any continent."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 32,
+        "prompt_token_count": 2050,
+        "total_token_count": 2082
+      },
+      "invocation_id": "e-929ca190-1aa4-42b4-909f-1a2cddc43521",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "c6b75fb1-21f3-4e05-afcd-71e70d08ffa0",
+      "timestamp": 1796288967.763327
+    }
+  ]
+}

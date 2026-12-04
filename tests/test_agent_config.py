@@ -43,8 +43,8 @@ class AgentConfigTests(unittest.TestCase):
             {"search_mode": "semantic", "tools": ["semantic_search", "key_word"]},
             {"search_mode": "lexical_semantic"},
             {"search_mode": "lexical_semantic", "tools": ["semantic_search"]},
-            {"tools": ["key_word", "ranked_keyword_search", "read_catalog", "read_document", "similar_word"]},
-            {"tools": ["key_word", "ranked_keyword_search", "read_catalog", "read_document"]},
+            {"tools": ["key_word", "ranked_keyword_search", "read_document", "similar_word"]},
+            {"tools": ["key_word", "ranked_keyword_search", "read_document"]},
             {"tools": ["key_word", "key_word"]},
             {"tools": ["key_word", "ranked_keyword_search", "read_document", "unknown"]},
         )
@@ -66,16 +66,16 @@ class AgentConfigTests(unittest.TestCase):
         )
         cases = {
             "lexical_only": ("lexical_search_agent",
-                             "key_word,ranked_keyword_search,read_catalog,read_document,rephrase_prompt,similar_word,cross_encoder_rerank",
+                             "key_word,ranked_keyword_search,read_document,rephrase_prompt,similar_word,cross_encoder_rerank",
                              "Use only lexical tools"),
             "semantic_only": (
                 "semantic_search_agent",
-                "semantic_search,read_catalog,cross_encoder_rerank",
+                "semantic_search,cross_encoder_rerank",
                 "Use only semantic_search",
             ),
             "lexical_semantic": (
                 "lexical_semantic_search_agent",
-                "semantic_search,key_word,ranked_keyword_search,read_catalog,read_document,rephrase_prompt,similar_word,cross_encoder_rerank",
+                "semantic_search,key_word,ranked_keyword_search,read_document,rephrase_prompt,similar_word,cross_encoder_rerank",
                 "Use both semantic and lexical search",
             ),
         }
@@ -112,7 +112,7 @@ class AgentConfigTests(unittest.TestCase):
                      "AGENT_CONFIG": str(path), "PYTHONDONTWRITEBYTECODE": "1"},
                 capture_output=True, text=True, check=True,
             )
-        self.assertIn("cross_encoder_rerank,similar_word,rephrase_prompt,read_document,read_catalog,ranked_keyword_search,key_word", result.stdout)
+        self.assertIn("cross_encoder_rerank,similar_word,rephrase_prompt,read_document,ranked_keyword_search,key_word", result.stdout)
         self.assertIn("Cite exact document paths and titles.", result.stdout)
 
     def test_launcher_passes_preset_and_rejects_bad_arguments(self):

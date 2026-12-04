@@ -1,0 +1,164 @@
+{
+  "question_id": 11,
+  "try": 1,
+  "session_id": "75f97aa4-bdb7-4bec-892f-e6c554b12a31",
+  "latency_s": 210.111,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_wyzr8h75",
+              "args": {
+                "query": "Dana White",
+                "top_k": "5"
+              },
+              "name": "semantic_search"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 26,
+        "prompt_token_count": 866,
+        "total_token_count": 892
+      },
+      "invocation_id": "e-9a593102-cf88-4b4e-98ed-280e5775e97e",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "41ca9223-82b8-4b34-9e42-4b6210726d51",
+      "timestamp": 1796119390.986015
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_wyzr8h75",
+              "name": "semantic_search",
+              "response": {
+                "result": [
+                  {
+                    "chunk_id": "validation/0a/0afc2ad6bda457a85e96d2e32b6e11ff35ab90cb5a8b1143a6b51c99d53a6877.md#p1-c1",
+                    "text": "Dana White's Tuesday Night Contender Series\n\nIn May 2017, the UFC announced White would hold \"Dana White's Tuesday Night Contender Series\" weekly on UFC Fight Pass. As with the earlier web series \"Looking for a Fight\", the goal of the series is for White to scout talent for the UFC. Similar to The Ultimate Fighter none of the fighters involved will have existing UFC contracts. Licensed separately from the UFC with Dana White applying for a promoter's licence, it was stated ahead of the license being approved that “this is not the UFC, this is not the UFC brand, but instead a promotion that will allow up and coming fighters the chance to showcase their talents in hopes that one day they may compete in the UFC.\"",
+                    "metadata": {
+                      "source": "validation/0a/0afc2ad6bda457a85e96d2e32b6e11ff35ab90cb5a8b1143a6b51c99d53a6877.md",
+                      "title": "Dana White's Tuesday Night Contender Series",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.5486807823181152
+                  },
+                  {
+                    "chunk_id": "validation/67/6780f487477d845ec691ca87c0cbefec6a0cbd5a9173e1afc83288d581dc98ae.md#p1-c1",
+                    "text": "Danny White\n\nWilford Daniel \"Danny\" White (born February 9, 1952) is a former quarterback and punter for the Dallas Cowboys and an American football coach in the Arena Football League. He has been the color commentator for Cowboys games on Compass Media Networks' America's Team Radio Network since the 2011 season. He played college football at Arizona State University.",
+                    "metadata": {
+                      "source": "validation/67/6780f487477d845ec691ca87c0cbefec6a0cbd5a9173e1afc83288d581dc98ae.md",
+                      "title": "Danny White",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.5448291897773743
+                  },
+                  {
+                    "chunk_id": "validation/db/dbc89daed450fe553cbb1793cb511c9f8af37fc17027f0c0b166374583858933.md#p1-c1",
+                    "text": "Vanna White\n\nVanna White (born Vanna Marie Rosich; February 18, 1957) is an American television personality and film actress best known as the hostess of \"Wheel of Fortune\" since 1982.",
+                    "metadata": {
+                      "source": "validation/db/dbc89daed450fe553cbb1793cb511c9f8af37fc17027f0c0b166374583858933.md",
+                      "title": "Vanna White",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.495945006608963
+                  },
+                  {
+                    "chunk_id": "validation/e1/e19950108f6921bdc0a7066e3ba6c52c57533b32f8c6653397f70ac74baceaf3.md#p1-c1",
+                    "text": "Dayna Hart\n\nDayna Hart is an American actress, model and television host born in New York City, who is also the founder of the Give & Get Non-profit organization. Hart made her on air debut back in 2008 on several morning talk shows and covered the White House Correspondents Association Dinner in 2008 and 2009. In 2012, she made her big screen debut starring opposite Isaiah Washington and Vivica A. Fox in the indie film Doctor Bello.",
+                    "metadata": {
+                      "source": "validation/e1/e19950108f6921bdc0a7066e3ba6c52c57533b32f8c6653397f70ac74baceaf3.md",
+                      "title": "Dayna Hart",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.4859306514263153
+                  },
+                  {
+                    "chunk_id": "validation/cd/cdd4211c2029dd54d3833411a7cb87b8fdc3d728558e72bbb48d6f3a22ff00c4.md#p1-c1",
+                    "text": "Dana Perino\n\nDana Marie Perino (born May 9, 1972) is an American political commentator and author who served as the 26th White House Press Secretary, serving under President George W. Bush from September 14, 2007 to January 20, 2009. She was the second female White House Press Secretary, after Dee Dee Myers, who served during the Clinton Administration. She is currently a political commentator for Fox News, while also serving as a co-host of the network's talk show \"The Five\", and is a book publishing executive at Random House. Starting Monday, October 2nd, she will host \"The Daily Briefing with Dana Perino\" on Fox News.",
+                    "metadata": {
+                      "source": "validation/cd/cdd4211c2029dd54d3833411a7cb87b8fdc3d728558e72bbb48d6f3a22ff00c4.md",
+                      "title": "Dana Perino",
+                      "paragraph": 1,
+                      "piece": 1
+                    },
+                    "score": 0.4858132004737854
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-9a593102-cf88-4b4e-98ed-280e5775e97e",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "6da7a9ee-0b90-4c0e-90cd-dc80d72d3eaa",
+      "timestamp": 1796119393.3585632
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "UFC Fight Pass\n\nThe passage with id 1 states that the UFC announced White would hold \"Dana White's Tuesday Night Contender Series\" weekly on UFC Fight Pass. This establishes that UFC Fight Pass is the subscription-based video streaming service owned by the Ultimate Fighting Championship where the series premiers weekly.\n\nSources:\n- Dana White's Tuesday Night Contender Series — validation/0a/0afc2ad6bda457a85e96d2e32b6e11ff35ab90cb5a8b1143a6b51c99d53a6877.md\n  \"In May 2017, the UFC announced White would hold \"Dana White's Tuesday Night Contender Series\" weekly on UFC Fight Pass.\"\n  Paragraph:\n    Dana White's Tuesday Night Contender Series\n    \n    In May 2017, the UFC announced White would hold \"Dana White's Tuesday Night Contender Series\" weekly on UFC Fight Pass. As with the earlier web series \"Looking for a Fight\", the goal of the series is for White to scout talent for the UFC. Similar to The Ultimate Fighter none of the fighters involved will have existing UFC contracts. Licensed separately from the UFC with Dana White applying for a promoter's licence, it was stated ahead of the license being approved that “this is not the UFC, this is not the UFC brand, but instead a promotion that will allow up and coming fighters the chance to showcase their talents in hopes that one day they may compete in the UFC.\""
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 30,
+        "prompt_token_count": 1666,
+        "total_token_count": 1696
+      },
+      "invocation_id": "e-9a593102-cf88-4b4e-98ed-280e5775e97e",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "30dd6014-f7f0-4881-96e2-b382c51189cf",
+      "timestamp": 1796119548.961456
+    }
+  ]
+}

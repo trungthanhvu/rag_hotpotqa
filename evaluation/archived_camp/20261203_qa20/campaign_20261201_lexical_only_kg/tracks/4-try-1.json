@@ -1,0 +1,112 @@
+{
+  "question_id": 4,
+  "try": 1,
+  "session_id": "e0c5999a-4bb7-4f6a-b4b6-a72d8a42d934",
+  "latency_s": 98.149,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_kmupbhip",
+              "args": {
+                "prompt": "Which company is based in Kentucky, Vocelli Pizza or Fazoli"
+              },
+              "name": "key_word"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 30,
+        "prompt_token_count": 1589,
+        "total_token_count": 1619
+      },
+      "invocation_id": "e-9eab7972-3e91-4947-b394-3e980768e685",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "9114cfaa-3cc0-4d14-87b8-796d9e302ec7",
+      "timestamp": 1796134488.20819
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_kmupbhip",
+              "name": "key_word",
+              "response": {
+                "result": [
+                  "Vocelli",
+                  "Pizza",
+                  "Fazoli",
+                  "Kentucky"
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-9eab7972-3e91-4947-b394-3e980768e685",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "24264ff0-f28f-46e2-bbc4-593ccf273a24",
+      "timestamp": 1796134490.586402
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The question cannot be answered from the retrieved evidence.\n\nNo information is provided about the locations of either company. The question cannot be answered from the passages."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 48,
+        "prompt_token_count": 699,
+        "total_token_count": 747
+      },
+      "invocation_id": "e-9eab7972-3e91-4947-b394-3e980768e685",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "87f0d5e8-c5cf-4919-a76b-65dee6d0be79",
+      "timestamp": 1796134538.2470741
+    }
+  ]
+}

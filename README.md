@@ -152,27 +152,85 @@ If mode is omitted, `.env` `AGENT_CONFIG` is used.
 
 > ⚠️ **Important:** `semantic_only` and `lexical_semantic` require a built semantic index.  
 > Run `./build_index.sh` first (see [Advanced: rebuild corpus and semantic index](#advanced-rebuild-corpus-and-semantic-index)).
->
-> ℹ️ **Catalog tools usage:** `read_catalog` is used only when catalog files are available in
-> `data/corpus/prepared/corpus_catalog/` (especially `corpus_catalog_index.json`).
 
-### Lexical-only
+### `lexical_only`
 
-- Keyword/BM25-style retrieval over prepared documents.
-- Best when question terms closely match corpus wording.
-- Typical trade-off: may miss paraphrases and synonyms.
+This mode relies on exact lexical evidence and paragraph-level grounding.
 
-### Semantic-only
+1. **Keyword extraction**
+   - Calls `key_word` on the user question.
+   - Produces literal terms (entities, nouns, key anchors) to drive exact matching.
+2. **Ranked lexical retrieval**
+   - Calls `ranked_keyword_search` with those keywords.
+   - Returns, for each keyword:
+     - documents containing it
+     - matching line numbers
+     - snippet candidates
+   - Pagination uses `next_offset` when more matches are needed.
+3. **Paragraph grounding**
+   - Calls `read_document(document, keyword_lines)` on selected matches.
+   - Converts line hits into full paragraphs that truly contain the keyword.
+4. **Sufficiency decision**
+   - If grounded paragraphs are enough, answer directly with citations.
+   - If not, perform one expansion pass:
+     - `rephrase_prompt` once
+     - `key_word` on the rephrased prompt
+     - `similar_word` for each initial keyword
+     - rerun lexical retrieval/reading with combined terms.
+5. **Optional disambiguation**
+   - `cross_encoder_rerank` can reorder competing lexical paragraphs before final answering.
 
-- Embedding/vector similarity retrieval from semantic index.
-- Best for meaning-based matches and paraphrased wording.
-- Typical trade-off: can retrieve related but less precise passages.
+**Strengths:** precise entity matching, high traceability to exact text.  
+**Trade-off:** weaker on paraphrases or synonym-heavy questions.
 
-### Hybrid (lexical + semantic)
+### `semantic_only`
 
-- Combines lexical and semantic evidence, with optional reranking.
-- Usually most robust for multi-hop questions.
-- Typical trade-off: more compute and latency.
+This mode uses dense retrieval from the semantic index.
+
+1. **Semantic retrieval**
+   - Calls `semantic_search(query, top_k=DEFAULT_TOP_K)`.
+   - Retrieves top passages by embedding similarity.
+2. **Passage vetting**
+   - The model checks whether returned passages truly answer the question (not just topical similarity).
+3. **Optional reranking**
+   - `cross_encoder_rerank` can resolve ambiguity among semantically related candidates.
+4. **Final answer**
+   - Answers from the selected semantic evidence, with citations.
+   - If evidence is insufficient, it must explicitly say so.
+
+**Strengths:** robust to paraphrasing and wording mismatch.  
+**Trade-off:** may surface semantically related but less exact passages.
+
+### `lexical_semantic`
+
+This is the hybrid mode: semantic recall + lexical precision + forced context compression.
+
+1. **Parallel evidence collection (sequential tool calls)**
+   - Extract keywords (`key_word`).
+   - Retrieve semantic candidates (`semantic_search`).
+   - Retrieve lexical matches (`ranked_keyword_search`) and read grounded paragraphs (`read_document`).
+2. **Candidate pooling**
+   - Build one candidate set from:
+     - semantic passages
+     - lexical grounded paragraphs
+3. **Mandatory deduplication**
+   - Deduplicate by `(path, normalized_text)`, where normalized text is lowercased and whitespace-collapsed.
+4. **Expansion pass when needed**
+   - If insufficient evidence:
+     - `rephrase_prompt` once
+     - `key_word` on rephrased question
+     - `similar_word` for each initial keyword
+     - one additional lexical retrieval/reading pass
+5. **Rerank gate**
+   - Reranking is optional and should be used when candidate competition is high or ambiguous:
+     - call `cross_encoder_rerank` when needed
+     - keep top **10** candidates as final context
+6. **Final answer**
+   - Answer from the final selected context with citations.
+   - If still insufficient, explicitly state insufficiency (no guessing).
+
+**Strengths:** strongest balance of recall + precision for multi-hop QA.  
+**Trade-off:** highest latency/tool usage among the three modes.
 
 ---
 

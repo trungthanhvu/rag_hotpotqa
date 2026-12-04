@@ -4,5 +4,4 @@ search_mode: semantic
 max_tool_calls: 5          # Maximum tool calls per user question
 tools: 
   - semantic_search
-  - read_catalog
   - cross_encoder_rerank

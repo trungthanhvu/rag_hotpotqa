@@ -1,0 +1,473 @@
+{
+  "question_id": 3,
+  "try": 1,
+  "session_id": "55d3ca6e-a4c6-434c-adb5-0e403e1da9c3",
+  "latency_s": 178.819,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_3f0nmed6",
+              "args": {
+                "query": "Sacred Planet or Oz the Great and Powerful",
+                "entities": "null",
+                "hop": "null",
+                "hops": "null",
+                "depth": "1",
+                "top_k": "5"
+              },
+              "name": "kg_expand"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 57,
+        "prompt_token_count": 1058,
+        "total_token_count": 1115
+      },
+      "invocation_id": "e-43c58ade-1c5b-421c-9c94-8428242e7c19",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "126955cf-c2c0-4d1c-8136-795c89227157",
+      "timestamp": 1796209141.583356
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_3f0nmed6",
+              "name": "kg_expand",
+              "response": {
+                "query": "Sacred Planet or Oz the Great and Powerful",
+                "requested_entities": [
+                  "null"
+                ],
+                "seed_entities": [
+                  "Null",
+                  "Sacred Planet",
+                  "Great",
+                  "Planet",
+                  "Powerful",
+                  "Sacred",
+                  "THE"
+                ],
+                "hops": 1,
+                "top_k": 5,
+                "expanded_entities": [
+                  {
+                    "entity": "American",
+                    "score": 3.4000000000000004,
+                    "frequency": 12888
+                  },
+                  {
+                    "entity": "Apes",
+                    "score": 3.0999999999999996,
+                    "frequency": 14
+                  },
+                  {
+                    "entity": "Powerful",
+                    "score": 2.9000000000000004,
+                    "frequency": 4
+                  },
+                  {
+                    "entity": "Great",
+                    "score": 2.9,
+                    "frequency": 82
+                  },
+                  {
+                    "entity": "His",
+                    "score": 2.6500000000000004,
+                    "frequency": 2401
+                  },
+                  {
+                    "entity": "Alexander",
+                    "score": 2.55,
+                    "frequency": 82
+                  },
+                  {
+                    "entity": "Rise",
+                    "score": 2.5,
+                    "frequency": 38
+                  },
+                  {
+                    "entity": "April",
+                    "score": 2.45,
+                    "frequency": 3244
+                  },
+                  {
+                    "entity": "Man",
+                    "score": 2.3,
+                    "frequency": 307
+                  },
+                  {
+                    "entity": "Spring Breakers",
+                    "score": 2.2,
+                    "frequency": 4
+                  },
+                  {
+                    "entity": "This Is",
+                    "score": 2.2,
+                    "frequency": 10
+                  },
+                  {
+                    "entity": "Greek",
+                    "score": 2.1,
+                    "frequency": 408
+                  },
+                  {
+                    "entity": "Planet",
+                    "score": 2.1,
+                    "frequency": 18
+                  },
+                  {
+                    "entity": "Latin",
+                    "score": 2.0,
+                    "frequency": 349
+                  },
+                  {
+                    "entity": "October",
+                    "score": 1.9000000000000001,
+                    "frequency": 3362
+                  },
+                  {
+                    "entity": "After",
+                    "score": 1.9,
+                    "frequency": 2056
+                  },
+                  {
+                    "entity": "May",
+                    "score": 1.9,
+                    "frequency": 3517
+                  },
+                  {
+                    "entity": "Darius",
+                    "score": 1.85,
+                    "frequency": 5
+                  },
+                  {
+                    "entity": "Sam Raimi",
+                    "score": 1.85,
+                    "frequency": 10
+                  },
+                  {
+                    "entity": "West Lifeco",
+                    "score": 1.85,
+                    "frequency": 1
+                  },
+                  {
+                    "entity": "British",
+                    "score": 1.8,
+                    "frequency": 2653
+                  },
+                  {
+                    "entity": "United States",
+                    "score": 1.8,
+                    "frequency": 5335
+                  },
+                  {
+                    "entity": "Academy Award",
+                    "score": 1.7500000000000002,
+                    "frequency": 367
+                  },
+                  {
+                    "entity": "During",
+                    "score": 1.7500000000000002,
+                    "frequency": 1141
+                  },
+                  {
+                    "entity": "War",
+                    "score": 1.7500000000000002,
+                    "frequency": 266
+                  }
+                ],
+                "candidate_documents": [
+                  {
+                    "source": "validation/67/67535c8213ee48cdc89dee977a327b008c281c843c1f76f04c33cd56eb6e3159.md",
+                    "score": 55.451249999999995,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/6c/6c7938b52974840188db22582108cd8d121d759c2a3fbed68ea36ff67c23096b.md",
+                    "score": 43.567499999999995,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/34/345c019479a894a7b49465c07e87475f3230296d8f32784514aa735fd85d4d12.md",
+                    "score": 38.745000000000005,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/9a/9a75289f4df540a099f0bb192ea4fdd24070e8bcf8dc0b8af07346d65523ce11.md",
+                    "score": 31.15249999999999,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/eb/eb939492a1ac0e9f8eed66cd67ec1207b685a963d7ba5652c4b439a716debc9a.md",
+                    "score": 30.674999999999997,
+                    "paragraph_hits": 1
+                  }
+                ],
+                "candidate_paragraphs": [
+                  {
+                    "paragraph_id": "validation/67/67535c8213ee48cdc89dee977a327b008c281c843c1f76f04c33cd56eb6e3159.md#p1",
+                    "score": 55.451249999999995,
+                    "source": "validation/67/67535c8213ee48cdc89dee977a327b008c281c843c1f76f04c33cd56eb6e3159.md",
+                    "title": "James Franco",
+                    "preview": "James Edward Franco (born April 19, 1978) is an American actor, director, screenwriter, and producer. For his role in \"127 Hours\" (2010), Franco was nominated for an Academy Award for Best Actor. He is known for his roles in live-action films such as \"Milk\" (2008), \"Pineapple Exp",
+                    "entities": [
+                      "Academy Award",
+                      "Apes",
+                      "Best Actor",
+                      "Disaster Artist",
+                      "End",
+                      "Franco",
+                      "Great",
+                      "Hours",
+                      "James Edward Franco",
+                      "Little Prince",
+                      "Man",
+                      "Milk",
+                      "Pineapple Express",
+                      "Planet",
+                      "Powerful",
+                      "Rise",
+                      "Sam Raimi",
+                      "Sausage Party",
+                      "Spider",
+                      "Spring Breakers",
+                      "This Is"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/6c/6c7938b52974840188db22582108cd8d121d759c2a3fbed68ea36ff67c23096b.md#p1",
+                    "score": 43.567499999999995,
+                    "source": "validation/6c/6c7938b52974840188db22582108cd8d121d759c2a3fbed68ea36ff67c23096b.md",
+                    "title": "Oz the Great and Powerful",
+                    "preview": "Oz the Great and Powerful is a 2013 American fantasy adventure film directed by Sam Raimi and produced by Joe Roth, from a screenplay written by David Lindsay-Abaire and Mitchell Kapner. The film stars James Franco, Michelle Williams, Rachel Weisz and Mila Kunis, with Zach Braff,",
+                    "entities": [
+                      "Abaire",
+                      "Based",
+                      "Bill Cobbs",
+                      "David Lindsay",
+                      "Evanora",
+                      "Frank Baum",
+                      "Glinda",
+                      "Goldwyn",
+                      "Great",
+                      "James Franco",
+                      "Joe Roth",
+                      "Joey King",
+                      "Land",
+                      "Mayer",
+                      "Metro",
+                      "Michelle Williams",
+                      "Mila Kunis",
+                      "Mitchell Kapner",
+                      "Oscar",
+                      "Oscar Diggs",
+                      "Powerful",
+                      "Rachel Weisz",
+                      "Sam Raimi",
+                      "Theodora",
+                      "Tony Cox",
+                      "Wizard",
+                      "Zach Braff"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/34/345c019479a894a7b49465c07e87475f3230296d8f32784514aa735fd85d4d12.md#p1",
+                    "score": 38.745000000000005,
+                    "source": "validation/34/345c019479a894a7b49465c07e87475f3230296d8f32784514aa735fd85d4d12.md",
+                    "title": "Grant Curtis",
+                    "preview": "Grant Curtis is a film producer, who has worked with director Sam Raimi on \"The Gift\", \"Drag Me To Hell\", the \"Spider-Man\" films and \"Oz the Great and Powerful\". He grew up in the rural Missouri town of Warrensburg. Curtis received a master's degree in Mass Communication in 1997 ",
+                    "entities": [
+                      "And God Stepped Aside",
+                      "Central Missouri",
+                      "CMSU",
+                      "Curtis",
+                      "Drag Me To Hell",
+                      "France",
+                      "Gift",
+                      "Grant Curtis",
+                      "Great",
+                      "Los Angeles",
+                      "Man",
+                      "Mass Communication",
+                      "Missouri",
+                      "Not",
+                      "Paris",
+                      "Powerful",
+                      "Raimi",
+                      "Sam Raimi",
+                      "Spider",
+                      "UCM",
+                      "Warrensburg"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/9a/9a75289f4df540a099f0bb192ea4fdd24070e8bcf8dc0b8af07346d65523ce11.md#p1",
+                    "score": 31.15249999999999,
+                    "source": "validation/9a/9a75289f4df540a099f0bb192ea4fdd24070e8bcf8dc0b8af07346d65523ce11.md",
+                    "title": "Polyxenidas",
+                    "preview": "Polyxenidas a Rhodian general and admiral, who was exiled from his native country, and entered the service of Antiochus III the Great, king of Seleucid Empire. We first find him mentioned in 209 BC, when he commanded a body of Cretans mercenaries during the expedition of Antiochu",
+                    "entities": [
+                      "Antiochus",
+                      "Antiochus III",
+                      "Chalcis",
+                      "Corycus",
+                      "Cretans",
+                      "Delos",
+                      "Ephesus",
+                      "Eudamus",
+                      "Eumenes",
+                      "Eumenes II",
+                      "Gaius Livius Salinator",
+                      "Great",
+                      "Greece",
+                      "Having",
+                      "Hellespont",
+                      "Here",
+                      "Hyrcania",
+                      "Ionian",
+                      "Livius",
+                      "Lucius Aemilius Regillus",
+                      "Lycia",
+                      "Magnesia",
+                      "Menippus",
+                      "Myonessus",
+                      "Patara",
+                      "Pausistratus",
+                      "Pergamon",
+                      "Polyxenidas",
+                      "Rhodian",
+                      "Rhodians",
+                      "Roman",
+                      "Rome",
+                      "Samos",
+                      "Seleucid Empire",
+                      "Soon",
+                      "Syria",
+                      "Syrian",
+                      "Teos",
+                      "Thermopylae",
+                      "Though"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/eb/eb939492a1ac0e9f8eed66cd67ec1207b685a963d7ba5652c4b439a716debc9a.md#p1",
+                    "score": 30.674999999999997,
+                    "source": "validation/eb/eb939492a1ac0e9f8eed66cd67ec1207b685a963d7ba5652c4b439a716debc9a.md",
+                    "title": "James Chinlund",
+                    "preview": "James Chinlund (born March 17, 1971) was born and raised in New York City. He studied Fine Art at CalArts in Los Angeles, with a focus on sculpture and large scale installation work. After graduating, Chinlund returned to New York and started his career in film, first as a carpen",
+                    "entities": [
+                      "Absolut World",
+                      "AICP",
+                      "Apes",
+                      "Art Director",
+                      "Art Directors Guild",
+                      "Auto Focus",
+                      "Avengers",
+                      "Chinlund",
+                      "Collaborators",
+                      "Darren Aronofsky",
+                      "Dawn",
+                      "Dream",
+                      "Fine Art",
+                      "Fountain",
+                      "Fredrik Bond",
+                      "Guild Award",
+                      "Gus Van Sant",
+                      "Harmony Korine",
+                      "Hour",
+                      "Inez",
+                      "James Chinlund",
+                      "Lamsweerde",
+                      "Lance Acord",
+                      "Marvel",
+                      "Matt Reeves",
+                      "Paul Schrader",
+                      "Planet",
+                      "Production Designer",
+                      "Requiem",
+                      "Rupert Sanders",
+                      "Saturn Award",
+                      "Spike Jonze",
+                      "Spike Lee",
+                      "Storytelling",
+                      "Todd Solondz",
+                      "Vinoodh Matadin"
+                    ]
+                  }
+                ],
+                "total_candidates": 5
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-43c58ade-1c5b-421c-9c94-8428242e7c19",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "b539b966-2cc3-4b11-8255-e7cc8a030670",
+      "timestamp": 1796209143.633794
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The question cannot be answered from the retrieved evidence.\n\nNo information is provided about the release dates of either film. The question cannot be answered from the passages."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 50,
+        "prompt_token_count": 3106,
+        "total_token_count": 3156
+      },
+      "invocation_id": "e-43c58ade-1c5b-421c-9c94-8428242e7c19",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "1f74e7d5-f1f6-4bc3-ae6c-30cebb3780b1",
+      "timestamp": 1796209259.451652
+    }
+  ]
+}

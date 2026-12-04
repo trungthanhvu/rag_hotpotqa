@@ -1,0 +1,500 @@
+{
+  "question_id": 17,
+  "try": 1,
+  "session_id": "4c7f783f-8bb0-4162-9035-3397b909adac",
+  "latency_s": 367.467,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_jh0q1jw9",
+              "args": {
+                "prompt": "What was the occupation of the man who founded the Huffman Historic District which is a part of the Historic Inner East neighborhood in Dayton, Ohio, Unoited States?"
+              },
+              "name": "key_word"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 48,
+        "prompt_token_count": 1834,
+        "total_token_count": 1882
+      },
+      "invocation_id": "e-3f9578ee-59ab-4625-b896-be294994a53c",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "91fb8299-a3b7-479c-8ed4-6f99c4cff3be",
+      "timestamp": 1796122263.079117
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_jh0q1jw9",
+              "name": "key_word",
+              "response": {
+                "result": [
+                  "Huffman",
+                  "Historic",
+                  "District",
+                  "Dayton",
+                  "Ohio",
+                  "United",
+                  "States"
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-3f9578ee-59ab-4625-b896-be294994a53c",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "61926728-542f-4ea0-a078-f9f175778b83",
+      "timestamp": 1796122270.293531
+    },
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_95nlosva",
+              "args": {
+                "query": "occupation of man who founded Huffman Historic District Dayton Ohio",
+                "keywords": "['Huffman', 'Historic', 'District', 'Dayton', 'Ohio', 'United', 'States']"
+              },
+              "name": "read_catalog"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 55,
+        "prompt_token_count": 799,
+        "total_token_count": 854
+      },
+      "invocation_id": "e-3f9578ee-59ab-4625-b896-be294994a53c",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "53e8fdb6-537c-404a-8a29-4562ca7019e9",
+      "timestamp": 1796122347.5673978
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_95nlosva",
+              "name": "read_catalog",
+              "response": {
+                "mode": "query",
+                "file_path": null,
+                "query": "occupation of man who founded Huffman Historic District Dayton Ohio",
+                "part_count_scanned": 3,
+                "result_count": 0,
+                "results": []
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-3f9578ee-59ab-4625-b896-be294994a53c",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "a3213b93-64e4-4ff7-a722-9b818b79c899",
+      "timestamp": 1796122348.443707
+    },
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_9bo288ny",
+              "args": {
+                "top_k": 5,
+                "query": "What was the occupation of the man who founded the Huffman Historic District which is a part of the Historic Inner East neighborhood in Dayton, Ohio, Unoited States?",
+                "keywords": "['Huffman', 'Historic', 'District', 'Dayton', 'Ohio', 'United', 'States']"
+              },
+              "name": "hybrid_rrf_search"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 82,
+        "prompt_token_count": 909,
+        "total_token_count": 991
+      },
+      "invocation_id": "e-3f9578ee-59ab-4625-b896-be294994a53c",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "415b0484-efe9-4558-8955-8f51258ac2f2",
+      "timestamp": 1796122464.774718
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_9bo288ny",
+              "name": "hybrid_rrf_search",
+              "response": {
+                "query": "What was the occupation of the man who founded the Huffman Historic District which is a part of the Historic Inner East neighborhood in Dayton, Ohio, Unoited States?",
+                "keywords": [
+                  "Huffman",
+                  "Historic",
+                  "District",
+                  "Dayton",
+                  "Ohio",
+                  "United",
+                  "States"
+                ],
+                "top_k": 5,
+                "semantic_top_k": 5,
+                "rrf_k": 60,
+                "total_candidates": 24,
+                "total_semantic_passages": 5,
+                "total_lexical_paragraphs": 66,
+                "result": [
+                  {
+                    "text": "The Historic Inner East neighborhood is located in Dayton, Ohio, United States. The neighborhood boundaries include two historic districts: Saint Anne's Hill Historic District and Huffman Historic District. The neighborhood has a population of a little over 3,000 (as of 2010 census).",
+                    "metadata": {
+                      "source": "validation/47/473cb7521676556ff69d527a6a6d975c1b5078835dd9f9cb46a79f6605ce2d57.md",
+                      "title": "Historic Inner East, Dayton, Ohio"
+                    },
+                    "fused_score": 0.11475409836065575,
+                    "evidence": {
+                      "semantic": {
+                        "rank": null,
+                        "score": null
+                      },
+                      "lexical": {
+                        "ranks": {
+                          "Huffman": 1,
+                          "Historic": 1,
+                          "District": 1,
+                          "Dayton": 1,
+                          "Ohio": 1,
+                          "United": 1,
+                          "States": 1
+                        },
+                        "line_numbers": {
+                          "Huffman": [
+                            3
+                          ],
+                          "Historic": [
+                            3
+                          ],
+                          "District": [
+                            3
+                          ],
+                          "Dayton": [
+                            3
+                          ],
+                          "Ohio": [
+                            3
+                          ],
+                          "United": [
+                            3
+                          ],
+                          "States": [
+                            3
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "text": "The Huffman Historic District is a historic neighborhood in eastern Dayton, Ohio, United States. Formed at the end of the nineteenth century primarily by a wealthy businessman, it has long been home to people of many different occupations and numerous places on the social ladder. After seeing very few changes throughout the twentieth century, it was named a historic site in the 1980s.",
+                    "metadata": {
+                      "source": "validation/61/61c984832c17016645c38719659aa933093a37c98810c22caa6f23e5eb557b44.md",
+                      "title": "Huffman Historic District"
+                    },
+                    "fused_score": 0.11290322580645161,
+                    "evidence": {
+                      "semantic": {
+                        "rank": null,
+                        "score": null
+                      },
+                      "lexical": {
+                        "ranks": {
+                          "Huffman": 2,
+                          "Historic": 2,
+                          "District": 2,
+                          "Dayton": 2,
+                          "Ohio": 2,
+                          "United": 2,
+                          "States": 2
+                        },
+                        "line_numbers": {
+                          "Huffman": [
+                            3
+                          ],
+                          "Historic": [
+                            3
+                          ],
+                          "District": [
+                            3
+                          ],
+                          "Dayton": [
+                            3
+                          ],
+                          "Ohio": [
+                            3
+                          ],
+                          "United": [
+                            3
+                          ],
+                          "States": [
+                            3
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "text": "The Central Avenue Historic District is a small segment of the larger Grafton Hill neighborhood of Dayton, Ohio, United States. Composed of just two blocks near the border between Grafton Hill and Dayton View, the historic district comprises a cohesive collection of houses dating primarily from the turn of the 20th century, and it has been named a historic site.",
+                    "metadata": {
+                      "source": "validation/64/6490a17620c68092982bc947975aafa7d95703a7bc2932fa0262bb989e487c6a.md",
+                      "title": "Central Avenue Historic District (Dayton, Ohio)"
+                    },
+                    "fused_score": 0.09449404761904762,
+                    "evidence": {
+                      "semantic": {
+                        "rank": null,
+                        "score": null
+                      },
+                      "lexical": {
+                        "ranks": {
+                          "Historic": 4,
+                          "District": 3,
+                          "Dayton": 4,
+                          "Ohio": 4,
+                          "United": 3,
+                          "States": 3
+                        },
+                        "line_numbers": {
+                          "Historic": [
+                            3
+                          ],
+                          "District": [
+                            3
+                          ],
+                          "Dayton": [
+                            3
+                          ],
+                          "Ohio": [
+                            3
+                          ],
+                          "United": [
+                            3
+                          ],
+                          "States": [
+                            3
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "text": "Saint Anne's Hill Historic District is part of the Historic Inner East neighborhood in Dayton, Ohio, United States. St. Anne's Hill constitutes a grouping of both vernacular and high style Victorian residences which date roughly from 1860 to the early 20th century. The neighborhood is significant for its German heritage.",
+                    "metadata": {
+                      "source": "validation/99/9995401ce6083c3908c68b9cef470c6b7d557c7d49db14d6f0050f67d695e70d.md",
+                      "title": "Saint Anne's Hill Historic District"
+                    },
+                    "fused_score": 0.09302884615384616,
+                    "evidence": {
+                      "semantic": {
+                        "rank": null,
+                        "score": null
+                      },
+                      "lexical": {
+                        "ranks": {
+                          "Historic": 5,
+                          "District": 4,
+                          "Dayton": 5,
+                          "Ohio": 5,
+                          "United": 4,
+                          "States": 4
+                        },
+                        "line_numbers": {
+                          "Historic": [
+                            3
+                          ],
+                          "District": [
+                            3
+                          ],
+                          "Dayton": [
+                            3
+                          ],
+                          "Ohio": [
+                            3
+                          ],
+                          "United": [
+                            3
+                          ],
+                          "States": [
+                            3
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "text": "Center Street Historic District is a historic district in Ashland, Ohio, United States. Placed on the National Register of Historic Places in 1976 with a boundary increase that took place in 1992, Center Street features Victorian homes built in the late 19th and early 20th centuries. The district is established between Town Creek and Vernon Avenue on the east side of Center Street and between the theater and Morgan Avenue on the west side. Once known as Huron Road, Center Street runs current with Ohio State Route 511 and Ohio State Route 60, which travels the entire length of Ohio. The Center Street Historic District Association is the homeowners' association for the district.",
+                    "metadata": {
+                      "source": "validation/c2/c2577ce3348067bcb45442266ed12695f10c63ffca527413f5b8f4809a7e5f6d.md",
+                      "title": "Center Street Historic District (Ashland, Ohio)"
+                    },
+                    "fused_score": 0.07645687645687646,
+                    "evidence": {
+                      "semantic": {
+                        "rank": null,
+                        "score": null
+                      },
+                      "lexical": {
+                        "ranks": {
+                          "Historic": 6,
+                          "District": 5,
+                          "Ohio": 6,
+                          "United": 5,
+                          "States": 5
+                        },
+                        "line_numbers": {
+                          "Historic": [
+                            3
+                          ],
+                          "District": [
+                            3
+                          ],
+                          "Ohio": [
+                            3
+                          ],
+                          "United": [
+                            3
+                          ],
+                          "States": [
+                            3
+                          ]
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-3f9578ee-59ab-4625-b896-be294994a53c",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "27a52297-1242-4804-83ad-aaaec3fee245",
+      "timestamp": 1796122692.781193
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The question cannot be answered from the passages.\n\nThere are no passages provided to establish the occupation of the man who founded the Huffman Historic District."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 25,
+        "prompt_token_count": 2465,
+        "total_token_count": 2490
+      },
+      "invocation_id": "e-3f9578ee-59ab-4625-b896-be294994a53c",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "9efee4f4-89d6-4d6f-9504-98bcc43f2dbc",
+      "timestamp": 1796122751.2090309
+    }
+  ]
+}

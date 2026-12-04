@@ -1,0 +1,883 @@
+{
+  "question_id": 20,
+  "try": 1,
+  "session_id": "7378cf38-9bb7-4ced-8586-e0860b3618df",
+  "latency_s": 405.456,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_yi1af4s6",
+              "args": {
+                "prompt": "Ellesmere Port Town Football Club are currently members of what English football league whose current principal sponsor is Carlsberg?"
+              },
+              "name": "key_word"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 40,
+        "prompt_token_count": 1456,
+        "total_token_count": 1496
+      },
+      "invocation_id": "e-15d708fd-fb9e-4d92-a1c3-256d52f4c4b1",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "3441cd84-517b-4d9c-a57b-b36fae5d572a",
+      "timestamp": 1796118159.023223
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_yi1af4s6",
+              "name": "key_word",
+              "response": {
+                "result": [
+                  "Ellesmere",
+                  "Port",
+                  "Town",
+                  "Football",
+                  "Club",
+                  "Carlsberg"
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-15d708fd-fb9e-4d92-a1c3-256d52f4c4b1",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "ec00918a-e2b4-4740-959b-d13656f40a83",
+      "timestamp": 1796118207.181211
+    },
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_53ohgvht",
+              "args": {
+                "query": "Ellesmere Port Town Football Club English football league Carlsberg",
+                "keywords": [
+                  "Ellesmere",
+                  "Port",
+                  "Town",
+                  "Football",
+                  "Club",
+                  "Carlsberg"
+                ]
+              },
+              "name": "read_catalog"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 55,
+        "prompt_token_count": 685,
+        "total_token_count": 740
+      },
+      "invocation_id": "e-15d708fd-fb9e-4d92-a1c3-256d52f4c4b1",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "7cee5ed7-ca21-4d1d-9e31-39b3685453c1",
+      "timestamp": 1796118269.5251431
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_53ohgvht",
+              "name": "read_catalog",
+              "response": {
+                "mode": "query",
+                "file_path": null,
+                "query": "Ellesmere Port Town Football Club English football league Carlsberg",
+                "part_count_scanned": 3,
+                "result_count": 0,
+                "results": []
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-15d708fd-fb9e-4d92-a1c3-256d52f4c4b1",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "d0410afb-bdb9-4a14-8722-750324e28e60",
+      "timestamp": 1796118269.84378
+    },
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_g4qhc1a4",
+              "args": {
+                "keywords": [
+                  "Ellesmere",
+                  "Port",
+                  "Town",
+                  "Football",
+                  "Club",
+                  "Carlsberg"
+                ],
+                "query": "Ellesmere Port Town Football Club English football league Carlsberg"
+              },
+              "name": "ranked_keyword_search"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 56,
+        "prompt_token_count": 792,
+        "total_token_count": 848
+      },
+      "invocation_id": "e-15d708fd-fb9e-4d92-a1c3-256d52f4c4b1",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "d62399c7-ed68-4195-ad56-040ef8772985",
+      "timestamp": 1796118319.001195
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_g4qhc1a4",
+              "name": "ranked_keyword_search",
+              "response": {
+                "matches": {
+                  "Ellesmere": [
+                    {
+                      "path": "validation/66/66182da2e4d9828906404099c4dd62c8914c0230a53db51e91f3394d67ef906f.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Ellesmere Port Town F.C.",
+                      "snippets": [
+                        "Ellesmere Port Town Football Club is a football club based in Ellesmere Port, Cheshire, England. They are currently members of the West Cheshire League Division Two and play at Dunkirk Lane."
+                      ]
+                    },
+                    {
+                      "path": "validation/78/78f36e7b92677ae9763307e3b2cb6f0d2be168b63a2bcd581f5d65c66fa375dc.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Vauxhall Motors F.C.",
+                      "snippets": [
+                        "Vauxhall Motors Football Club is a football club based in Ellesmere Port, Cheshire, England. The club are currently members of the West Cheshire League Division One and play at Rivacre Park."
+                      ]
+                    },
+                    {
+                      "path": "validation/ba/ba40a613690de877709f9ca21270ecf8f24bbbde9e08d9757a0c463b17ab56b3.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Alf Bellis",
+                      "snippets": [
+                        "Alfred Bellis (8 October 1920 – 28 April 2013) was an English footballer who played at outside left in the Football League for Port Vale, Bury, Swansea Town, and Chesterfield. He also played for Ellesmere Port Town, Rochdale, Notts County, Manchester United and Manchester City during World War II."
+                      ]
+                    },
+                    {
+                      "path": "validation/0a/0a8a577e14ecde31703c668ee70a5998d876a3005c64e9cc4a9c867de6efc9ee.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Backford Cross",
+                      "snippets": [
+                        "Backford Cross is a village on the Wirral Peninsula, Cheshire, England. It is a suburb of the town of Ellesmere Port and part of Cheshire West and Chester. Backford Cross is located around the A41/A5117 junction, south of Great Sutton and about 1.5 mi north of the village of Backford, near Chester. Backford Cross is largely made up of residential homes built from 1990 onwards and serves as a commuter village to Ellesmere Port and Chester, although inhabitants show no allegiance to either locality. The area is split between postcode districts, with parts of the village in Great Sutton, Ellesmere Port CH66 and other areas in Backford, Chester CH1."
+                      ]
+                    },
+                    {
+                      "path": "validation/32/32e5afdca6e9122b869d65b6dc82e893f9d7e063c715337c2a043d6a8645cf0d.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Strawberry Park, Cheshire",
+                      "snippets": [
+                        "Strawberry Park and Strawberry Fields are suburbs in the town of Ellesmere Port, Cheshire West and Chester. They are located to the south of Hope Farm and to the west of Backford Cross."
+                      ]
+                    },
+                    {
+                      "path": "validation/b0/b03e6a762a6a3a3e971efb8f464a128024c0425d5c09544404cd76f2a6a244d9.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Port Sunlight railway station",
+                      "snippets": [
+                        "Port Sunlight railway station serves the Port Sunlight area of the Wirral, England, a model village built for the workers of the nearby Lever Brothers soap factory. The station is situated on the Chester and Ellesmere Port branches of the Wirral Line, part of the Merseyrail network."
+                      ]
+                    },
+                    {
+                      "path": "validation/bf/bf8daa2e1f063a6b80200b21346713415cace420eeadfc92c86d9980cc17168a.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "SY postcode area",
+                      "snippets": [
+                        "The SY postcode area, also known as the Shrewsbury postcode area, is a group of postcode districts primarily around Shrewsbury, but also covering Aberystwyth, Bishop's Castle, Borth, Bow Street, Bucknell, Caersws, Church Stretton, Craven Arms, Ellesmere, Llanbrynmair, Llandinam, Llanfechain, Llanfyllin, Llanidloes, Llanon, Llanrhystud, Llansanffraid, Llanymynech, Ludlow, Lydbury North, Machynlleth, Malpas, Meifod, Montgomery, Newtown, Oswestry, Talybont, Tregaron, Welshpool, Whitchurch and Ystrad Meurig. Despite being centred on the large English town of Shrewsbury, more than half of the postcode area is in Wales."
+                      ]
+                    },
+                    {
+                      "path": "validation/2e/2e11fe060befa32b543d6b0f249939a9cb9fadf82d668a63928116b121eeed80.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Eureka, Nunavut",
+                      "snippets": [
+                        "Eureka is a small research base on Fosheim Peninsula, Ellesmere Island, Qikiqtaaluk Region, in the Canadian territory of Nunavut. It is located on the north side of Slidre Fiord, which enters Eureka Sound farther west. It is the third-northernmost permanent research community in the world. The only two farther north are Alert, which is also on Ellesmere Island, and Nord, in Greenland. Eureka has the lowest average annual temperature and the lowest amount of precipitation of any weather station in Canada."
+                      ]
+                    },
+                    {
+                      "path": "validation/fc/fca55ca947ce1d7a98ea1daad0b776427b66fefd95bf7d064f3602f6f3a8d828.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Patrick Mullings",
+                      "snippets": [
+                        "Patrick \"Schoolboy\" Mullings ( (1970--) 19 1970 (age 47 ) ) born in Harlesden is an English amateur bantamweight and professional super bantam/feather/super featherweight boxer of the 1990s and 2000s, who as an amateur was the runner-up for the 1990 Amateur Boxing Association of England (ABAE) bantamweight title, against Paul Lloyd (Vauxhall Motors ABC (Ellesmere Port)), and won the 1992 Amateur Boxing Association of England (ABAE) bantamweight title, against Michael Alldis (Crawley ABC), boxing out of St Patricks ABC, and as a professional won the World Boxing Council (WBC) International super bantamweight title, International Boxing Organization (IBO) super bantamweight title, BBBofC (BBBofC) British super bantamweight title, International Boxing Organization (IBO) Inter-Continental super bantamweight title, and Commonwealth featherweight title, and was a challenger for the BBBofC Southern Area super bantamweight title against Spencer Oliver, and International Boxing Organization super bantamweight title against Simon Ramoni, his professional fighting weight varied from 119 lb , i.e. bantamweight to 127 lb , i.e. super featherweight. Patrick Mullings was managed by Frank Maloney."
+                      ]
+                    },
+                    {
+                      "path": "validation/02/02649e96b257e9d616c6ee85685a307724af16d5f2f214f0fa4a4560f69ccd82.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Bridgewater Collieries",
+                      "snippets": [
+                        "Bridgewater Collieries originated from the coal mines on the Manchester Coalfield in Worsley in the historic county of Lancashire owned by Francis Egerton, 3rd Duke of Bridgewater in the second half of the 18th century. After the Duke's death in 1803 his estate was managed by the Bridgewater Trustees until the 3rd Earl of Ellesmere inherited the estates in 1903. Bridgewater Collieries was formed in 1921 by the 4th Earl. The company merged with other prominent mining companies to form Manchester Collieries in 1929."
+                      ]
+                    }
+                  ],
+                  "Port": [
+                    {
+                      "path": "validation/66/66182da2e4d9828906404099c4dd62c8914c0230a53db51e91f3394d67ef906f.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Ellesmere Port Town F.C.",
+                      "snippets": [
+                        "Ellesmere Port Town Football Club is a football club based in Ellesmere Port, Cheshire, England. They are currently members of the West Cheshire League Division Two and play at Dunkirk Lane."
+                      ]
+                    },
+                    {
+                      "path": "validation/78/78f36e7b92677ae9763307e3b2cb6f0d2be168b63a2bcd581f5d65c66fa375dc.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Vauxhall Motors F.C.",
+                      "snippets": [
+                        "Vauxhall Motors Football Club is a football club based in Ellesmere Port, Cheshire, England. The club are currently members of the West Cheshire League Division One and play at Rivacre Park."
+                      ]
+                    },
+                    {
+                      "path": "validation/ba/ba40a613690de877709f9ca21270ecf8f24bbbde9e08d9757a0c463b17ab56b3.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Alf Bellis",
+                      "snippets": [
+                        "Alfred Bellis (8 October 1920 – 28 April 2013) was an English footballer who played at outside left in the Football League for Port Vale, Bury, Swansea Town, and Chesterfield. He also played for Ellesmere Port Town, Rochdale, Notts County, Manchester United and Manchester City during World War II."
+                      ]
+                    },
+                    {
+                      "path": "validation/0a/0a8a577e14ecde31703c668ee70a5998d876a3005c64e9cc4a9c867de6efc9ee.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Backford Cross",
+                      "snippets": [
+                        "Backford Cross is a village on the Wirral Peninsula, Cheshire, England. It is a suburb of the town of Ellesmere Port and part of Cheshire West and Chester. Backford Cross is located around the A41/A5117 junction, south of Great Sutton and about 1.5 mi north of the village of Backford, near Chester. Backford Cross is largely made up of residential homes built from 1990 onwards and serves as a commuter village to Ellesmere Port and Chester, although inhabitants show no allegiance to either locality. The area is split between postcode districts, with parts of the village in Great Sutton, Ellesmere Port CH66 and other areas in Backford, Chester CH1."
+                      ]
+                    },
+                    {
+                      "path": "validation/32/32e5afdca6e9122b869d65b6dc82e893f9d7e063c715337c2a043d6a8645cf0d.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Strawberry Park, Cheshire",
+                      "snippets": [
+                        "Strawberry Park and Strawberry Fields are suburbs in the town of Ellesmere Port, Cheshire West and Chester. They are located to the south of Hope Farm and to the west of Backford Cross."
+                      ]
+                    },
+                    {
+                      "path": "validation/b0/b03e6a762a6a3a3e971efb8f464a128024c0425d5c09544404cd76f2a6a244d9.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Port Sunlight railway station",
+                      "snippets": [
+                        "Port Sunlight railway station serves the Port Sunlight area of the Wirral, England, a model village built for the workers of the nearby Lever Brothers soap factory. The station is situated on the Chester and Ellesmere Port branches of the Wirral Line, part of the Merseyrail network."
+                      ]
+                    },
+                    {
+                      "path": "validation/06/0610f686339e3399cbfaa5756588dd933a71806a842b02bd4e6d7e205eef2041.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Port Adelaide Football Club",
+                      "snippets": [
+                        "The Port Adelaide Football Club is a professional Australian rules football club based in Alberton, Port Adelaide, South Australia. The club's senior team plays in the Australian Football League (AFL) under the nickname Power, whilst its reserves and development teams compete in the South Australian National Football League (SANFL) under the nickname Magpies. Port Adelaide is the oldest professional sporting club in South Australia and the fifth-oldest club in the AFL. Since the club's first game on 24 May 1870, the club has won 36 South Australian league premierships, including six in a row. The club also won the Champions of Australia competition on a record four occasions. In 1997, the club joined the Australian Football League as the only pre-existing non-Victorian club—and subsequently added the 2004 AFL premiership to its achievements."
+                      ]
+                    },
+                    {
+                      "path": "validation/a4/a4d6d315e823d8a71b74a4a3c7b25402231583236b95391c3f8c080af8bd0267.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Geof Motley",
+                      "snippets": [
+                        "Geof Motley OAM is a former Australian rules footballer and coach who played for South Australian National Football League (SANFL) side Port Adelaide. Motley was born near Alberton Oval, the home ground of the Port Adelaide Football Club, and grew up supporting Port Adelaide."
+                      ]
+                    },
+                    {
+                      "path": "validation/f5/f5031dea029c15e46f30ff0c69168b0fc768647fb78102dc332ecfe554b3b5fd.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Norwood–Port Adelaide rivalry",
+                      "snippets": [
+                        "The Norwood–Port Adelaide rivalry is Australian rules football's oldest and one of its most intense rivalries. It is contested between the Norwood Football Club and the Port Adelaide Football Club. Together Port Adelaide (36) and Norwood (30) have won 66 South Australian National Football League (SANFL) premierships since the founding of the competition in 1878. As the SANFL competition has been suspended due to war, only 132 seasons have been played, therefore together Norwood and Port Adelaide have won exactly half of all SANFL premierships awarded. The two clubs have met in finals 50 times with 17 of those grand finals including 2 war-time grand finals."
+                      ]
+                    },
+                    {
+                      "path": "validation/49/490a08e8014e477f7eb2b8ceb634bd148f176b34a2e5110fac5d8022a77811f3.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Rekeil Pyke",
+                      "snippets": [
+                        "Rekeil Leshaun Pyke (born 1 September 1997) is an English professional footballer who plays as a forward for League Two club Port Vale, on loan from Premier League club Huddersfield Town."
+                      ]
+                    }
+                  ],
+                  "Town": [
+                    {
+                      "path": "validation/66/66182da2e4d9828906404099c4dd62c8914c0230a53db51e91f3394d67ef906f.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Ellesmere Port Town F.C.",
+                      "snippets": [
+                        "Ellesmere Port Town Football Club is a football club based in Ellesmere Port, Cheshire, England. They are currently members of the West Cheshire League Division Two and play at Dunkirk Lane."
+                      ]
+                    },
+                    {
+                      "path": "validation/ff/ff5548ef7866adca18efe55ac089a4a2ba77b1e2514629873b3b0250ea1a4aa4.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Biggleswade Town F.C.",
+                      "snippets": [
+                        "Biggleswade Town Football Club is a football club based in Biggleswade, Bedfordshire, England. The club are currently members of the Southern League Premier Division and play at the Carlsberg Stadium."
+                      ]
+                    },
+                    {
+                      "path": "validation/ba/ba40a613690de877709f9ca21270ecf8f24bbbde9e08d9757a0c463b17ab56b3.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Alf Bellis",
+                      "snippets": [
+                        "Alfred Bellis (8 October 1920 – 28 April 2013) was an English footballer who played at outside left in the Football League for Port Vale, Bury, Swansea Town, and Chesterfield. He also played for Ellesmere Port Town, Rochdale, Notts County, Manchester United and Manchester City during World War II."
+                      ]
+                    },
+                    {
+                      "path": "validation/24/24fd79c419290cd93e6696a81fa4e38ed38c6497ab25d846c1075f0819a0d298.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Luton Town L.F.C.",
+                      "snippets": [
+                        "Luton Town Ladies Football Club was founded in 1997 and formed a partnership with its male counterpart, Luton Town F.C. in 2000. The club is currently a member of the FA Women's Premier League South East Division One and play home matches at The Carlsberg Stadium, home of Biggleswade Town F.C."
+                      ]
+                    },
+                    {
+                      "path": "validation/0a/0a8a577e14ecde31703c668ee70a5998d876a3005c64e9cc4a9c867de6efc9ee.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Backford Cross",
+                      "snippets": [
+                        "Backford Cross is a village on the Wirral Peninsula, Cheshire, England. It is a suburb of the town of Ellesmere Port and part of Cheshire West and Chester. Backford Cross is located around the A41/A5117 junction, south of Great Sutton and about 1.5 mi north of the village of Backford, near Chester. Backford Cross is largely made up of residential homes built from 1990 onwards and serves as a commuter village to Ellesmere Port and Chester, although inhabitants show no allegiance to either locality. The area is split between postcode districts, with parts of the village in Great Sutton, Ellesmere Port CH66 and other areas in Backford, Chester CH1."
+                      ]
+                    },
+                    {
+                      "path": "validation/32/32e5afdca6e9122b869d65b6dc82e893f9d7e063c715337c2a043d6a8645cf0d.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Strawberry Park, Cheshire",
+                      "snippets": [
+                        "Strawberry Park and Strawberry Fields are suburbs in the town of Ellesmere Port, Cheshire West and Chester. They are located to the south of Hope Farm and to the west of Backford Cross."
+                      ]
+                    },
+                    {
+                      "path": "validation/49/490a08e8014e477f7eb2b8ceb634bd148f176b34a2e5110fac5d8022a77811f3.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Rekeil Pyke",
+                      "snippets": [
+                        "Rekeil Leshaun Pyke (born 1 September 1997) is an English professional footballer who plays as a forward for League Two club Port Vale, on loan from Premier League club Huddersfield Town."
+                      ]
+                    },
+                    {
+                      "path": "validation/96/962fd8fbfd57983859716888f1cc2369d5a99479079330c0efd0cb46ea756ba6.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Roy Pritchard",
+                      "snippets": [
+                        "Roy Thomas Pritchard (9 May 1925 – January 1993) was an English footballer who played 247 league games at full back in the Football League for Wolverhampton Wanderers, Aston Villa, Notts County, and Port Vale. He also played war-time football for Wolves, Mansfield Town, Notts County, Swindon Town and Walsall, and later played Southern League football for Wellington Town. He won the Fourth Division title with Port Vale in 1958–59, and won both the FA Cup with Wolves in 1949, as well as the First Division title in 1953–54."
+                      ]
+                    },
+                    {
+                      "path": "validation/44/44d14c1f879da81dc747b32c5160269a1390801b93728740f84c0ee9ad01fb48.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Tiverton Town F.C.",
+                      "snippets": [
+                        "Tiverton Town Football Club are an English football club based in Tiverton, Devon. The club are currently members of the Southern Football League Premier Division and play at Ladysmead."
+                      ]
+                    },
+                    {
+                      "path": "validation/ff/ff5d3440867ab65fdac6f97259ea7656146cfaba02ee2bed7c663d760e00811b.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Cromer Town F.C.",
+                      "snippets": [
+                        "Cromer Town Football Club is an English football club based in Cromer, Norfolk. The club are currently members of the Anglian Combination Division One and play at Cabbell Park. The current club was established in 1997 by a merger of the original Cromer Town and Madra United."
+                      ]
+                    }
+                  ],
+                  "Football": [
+                    {
+                      "path": "validation/66/66182da2e4d9828906404099c4dd62c8914c0230a53db51e91f3394d67ef906f.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Ellesmere Port Town F.C.",
+                      "snippets": [
+                        "Ellesmere Port Town Football Club is a football club based in Ellesmere Port, Cheshire, England. They are currently members of the West Cheshire League Division Two and play at Dunkirk Lane."
+                      ]
+                    },
+                    {
+                      "path": "validation/78/78f36e7b92677ae9763307e3b2cb6f0d2be168b63a2bcd581f5d65c66fa375dc.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Vauxhall Motors F.C.",
+                      "snippets": [
+                        "Vauxhall Motors Football Club is a football club based in Ellesmere Port, Cheshire, England. The club are currently members of the West Cheshire League Division One and play at Rivacre Park."
+                      ]
+                    },
+                    {
+                      "path": "validation/ff/ff5548ef7866adca18efe55ac089a4a2ba77b1e2514629873b3b0250ea1a4aa4.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Biggleswade Town F.C.",
+                      "snippets": [
+                        "Biggleswade Town Football Club is a football club based in Biggleswade, Bedfordshire, England. The club are currently members of the Southern League Premier Division and play at the Carlsberg Stadium."
+                      ]
+                    },
+                    {
+                      "path": "validation/ba/ba40a613690de877709f9ca21270ecf8f24bbbde9e08d9757a0c463b17ab56b3.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Alf Bellis",
+                      "snippets": [
+                        "Alfred Bellis (8 October 1920 – 28 April 2013) was an English footballer who played at outside left in the Football League for Port Vale, Bury, Swansea Town, and Chesterfield. He also played for Ellesmere Port Town, Rochdale, Notts County, Manchester United and Manchester City during World War II."
+                      ]
+                    },
+                    {
+                      "path": "validation/24/24fd79c419290cd93e6696a81fa4e38ed38c6497ab25d846c1075f0819a0d298.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Luton Town L.F.C.",
+                      "snippets": [
+                        "Luton Town Ladies Football Club was founded in 1997 and formed a partnership with its male counterpart, Luton Town F.C. in 2000. The club is currently a member of the FA Women's Premier League South East Division One and play home matches at The Carlsberg Stadium, home of Biggleswade Town F.C."
+                      ]
+                    },
+                    {
+                      "path": "validation/06/0610f686339e3399cbfaa5756588dd933a71806a842b02bd4e6d7e205eef2041.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Port Adelaide Football Club",
+                      "snippets": [
+                        "The Port Adelaide Football Club is a professional Australian rules football club based in Alberton, Port Adelaide, South Australia. The club's senior team plays in the Australian Football League (AFL) under the nickname Power, whilst its reserves and development teams compete in the South Australian National Football League (SANFL) under the nickname Magpies. Port Adelaide is the oldest professional sporting club in South Australia and the fifth-oldest club in the AFL. Since the club's first game on 24 May 1870, the club has won 36 South Australian league premierships, including six in a row. The club also won the Champions of Australia competition on a record four occasions. In 1997, the club joined the Australian Football League as the only pre-existing non-Victorian club—and subsequently added the 2004 AFL premiership to its achievements."
+                      ]
+                    },
+                    {
+                      "path": "validation/a4/a4d6d315e823d8a71b74a4a3c7b25402231583236b95391c3f8c080af8bd0267.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Geof Motley",
+                      "snippets": [
+                        "Geof Motley OAM is a former Australian rules footballer and coach who played for South Australian National Football League (SANFL) side Port Adelaide. Motley was born near Alberton Oval, the home ground of the Port Adelaide Football Club, and grew up supporting Port Adelaide."
+                      ]
+                    },
+                    {
+                      "path": "validation/f5/f5031dea029c15e46f30ff0c69168b0fc768647fb78102dc332ecfe554b3b5fd.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Norwood–Port Adelaide rivalry",
+                      "snippets": [
+                        "The Norwood–Port Adelaide rivalry is Australian rules football's oldest and one of its most intense rivalries. It is contested between the Norwood Football Club and the Port Adelaide Football Club. Together Port Adelaide (36) and Norwood (30) have won 66 South Australian National Football League (SANFL) premierships since the founding of the competition in 1878. As the SANFL competition has been suspended due to war, only 132 seasons have been played, therefore together Norwood and Port Adelaide have won exactly half of all SANFL premierships awarded. The two clubs have met in finals 50 times with 17 of those grand finals including 2 war-time grand finals."
+                      ]
+                    },
+                    {
+                      "path": "validation/96/962fd8fbfd57983859716888f1cc2369d5a99479079330c0efd0cb46ea756ba6.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Roy Pritchard",
+                      "snippets": [
+                        "Roy Thomas Pritchard (9 May 1925 – January 1993) was an English footballer who played 247 league games at full back in the Football League for Wolverhampton Wanderers, Aston Villa, Notts County, and Port Vale. He also played war-time football for Wolves, Mansfield Town, Notts County, Swindon Town and Walsall, and later played Southern League football for Wellington Town. He won the Fourth Division title with Port Vale in 1958–59, and won both the FA Cup with Wolves in 1949, as well as the First Division title in 1953–54."
+                      ]
+                    },
+                    {
+                      "path": "validation/59/594fbc42fc7b9d005682649c33d38b0bdf11f778e3f032460e1c77b18ceb3eab.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "1921 SAFL Grand Final",
+                      "snippets": [
+                        "The 1921 SAFL Grand Final was an Australian rules football game contested between the Norwood Football Club and the Port Adelaide Football Club, held at the Adelaide Oval in Adelaide on the 8 October 1921. It was the 23rd annual Grand Final of the South Australian Football League, staged to determine the premiers for the 1921 SAFL season. The match, attended by 34,000 spectators, was won by Port Adelaide by a margin of 8 points, marking the clubs ninth premiership victory."
+                      ]
+                    }
+                  ],
+                  "Club": [
+                    {
+                      "path": "validation/66/66182da2e4d9828906404099c4dd62c8914c0230a53db51e91f3394d67ef906f.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Ellesmere Port Town F.C.",
+                      "snippets": [
+                        "Ellesmere Port Town Football Club is a football club based in Ellesmere Port, Cheshire, England. They are currently members of the West Cheshire League Division Two and play at Dunkirk Lane."
+                      ]
+                    },
+                    {
+                      "path": "validation/78/78f36e7b92677ae9763307e3b2cb6f0d2be168b63a2bcd581f5d65c66fa375dc.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Vauxhall Motors F.C.",
+                      "snippets": [
+                        "Vauxhall Motors Football Club is a football club based in Ellesmere Port, Cheshire, England. The club are currently members of the West Cheshire League Division One and play at Rivacre Park."
+                      ]
+                    },
+                    {
+                      "path": "validation/ff/ff5548ef7866adca18efe55ac089a4a2ba77b1e2514629873b3b0250ea1a4aa4.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Biggleswade Town F.C.",
+                      "snippets": [
+                        "Biggleswade Town Football Club is a football club based in Biggleswade, Bedfordshire, England. The club are currently members of the Southern League Premier Division and play at the Carlsberg Stadium."
+                      ]
+                    },
+                    {
+                      "path": "validation/24/24fd79c419290cd93e6696a81fa4e38ed38c6497ab25d846c1075f0819a0d298.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Luton Town L.F.C.",
+                      "snippets": [
+                        "Luton Town Ladies Football Club was founded in 1997 and formed a partnership with its male counterpart, Luton Town F.C. in 2000. The club is currently a member of the FA Women's Premier League South East Division One and play home matches at The Carlsberg Stadium, home of Biggleswade Town F.C."
+                      ]
+                    },
+                    {
+                      "path": "validation/06/0610f686339e3399cbfaa5756588dd933a71806a842b02bd4e6d7e205eef2041.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Port Adelaide Football Club",
+                      "snippets": [
+                        "The Port Adelaide Football Club is a professional Australian rules football club based in Alberton, Port Adelaide, South Australia. The club's senior team plays in the Australian Football League (AFL) under the nickname Power, whilst its reserves and development teams compete in the South Australian National Football League (SANFL) under the nickname Magpies. Port Adelaide is the oldest professional sporting club in South Australia and the fifth-oldest club in the AFL. Since the club's first game on 24 May 1870, the club has won 36 South Australian league premierships, including six in a row. The club also won the Champions of Australia competition on a record four occasions. In 1997, the club joined the Australian Football League as the only pre-existing non-Victorian club—and subsequently added the 2004 AFL premiership to its achievements."
+                      ]
+                    },
+                    {
+                      "path": "validation/a4/a4d6d315e823d8a71b74a4a3c7b25402231583236b95391c3f8c080af8bd0267.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Geof Motley",
+                      "snippets": [
+                        "Geof Motley OAM is a former Australian rules footballer and coach who played for South Australian National Football League (SANFL) side Port Adelaide. Motley was born near Alberton Oval, the home ground of the Port Adelaide Football Club, and grew up supporting Port Adelaide."
+                      ]
+                    },
+                    {
+                      "path": "validation/f5/f5031dea029c15e46f30ff0c69168b0fc768647fb78102dc332ecfe554b3b5fd.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Norwood–Port Adelaide rivalry",
+                      "snippets": [
+                        "The Norwood–Port Adelaide rivalry is Australian rules football's oldest and one of its most intense rivalries. It is contested between the Norwood Football Club and the Port Adelaide Football Club. Together Port Adelaide (36) and Norwood (30) have won 66 South Australian National Football League (SANFL) premierships since the founding of the competition in 1878. As the SANFL competition has been suspended due to war, only 132 seasons have been played, therefore together Norwood and Port Adelaide have won exactly half of all SANFL premierships awarded. The two clubs have met in finals 50 times with 17 of those grand finals including 2 war-time grand finals."
+                      ]
+                    },
+                    {
+                      "path": "validation/49/490a08e8014e477f7eb2b8ceb634bd148f176b34a2e5110fac5d8022a77811f3.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Rekeil Pyke",
+                      "snippets": [
+                        "Rekeil Leshaun Pyke (born 1 September 1997) is an English professional footballer who plays as a forward for League Two club Port Vale, on loan from Premier League club Huddersfield Town."
+                      ]
+                    },
+                    {
+                      "path": "validation/59/594fbc42fc7b9d005682649c33d38b0bdf11f778e3f032460e1c77b18ceb3eab.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "1921 SAFL Grand Final",
+                      "snippets": [
+                        "The 1921 SAFL Grand Final was an Australian rules football game contested between the Norwood Football Club and the Port Adelaide Football Club, held at the Adelaide Oval in Adelaide on the 8 October 1921. It was the 23rd annual Grand Final of the South Australian Football League, staged to determine the premiers for the 1921 SAFL season. The match, attended by 34,000 spectators, was won by Port Adelaide by a margin of 8 points, marking the clubs ninth premiership victory."
+                      ]
+                    },
+                    {
+                      "path": "validation/f4/f4de5c7c92d2d155d35353fd1fab4a08ac233453236674700527a695ea89a648.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Matthew Broadbent",
+                      "snippets": [
+                        "Matthew Broadbent (born 1 August 1990) is an Australian rules footballer who plays for the Port Adelaide Football Club in the Australian Football League (AFL). He was selected with pick 38 in the 2008 AFL Draft from the Woodville-West Torrens Football Club in the SANFL."
+                      ]
+                    }
+                  ],
+                  "Carlsberg": [
+                    {
+                      "path": "validation/ff/ff5548ef7866adca18efe55ac089a4a2ba77b1e2514629873b3b0250ea1a4aa4.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Biggleswade Town F.C.",
+                      "snippets": [
+                        "Biggleswade Town Football Club is a football club based in Biggleswade, Bedfordshire, England. The club are currently members of the Southern League Premier Division and play at the Carlsberg Stadium."
+                      ]
+                    },
+                    {
+                      "path": "validation/24/24fd79c419290cd93e6696a81fa4e38ed38c6497ab25d846c1075f0819a0d298.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Luton Town L.F.C.",
+                      "snippets": [
+                        "Luton Town Ladies Football Club was founded in 1997 and formed a partnership with its male counterpart, Luton Town F.C. in 2000. The club is currently a member of the FA Women's Premier League South East Division One and play home matches at The Carlsberg Stadium, home of Biggleswade Town F.C."
+                      ]
+                    },
+                    {
+                      "path": "validation/5e/5e4cb3e3cbf08a9ea5678f8661d2108dcbe724cc2fb043944697c59602038276.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Jørgen Buhl Rasmussen",
+                      "snippets": [
+                        "Jørgen Buhl Rasmussen (born 18 August 1955) is the Danish Chief Executive of the Danish multi-national brewing company Carlsberg Group (Carlsberg A/S), based in Copenhagen (native \"København\") in Denmark. Carlsberg is the name of a district of Copenhagen. The main shareholder of Carlsberg is the Carlsberg Foundation."
+                      ]
+                    },
+                    {
+                      "path": "validation/44/440702ecb5103a12e990230ffccb769b1b30f13a89ea5910559dd7fe36bc1b8a.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Carlsberg Croatia",
+                      "snippets": [
+                        "Carlsberg Croatia is a brewery in Koprivnica, Croatia. Its name before March 1, 2004 was \"Panonska pivovara\". Carlsberg Croatia is part of the Carlsberg Group. The Managing Director of Carlsberg Croatia in 2004 was \"Jørn Pedersen\"."
+                      ]
+                    },
+                    {
+                      "path": "validation/7a/7a8eb609351ca2eb5232bd3b142aef3c964df6b3a42019d0e1ec4a4f44a7903d.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Carlsberg Srbija",
+                      "snippets": [
+                        "Carlsberg Srbija (full legal name: \"Carlsberg Srbija d.o.o. Čelarevo\") is a Serbian beer brewery, based in Bačka Palanka, Serbia. It is majority owned by Danish Carlsberg Group since 2003 and it has around 600 employees. It is well known by its signature brand Lav pivo. According to data from 2012, Carlsberg Srbija holds 28.4% of Serbian beer market, placing it second, behind market leader Apatinska pivara."
+                      ]
+                    },
+                    {
+                      "path": "validation/f6/f6aa4b9e9fdae3c17dcca88f8a6b4e070012c15f48caea600efb694ddc6884c6.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "West Cheshire Association Football League",
+                      "snippets": [
+                        "The West Cheshire Association Football League (commonly known as the West Cheshire League) is an English football league in the county of Cheshire. Its current principal sponsor is \"Carlsberg\", also sponsor of the South West Peninsula League. It has a Division One, Divisions Two and Division Three. Division One sits at step 7 (or level 11) of the National League System."
+                      ]
+                    },
+                    {
+                      "path": "validation/bd/bd8fdee37684e664e2f75023b4795859431edd5117f3a960b8bbbd92d3cb4740.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Baltic Beverages Holding",
+                      "snippets": [
+                        "Baltic Beverages Holding is a brewing company owned by Carlsberg Group. It is a significant operator in the brewing industry in Russia, Ukraine, the Baltic countries and Kazakhstan, most notably holding a controlling stake in Baltika Breweries. The company markets a range of beer brands from 19 breweries, ten of which are in Russia, four in the Baltic countries, three in Ukraine, one in Kazakhstan and one in Uzbekistan. The company was a 50-50 joint venture between Carlsberg and Scottish & Newcastle prior to Carlsberg's April 2008 acquisition of S&N."
+                      ]
+                    },
+                    {
+                      "path": "validation/f6/f6f51c69e8b0ea0134db52be97932b3f39e6093340f40fef2ef7bd83ce23e3a9.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Carlsberg Group",
+                      "snippets": [
+                        "The Carlsberg Group ( ; ] ) is a global brewer employing around 41,000 people, primarily located in Western Europe, Eastern Europe and Asia. Founded in 1847 by J. C. Jacobsen, the company's headquarters is located in Copenhagen, Denmark. Since Jacobsen's death in 1887, the majority owner of the company has been the Carlsberg Foundation. The company's flagship brand is Carlsberg Beer (named after Jacobsen's son Carl) but it also brews Tuborg, Kronenbourg, Somersby cider, Russia's best-selling beer Baltika, Belgian Grimbergen abbey beers, and more than 500 local beers."
+                      ]
+                    },
+                    {
+                      "path": "validation/76/76b9c42c6fd32bae689fb4ef3fa0b5d8aebc0377abb4b669b56954a5c47f302b.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Carsten Olsen",
+                      "snippets": [
+                        "Carsten Erik Olsen (March 1, 1891 – August 19, 1974) was a Danish plant ecologist and plant physiologist, who pioneered the study of plant nutrition in soils of different pH. He was born in Copenhagen and began studies of botany at the University of Copenhagen in 1910, at first with professor Eugenius Warming, then with professor Christen Raunkiær. His doctoral dissertation (1921) was on the influence of soil pH on the natural distribution of plants. He was then employed by the Carlsberg Laboratory as an assistant to the chemist S. P. L. Sørensen, later in his own lab. There, he worked on plant uptake of ions, especially iron, nitrogen fixation and calcicolous plants."
+                      ]
+                    }
+                  ]
+                },
+                "total_matches": {
+                  "Ellesmere": 11,
+                  "Port": 398,
+                  "Town": 1866,
+                  "Football": 3133,
+                  "Club": 2081,
+                  "Carlsberg": 9
+                },
+                "next_offset": 10
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-15d708fd-fb9e-4d92-a1c3-256d52f4c4b1",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "193302d8-a14d-4c41-bb3f-80e6e42d4811",
+      "timestamp": 1796118338.909684
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The question cannot be answered from the passages.\n\nThe passages do not mention Ellesmere Port Town Football Club being members of a league whose principal sponsor is Carlsberg. Passage 1 mentions Ellesmere Port Town Football Club being members of the West Cheshire League Division Two, but does not mention Carlsberg as the principal sponsor. Passage 15 mentions Biggleswade Town Football Club playing at the Carlsberg Stadium, but does not mention Ellesmere Port Town Football Club. Passage 16 mentions Luton Town Ladies Football Club playing at The Carlsberg Stadium, but does not mention Ellesmere Port Town Football Club. There is no passage that mentions Ellesmere Port Town Football Club being members of a league whose principal sponsor is Carlsberg."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 11,
+        "prompt_token_count": 2050,
+        "total_token_count": 2061
+      },
+      "invocation_id": "e-15d708fd-fb9e-4d92-a1c3-256d52f4c4b1",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "36ae7ed0-932b-43af-92e7-2a4e064ea536",
+      "timestamp": 1796118491.667433
+    }
+  ]
+}

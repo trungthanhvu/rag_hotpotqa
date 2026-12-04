@@ -1,0 +1,535 @@
+{
+  "question_id": 11,
+  "try": 1,
+  "session_id": "9255ba55-2a3e-4671-a0b8-5df0926be299",
+  "latency_s": 200.3,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_dniyih8q",
+              "args": {
+                "depth": "1",
+                "top_k": "5",
+                "query": "Dana White",
+                "entities": "null",
+                "hop": "null",
+                "hops": "null"
+              },
+              "name": "kg_expand"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 51,
+        "prompt_token_count": 1067,
+        "total_token_count": 1118
+      },
+      "invocation_id": "e-8ba70bba-9c9c-4727-86f4-fea3d343d6d7",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "358d8a1d-6a13-4d28-b31d-92767a86cc62",
+      "timestamp": 1796209558.3487082
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_dniyih8q",
+              "name": "kg_expand",
+              "response": {
+                "query": "Dana White",
+                "requested_entities": [
+                  "null"
+                ],
+                "seed_entities": [
+                  "Null",
+                  "Dana White",
+                  "Dana",
+                  "White"
+                ],
+                "hops": 1,
+                "top_k": 5,
+                "expanded_entities": [
+                  {
+                    "entity": "UFC",
+                    "score": 4.25,
+                    "frequency": 60
+                  },
+                  {
+                    "entity": "American",
+                    "score": 3.3,
+                    "frequency": 12888
+                  },
+                  {
+                    "entity": "Black",
+                    "score": 3.0999999999999996,
+                    "frequency": 148
+                  },
+                  {
+                    "entity": "June",
+                    "score": 3.05,
+                    "frequency": 3190
+                  },
+                  {
+                    "entity": "April",
+                    "score": 2.95,
+                    "frequency": 3244
+                  },
+                  {
+                    "entity": "November",
+                    "score": 2.8,
+                    "frequency": 3302
+                  },
+                  {
+                    "entity": "Australian",
+                    "score": 2.4000000000000004,
+                    "frequency": 1274
+                  },
+                  {
+                    "entity": "September",
+                    "score": 2.4000000000000004,
+                    "frequency": 3626
+                  },
+                  {
+                    "entity": "July",
+                    "score": 2.3,
+                    "frequency": 3095
+                  },
+                  {
+                    "entity": "December",
+                    "score": 2.25,
+                    "frequency": 3103
+                  },
+                  {
+                    "entity": "Dana White",
+                    "score": 2.2,
+                    "frequency": 5
+                  },
+                  {
+                    "entity": "Mayflower",
+                    "score": 2.2,
+                    "frequency": 8
+                  },
+                  {
+                    "entity": "Show",
+                    "score": 2.2,
+                    "frequency": 97
+                  },
+                  {
+                    "entity": "White",
+                    "score": 2.2,
+                    "frequency": 95
+                  },
+                  {
+                    "entity": "January",
+                    "score": 1.95,
+                    "frequency": 3303
+                  },
+                  {
+                    "entity": "February",
+                    "score": 1.85,
+                    "frequency": 2859
+                  },
+                  {
+                    "entity": "May",
+                    "score": 1.85,
+                    "frequency": 3517
+                  },
+                  {
+                    "entity": "Mead",
+                    "score": 1.85,
+                    "frequency": 6
+                  },
+                  {
+                    "entity": "Philadelphia",
+                    "score": 1.7500000000000002,
+                    "frequency": 298
+                  },
+                  {
+                    "entity": "David",
+                    "score": 1.7,
+                    "frequency": 255
+                  },
+                  {
+                    "entity": "Fight",
+                    "score": 1.7,
+                    "frequency": 33
+                  },
+                  {
+                    "entity": "Looking",
+                    "score": 1.7,
+                    "frequency": 21
+                  },
+                  {
+                    "entity": "Bermuda",
+                    "score": 1.6500000000000001,
+                    "frequency": 21
+                  },
+                  {
+                    "entity": "Clifton",
+                    "score": 1.6500000000000001,
+                    "frequency": 16
+                  },
+                  {
+                    "entity": "Davidson",
+                    "score": 1.6500000000000001,
+                    "frequency": 20
+                  }
+                ],
+                "candidate_documents": [
+                  {
+                    "source": "validation/31/3141c27a467a7de5f22c3a0728ec33595a45086432496cab48b778dfa61bec43.md",
+                    "score": 45.436249999999994,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/1e/1e0dc930adb21d2a12a896ff5420b6d09d211fa0bbdeef5d2634f61ac857eb7f.md",
+                    "score": 43.646249999999995,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/27/27b8027372201f6b046dbace2c3d35f56622f5507e302bd199b4d4658df9ca10.md",
+                    "score": 35.81999999999999,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/87/87290de8539de60529771098fabfc22ed1ca3f1b0241abfd9156c6c54fbcc440.md",
+                    "score": 32.988749999999996,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/82/829a127bde488c751f78522ab27e220e5b1e33f8c74926f80aea63d3bf479030.md",
+                    "score": 28.153749999999995,
+                    "paragraph_hits": 1
+                  }
+                ],
+                "candidate_paragraphs": [
+                  {
+                    "paragraph_id": "validation/31/3141c27a467a7de5f22c3a0728ec33595a45086432496cab48b778dfa61bec43.md#p1",
+                    "score": 45.436249999999994,
+                    "source": "validation/31/3141c27a467a7de5f22c3a0728ec33595a45086432496cab48b778dfa61bec43.md",
+                    "title": "2006 NBA All-Star Game",
+                    "preview": "The 2006 NBA All-Star Game was played on Sunday, February 19, 2006 at the Toyota Center in Houston, Texas, home of the Houston Rockets. The game was the 55th annual All-Star game. The theme song was by Houston native Chamillionaire who made a new version of his hit \"Turn It Up.\" ",
+                    "entities": [
+                      "Al Horford",
+                      "Andrew Toney",
+                      "Atlanta Hawks",
+                      "Bill Russell",
+                      "Bob Cousy",
+                      "Boston Celtics",
+                      "Celtics",
+                      "Chamillionaire",
+                      "Dave Cowens",
+                      "Detroit Pistons",
+                      "Draymond Green",
+                      "Dwyane Wade",
+                      "East",
+                      "Eddie Jones",
+                      "Golden State Warriors",
+                      "Houston",
+                      "Houston Rockets",
+                      "James",
+                      "Jeff Teague",
+                      "John Havlicek",
+                      "Julius Erving",
+                      "Kevin Durant",
+                      "Kevin Garnett",
+                      "Klay Thompson",
+                      "Kobe Bryant",
+                      "Kyle Korver",
+                      "Lakers",
+                      "Maurice Cheeks",
+                      "Moses Malone",
+                      "MVP",
+                      "NBA All",
+                      "Neal",
+                      "Nick Van Exel",
+                      "Paul Millsap",
+                      "Paul Pierce",
+                      "Paul Silas",
+                      "Philadelphia",
+                      "Rajon Rondo",
+                      "Ray Allen",
+                      "Sam Jones",
+                      "Shaquille",
+                      "Star",
+                      "Star Game",
+                      "Stars",
+                      "Stephen Curry",
+                      "Sunday",
+                      "Texas",
+                      "Tom Heinsohn",
+                      "Toyota Center",
+                      "Tracy",
+                      "Trailing",
+                      "Turn It Up",
+                      "West",
+                      "White"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/1e/1e0dc930adb21d2a12a896ff5420b6d09d211fa0bbdeef5d2634f61ac857eb7f.md#p1",
+                    "score": 43.646249999999995,
+                    "source": "validation/1e/1e0dc930adb21d2a12a896ff5420b6d09d211fa0bbdeef5d2634f61ac857eb7f.md",
+                    "title": "World Kindness Day",
+                    "preview": "World Kindness Day is an international observance on 13 November. It was introduced in 1998 by the World Kindness Movement a coalition of nations kindness NGOs. It is observed in many countries, including Canada, Japan, Australia, Nigeria and United Arab Emirates. In 2009, Singap",
+                    "entities": [
+                      "Approaches",
+                      "Australia",
+                      "Australia Her Excellency Prof",
+                      "Australian Councils",
+                      "Award",
+                      "Be Kind People Project",
+                      "Canada",
+                      "Chairman",
+                      "Citizens Association",
+                      "Cool To Be Kind",
+                      "Council Calendar",
+                      "David Jamilly",
+                      "Day",
+                      "Declaration",
+                      "Declarations",
+                      "Early Childhood",
+                      "Education",
+                      "Events",
+                      "Federal School Calendar",
+                      "Garrett",
+                      "Global Flashmob",
+                      "Government House",
+                      "India",
+                      "Italy",
+                      "Japan",
+                      "Kindness",
+                      "Kindness Cards",
+                      "Kindness Concert",
+                      "Kindness Day UK",
+                      "Life Vest Inside In",
+                      "Marie Bashir Governor",
+                      "Michael Lloyd",
+                      "Minister",
+                      "National School Calendar",
+                      "New York City",
+                      "Nigeria",
+                      "NSW",
+                      "NSW Department",
+                      "NSW Federation Parents",
+                      "NSW School Calendar",
+                      "Orly Wahba",
+                      "School Education",
+                      "Schools",
+                      "Singapore",
+                      "Support",
+                      "THE BIG HUG",
+                      "United Arab Emirates",
+                      "United Nations",
+                      "USA",
+                      "White",
+                      "World",
+                      "World Kindness",
+                      "World Kindness Australia",
+                      "World Kindness Day",
+                      "World Kindness Movement",
+                      "Youth The Hon Peter"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/27/27b8027372201f6b046dbace2c3d35f56622f5507e302bd199b4d4658df9ca10.md#p1",
+                    "score": 35.81999999999999,
+                    "source": "validation/27/27b8027372201f6b046dbace2c3d35f56622f5507e302bd199b4d4658df9ca10.md",
+                    "title": "Hollywood on Television",
+                    "preview": "Hollywood on Television was a five-and-a-half-hour, six-day-a-week live television talk show starring newcomer Betty White and radio disc jockey Al Jarvis that ran from 1949 to 1953. When Jarvis left the show in 1951, film star Eddie Albert took his place and co-hosted with White",
+                    "entities": [
+                      "Across",
+                      "Al Jarvis",
+                      "Angels",
+                      "Bandit",
+                      "Bandy Productions",
+                      "Betty White",
+                      "Betty White Show",
+                      "Cleveland",
+                      "Date",
+                      "Don Fedderson",
+                      "Dumont Network",
+                      "Eddie Albert",
+                      "Elizabeth",
+                      "George Tibbles",
+                      "Golden Girls",
+                      "Golden Palace",
+                      "Hollywood",
+                      "Honeymooners",
+                      "Hot",
+                      "Jackie Gleason",
+                      "Life With Elizabeth",
+                      "Mary Tyler Moore",
+                      "Off Their Rockers",
+                      "Series",
+                      "Show",
+                      "Similarly",
+                      "Studio",
+                      "Television",
+                      "Tibbles",
+                      "When Jarvis",
+                      "White"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/87/87290de8539de60529771098fabfc22ed1ca3f1b0241abfd9156c6c54fbcc440.md#p1",
+                    "score": 32.988749999999996,
+                    "source": "validation/87/87290de8539de60529771098fabfc22ed1ca3f1b0241abfd9156c6c54fbcc440.md",
+                    "title": "Elena Shaddow",
+                    "preview": "Elena Shaddow is an American singer and actress. She is originally from Chagrin Falls, Ohio, and has performed on Broadway, Off-Broadway, regionally, in national tours, and in London. Her Broadway credits include \"Les Misérables\", \"Sweet Smell of Success\", \"Nine\", \"Fiddler on the",
+                    "entities": [
+                      "Adam Guettel",
+                      "Anne Dindon",
+                      "Arena Stage",
+                      "Best Actress",
+                      "Bridges",
+                      "Broadway",
+                      "Carols",
+                      "Chagrin Falls",
+                      "Clara Johnson",
+                      "Cure",
+                      "Donnell Show",
+                      "Elena Shaddow",
+                      "Fiddler",
+                      "Folles",
+                      "Helen Hayes Award",
+                      "Her Broadway",
+                      "Illyria",
+                      "In August",
+                      "Jason Robert Brown",
+                      "Katie Clarke",
+                      "La Cage",
+                      "Les",
+                      "Light",
+                      "Madison County",
+                      "Nine",
+                      "Off",
+                      "Piazza",
+                      "Roof",
+                      "Rosie",
+                      "Senor Discretion Himself",
+                      "Steven Pasquale",
+                      "Success",
+                      "Sweet Smell",
+                      "Today Show",
+                      "Tony",
+                      "Tony Awards",
+                      "Tour",
+                      "Water Coolers",
+                      "White",
+                      "Williamstown Theatre Festival",
+                      "Woman"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/82/829a127bde488c751f78522ab27e220e5b1e33f8c74926f80aea63d3bf479030.md#p1",
+                    "score": 28.153749999999995,
+                    "source": "validation/82/829a127bde488c751f78522ab27e220e5b1e33f8c74926f80aea63d3bf479030.md",
+                    "title": "Russian Civil War",
+                    "preview": "The Russian Civil War (Russian: Гражда́нская война́ в Росси́и , \"Grazhdanskaya voyna v Rossiyi\" ; November 1917 – October 1922) was a multi-party war in the former Russian Empire immediately after the Russian Revolutions of 1917, as many factions vied to determine Russia's politi",
+                    "entities": [
+                      "Admiral Aleksandr Kolchak",
+                      "Allied Forces",
+                      "Bolshevik",
+                      "Bolsheviks",
+                      "Central Asia",
+                      "Crimea",
+                      "Eight",
+                      "Far East",
+                      "Grazhdanskaya",
+                      "Green",
+                      "Lesser",
+                      "Pyotr Nikolayevich Wrangel",
+                      "Red",
+                      "Red Army",
+                      "Rossiyi",
+                      "Russia",
+                      "Russian Civil War",
+                      "Russian Empire",
+                      "Russian Revolutions",
+                      "Siberia",
+                      "South Russia",
+                      "Soviet Union",
+                      "Ukraine",
+                      "Vladimir Lenin",
+                      "White",
+                      "White Armed Forces",
+                      "White Army",
+                      "Whites"
+                    ]
+                  }
+                ],
+                "total_candidates": 5
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-8ba70bba-9c9c-4727-86f4-fea3d343d6d7",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "351256e8-668b-45ed-a38a-ccd407af7f4e",
+      "timestamp": 1796209559.6059258
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The question cannot be answered from the retrieved evidence.\n\nThe question cannot be answered from the passages. No information is provided about the subscription-based video streaming service owned by the Ultimate Fighting Championship."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 18,
+        "prompt_token_count": 3368,
+        "total_token_count": 3386
+      },
+      "invocation_id": "e-8ba70bba-9c9c-4727-86f4-fea3d343d6d7",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "0e53a234-2d38-4d91-9bdb-efc9672d92e9",
+      "timestamp": 1796209695.649875
+    }
+  ]
+}

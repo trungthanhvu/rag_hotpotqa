@@ -1,0 +1,284 @@
+{
+  "question_id": 8,
+  "try": 1,
+  "session_id": "e91673b7-6559-4f4d-9186-b99e4be98701",
+  "latency_s": 237.166,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_tjaaayz6",
+              "args": {
+                "prompt": "How are Ceephax Acid Crew and Squarepusher"
+              },
+              "name": "key_word"
+            }
+          },
+          {
+            "function_call": {
+              "id": "call_6izd3141",
+              "args": {
+                "query": "Ceephax Acid Crew and Squarepusher",
+                "top_k": "5"
+              },
+              "name": "read_catalog"
+            }
+          },
+          {
+            "function_call": {
+              "id": "call_xu6uy0u5",
+              "args": {
+                "query": "Ceephax Acid Crew and Squarepusher",
+                "keywords": "['Ceephax Acid Crew', 'Squarepusher']",
+                "top_k": "5"
+              },
+              "name": "hybrid_rrf_search"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 341,
+        "prompt_token_count": 1818,
+        "total_token_count": 2159
+      },
+      "invocation_id": "e-38d63954-ca4a-4106-b2b6-5972e6be6074",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "210ea7f9-4eb2-4298-9e25-fc0f3cc9dcbc",
+      "timestamp": 1796121932.131194
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_tjaaayz6",
+              "name": "key_word",
+              "response": {
+                "result": [
+                  "Ceephax",
+                  "Acid",
+                  "Crew",
+                  "Squarepusher"
+                ]
+              }
+            }
+          },
+          {
+            "function_response": {
+              "id": "call_6izd3141",
+              "name": "read_catalog",
+              "response": {
+                "mode": "query",
+                "file_path": null,
+                "query": "Ceephax Acid Crew and Squarepusher",
+                "part_count_scanned": 3,
+                "result_count": 0,
+                "results": []
+              }
+            }
+          },
+          {
+            "function_response": {
+              "id": "call_xu6uy0u5",
+              "name": "hybrid_rrf_search",
+              "response": {
+                "query": "Ceephax Acid Crew and Squarepusher",
+                "keywords": [
+                  "Ceephax Acid Crew",
+                  "Squarepusher"
+                ],
+                "top_k": 5,
+                "semantic_top_k": 5,
+                "rrf_k": 60,
+                "total_candidates": 13,
+                "total_semantic_passages": 5,
+                "total_lexical_paragraphs": 10,
+                "result": [
+                  {
+                    "text": "Ceephax Acid Crew (real name Andy Jenkinson) is a British acid techno and drum and bass electronic musician. Jenkinson is also known simply by the pseudonym Ceephax, which is a reference to the BBC teletext service Ceefax. He is the brother of Squarepusher (Tom Jenkinson).",
+                    "metadata": {
+                      "source": "validation/1d/1d588d47885918127ac83f7210d6e74e9c9519a73559637dc0cb1ada066148c0.md",
+                      "title": "Ceephax Acid Crew"
+                    },
+                    "fused_score": 0.03278688524590164,
+                    "evidence": {
+                      "semantic": {
+                        "rank": null,
+                        "score": null
+                      },
+                      "lexical": {
+                        "ranks": {
+                          "Ceephax Acid Crew": 1,
+                          "Squarepusher": 1
+                        },
+                        "line_numbers": {
+                          "Ceephax Acid Crew": [
+                            3
+                          ],
+                          "Squarepusher": [
+                            3
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "text": "Squarepusher is the principal pseudonym adopted by Tom Jenkinson (born 17 January 1975), a UK-based recording artist. His compositions draw on a number of influences including drum and bass, acid house, jazz and electroacoustic music. His recordings are typified by a combination of electronic sound sources, live instrumental playing and digital signal processing. He is the brother of Ceephax Acid Crew (Andrew Jenkinson).",
+                    "metadata": {
+                      "source": "validation/f0/f0ffbaa71e6c0c2de165760b0bbe89ea820fafb1e2227ce9ebe699299767887d.md",
+                      "title": "Squarepusher"
+                    },
+                    "fused_score": 0.03225806451612903,
+                    "evidence": {
+                      "semantic": {
+                        "rank": null,
+                        "score": null
+                      },
+                      "lexical": {
+                        "ranks": {
+                          "Ceephax Acid Crew": 2,
+                          "Squarepusher": 2
+                        },
+                        "line_numbers": {
+                          "Ceephax Acid Crew": [
+                            3
+                          ],
+                          "Squarepusher": [
+                            3
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "text": "Ceephax Acid Crew\n\nCeephax Acid Crew (real name Andy Jenkinson) is a British acid techno and drum and bass electronic musician. Jenkinson is also known simply by the pseudonym Ceephax, which is a reference to the BBC teletext service Ceefax. He is the brother of Squarepusher (Tom Jenkinson).",
+                    "metadata": {
+                      "source": "validation/1d/1d588d47885918127ac83f7210d6e74e9c9519a73559637dc0cb1ada066148c0.md",
+                      "title": "Ceephax Acid Crew"
+                    },
+                    "fused_score": 0.01639344262295082,
+                    "evidence": {
+                      "semantic": {
+                        "rank": 1,
+                        "score": 0.6505182981491089
+                      },
+                      "lexical": {
+                        "ranks": {},
+                        "line_numbers": {}
+                      }
+                    }
+                  },
+                  {
+                    "text": "Ceephax Acid Crew (album)\n\nCeephax Acid Crew is the name of two 12\" vinyl EPs and a double-CD album of music by Ceephax Acid Crew. All tracks except \"Milk Tray\" from \"Part 1\" and \"Acid Vaccination\" from \"Part Two\" were released on the double-CD. Additional songs on the double-CD are from \"Radiotin EP\", \"Bainted Smile EP\" and \"Acid Legacy EP\".",
+                    "metadata": {
+                      "source": "validation/41/41cf094bb384d2db46c398b3e1762e313a4f150ae9d9f10c35cce5d217dd24ff.md",
+                      "title": "Ceephax Acid Crew (album)"
+                    },
+                    "fused_score": 0.016129032258064516,
+                    "evidence": {
+                      "semantic": {
+                        "rank": 2,
+                        "score": 0.627433180809021
+                      },
+                      "lexical": {
+                        "ranks": {},
+                        "line_numbers": {}
+                      }
+                    }
+                  },
+                  {
+                    "text": "Ceephax Acid Crew is the name of two 12\" vinyl EPs and a double-CD album of music by Ceephax Acid Crew. All tracks except \"Milk Tray\" from \"Part 1\" and \"Acid Vaccination\" from \"Part Two\" were released on the double-CD. Additional songs on the double-CD are from \"Radiotin EP\", \"Bainted Smile EP\" and \"Acid Legacy EP\".",
+                    "metadata": {
+                      "source": "validation/41/41cf094bb384d2db46c398b3e1762e313a4f150ae9d9f10c35cce5d217dd24ff.md",
+                      "title": "Ceephax Acid Crew (album)"
+                    },
+                    "fused_score": 0.015873015873015872,
+                    "evidence": {
+                      "semantic": {
+                        "rank": null,
+                        "score": null
+                      },
+                      "lexical": {
+                        "ranks": {
+                          "Ceephax Acid Crew": 3
+                        },
+                        "line_numbers": {
+                          "Ceephax Acid Crew": [
+                            3
+                          ]
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-38d63954-ca4a-4106-b2b6-5972e6be6074",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "c0cc0506-4c52-4b9e-aac8-4ae0db29b15c",
+      "timestamp": 1796121940.650506
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The question cannot be answered from the passages.\n\nThere is no evidence in the provided passages to compare the music of Ceephax Acid Crew and Squarepusher."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 78,
+        "prompt_token_count": 2056,
+        "total_token_count": 2134
+      },
+      "invocation_id": "e-38d63954-ca4a-4106-b2b6-5972e6be6074",
+      "author": "lexical_semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_semantic_search_agent@1"
+      },
+      "id": "d363d71a-84e7-4477-95ea-ede8396c2807",
+      "timestamp": 1796122054.239635
+    }
+  ]
+}

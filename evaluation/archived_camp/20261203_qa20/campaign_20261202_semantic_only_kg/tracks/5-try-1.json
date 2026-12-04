@@ -1,0 +1,515 @@
+{
+  "question_id": 5,
+  "try": 1,
+  "session_id": "806f2ed6-411c-47d7-a236-5fee4e2f78e3",
+  "latency_s": 227.986,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_0h5xx759",
+              "args": {
+                "query": "Abba Kovner was a Jewish Hebrew and Yiddish poet, writer and cousin of the youngest and longest surviving signatory of what",
+                "entities": "null",
+                "hop": "null",
+                "hops": "null",
+                "depth": "1",
+                "top_k": "5"
+              },
+              "name": "kg_expand"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 75,
+        "prompt_token_count": 1072,
+        "total_token_count": 1147
+      },
+      "invocation_id": "e-16883096-0d38-4b87-991e-01b7c28d57a2",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "c65e5176-c10d-4aae-b656-bfedfe7f2c81",
+      "timestamp": 1796209345.834114
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_0h5xx759",
+              "name": "kg_expand",
+              "response": {
+                "query": "Abba Kovner was a Jewish Hebrew and Yiddish poet, writer and cousin of the youngest and longest surviving signatory of what",
+                "requested_entities": [
+                  "null"
+                ],
+                "seed_entities": [
+                  "Null",
+                  "Abba Kovner",
+                  "Jewish Hebrew",
+                  "ABBA",
+                  "Cousin",
+                  "Hebrew",
+                  "Jewish",
+                  "Poet",
+                  "Surviving",
+                  "THE",
+                  "Was",
+                  "Writer",
+                  "Yiddish"
+                ],
+                "hops": 1,
+                "top_k": 5,
+                "expanded_entities": [
+                  {
+                    "entity": "American",
+                    "score": 11.5,
+                    "frequency": 12888
+                  },
+                  {
+                    "entity": "English",
+                    "score": 9.499999999999998,
+                    "frequency": 3327
+                  },
+                  {
+                    "entity": "His",
+                    "score": 7.999999999999999,
+                    "frequency": 2401
+                  },
+                  {
+                    "entity": "Jewish",
+                    "score": 7.299999999999999,
+                    "frequency": 196
+                  },
+                  {
+                    "entity": "German",
+                    "score": 7.199999999999999,
+                    "frequency": 1614
+                  },
+                  {
+                    "entity": "Her",
+                    "score": 7.1,
+                    "frequency": 865
+                  },
+                  {
+                    "entity": "September",
+                    "score": 6.8,
+                    "frequency": 3626
+                  },
+                  {
+                    "entity": "July",
+                    "score": 6.75,
+                    "frequency": 3095
+                  },
+                  {
+                    "entity": "Hebrew",
+                    "score": 6.6499999999999995,
+                    "frequency": 136
+                  },
+                  {
+                    "entity": "August",
+                    "score": 6.05,
+                    "frequency": 3049
+                  },
+                  {
+                    "entity": "Israeli",
+                    "score": 5.999999999999999,
+                    "frequency": 104
+                  },
+                  {
+                    "entity": "Israel",
+                    "score": 5.95,
+                    "frequency": 150
+                  },
+                  {
+                    "entity": "March",
+                    "score": 5.949999999999999,
+                    "frequency": 3347
+                  },
+                  {
+                    "entity": "Yiddish",
+                    "score": 5.949999999999999,
+                    "frequency": 27
+                  },
+                  {
+                    "entity": "Holocaust",
+                    "score": 5.75,
+                    "frequency": 43
+                  },
+                  {
+                    "entity": "French",
+                    "score": 5.55,
+                    "frequency": 1603
+                  },
+                  {
+                    "entity": "Jews",
+                    "score": 5.5,
+                    "frequency": 59
+                  },
+                  {
+                    "entity": "December",
+                    "score": 5.449999999999999,
+                    "frequency": 3103
+                  },
+                  {
+                    "entity": "Polish",
+                    "score": 5.4,
+                    "frequency": 274
+                  },
+                  {
+                    "entity": "Soviet",
+                    "score": 5.3999999999999995,
+                    "frequency": 266
+                  },
+                  {
+                    "entity": "April",
+                    "score": 5.25,
+                    "frequency": 3244
+                  },
+                  {
+                    "entity": "United States",
+                    "score": 5.25,
+                    "frequency": 5335
+                  },
+                  {
+                    "entity": "Europe",
+                    "score": 5.1499999999999995,
+                    "frequency": 1070
+                  },
+                  {
+                    "entity": "British",
+                    "score": 5.0,
+                    "frequency": 2653
+                  },
+                  {
+                    "entity": "Russian",
+                    "score": 5.0,
+                    "frequency": 772
+                  }
+                ],
+                "candidate_documents": [
+                  {
+                    "source": "validation/51/51d917494b0a1bdbfee9c0918a290b46aa3e0ac640534f45869dffb26ea8497d.md",
+                    "score": 103.48624999999996,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/03/03e74bd05e958a2f79eae3900c1973a4e554c5f9793a364101ce8c606e327285.md",
+                    "score": 101.78625000000002,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/11/11a2b1bd52be0e8d6b5264d795391d7aa4a56119d7cf3c5622b22ca9b7f2e907.md",
+                    "score": 101.67124999999997,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/67/67a8d81756798f0d24c50149cc52273e4cc2bbd80df2350a9c9046d7a3513cde.md",
+                    "score": 91.58624999999998,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/09/09e426d57ea0d9f2be9bd73230ba5fa8010dee69e6b3cbce297404e1d9eed234.md",
+                    "score": 91.04374999999999,
+                    "paragraph_hits": 1
+                  }
+                ],
+                "candidate_paragraphs": [
+                  {
+                    "paragraph_id": "validation/51/51d917494b0a1bdbfee9c0918a290b46aa3e0ac640534f45869dffb26ea8497d.md#p1",
+                    "score": 103.48624999999996,
+                    "source": "validation/51/51d917494b0a1bdbfee9c0918a290b46aa3e0ac640534f45869dffb26ea8497d.md",
+                    "title": "Assaf Shelleg",
+                    "preview": "Assaf Shelleg (Hebrew: אסף שלג‎ ‎ ), is a musicologist and pianist, a senior lecturer of musicology at The Hebrew University of Jerusalem. He was previously the Schusterman Visiting Assistant Professor of Musicology and Jewish Studies in the Department of Religious Studies at the",
+                    "entities": [
+                      "Assaf Shelleg",
+                      "Cultures Department",
+                      "Department",
+                      "Efroymson Scholar",
+                      "Engle Prize",
+                      "European",
+                      "Hebrew",
+                      "Hebrew Music",
+                      "Hebrew University",
+                      "Islamic",
+                      "Israel",
+                      "Israel Studies",
+                      "Israeli",
+                      "Israeli History",
+                      "Jerusalem",
+                      "Jewish",
+                      "Jewish Contiguities",
+                      "Jewish Studies",
+                      "Jordan Schnitzer Book Award",
+                      "Judaism",
+                      "Louis",
+                      "Moving",
+                      "Musicology",
+                      "Near Eastern Languages",
+                      "Oxford University Press",
+                      "Palestine",
+                      "Religious Studies",
+                      "Schusterman Visiting Assistant Professor",
+                      "Shelleg",
+                      "Soundtrack",
+                      "Virginia",
+                      "Washington University",
+                      "Western Europe",
+                      "Zionist"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/03/03e74bd05e958a2f79eae3900c1973a4e554c5f9793a364101ce8c606e327285.md#p1",
+                    "score": 101.78625000000002,
+                    "source": "validation/03/03e74bd05e958a2f79eae3900c1973a4e554c5f9793a364101ce8c606e327285.md",
+                    "title": "Ruth Vollmer",
+                    "preview": "Ruth Vollmer (1903 - 1982 New York City), was a German artist born in Munich. She was born in 1903 and named Ruth Landshoff. Her father, Ludwig Landshoff, was a musicologist and conductor and her mother, Phillipine Landshoff, was an opera singer. Their family was Jewish. At age 1",
+                    "entities": [
+                      "AAA",
+                      "Ad Reinhardt",
+                      "Additionally",
+                      "Agnes Martin",
+                      "Alzheimer",
+                      "American Abstract Artists",
+                      "Art",
+                      "Art Center",
+                      "Artists",
+                      "Bauhaus",
+                      "Berlin",
+                      "Betty Parson",
+                      "Bonwit Teller",
+                      "Carl Andre",
+                      "Children",
+                      "Chryssa",
+                      "Composition",
+                      "During",
+                      "Elements",
+                      "Eva Hesse",
+                      "Fieldston School",
+                      "Frank Stella",
+                      "German",
+                      "Germany",
+                      "Giacometti",
+                      "Guggenheim",
+                      "Hans Haacke",
+                      "Her",
+                      "Hermann",
+                      "Hermann Vollmer",
+                      "Jewish",
+                      "Lord",
+                      "Ludwig Landshoff",
+                      "Madison",
+                      "Mathematical Forms",
+                      "Mel Bochner",
+                      "Modern Art",
+                      "Munich",
+                      "Museum",
+                      "Neuberger Museum",
+                      "New York",
+                      "New York City",
+                      "NYU",
+                      "Phillipine Landshoff",
+                      "Progress",
+                      "Riverdale",
+                      "Robert Motherwell",
+                      "Ruth",
+                      "Ruth Landshoff",
+                      "Ruth Vollmer",
+                      "Section Eleven",
+                      "Sol",
+                      "Solomon",
+                      "Space",
+                      "Stage Design",
+                      "Studio International",
+                      "Taylor",
+                      "Their",
+                      "Thomas Messer",
+                      "Throughout",
+                      "Tiffany",
+                      "Vollmer",
+                      "Vollumer"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/11/11a2b1bd52be0e8d6b5264d795391d7aa4a56119d7cf3c5622b22ca9b7f2e907.md#p1",
+                    "score": 101.67124999999997,
+                    "source": "validation/11/11a2b1bd52be0e8d6b5264d795391d7aa4a56119d7cf3c5622b22ca9b7f2e907.md",
+                    "title": "Abraham (surname)",
+                    "preview": "Abraham is a surname. It can be of Jewish, English, French, German, Dutch, Irish, Welsh, Cornish, Breton, and other origins. It is derived from the Hebrew personal name \"Avraham\", borne by the biblical patriarch Abraham, revered by Jews as a founding father of the Jewish people (",
+                    "entities": [
+                      "Abraham",
+                      "Abrahams",
+                      "Abram",
+                      "Adburgham",
+                      "Anglicization",
+                      "Arabic",
+                      "Ashkenazi Jews",
+                      "Avraham",
+                      "Bhreitheamhan",
+                      "Braham",
+                      "Brahm",
+                      "Breton",
+                      "British Isles",
+                      "Christians",
+                      "Cornish",
+                      "Dutch",
+                      "French",
+                      "Gaelic",
+                      "Gen",
+                      "Genesis",
+                      "German",
+                      "Hebrew",
+                      "Ibrahim",
+                      "Irish",
+                      "Jewish",
+                      "Jews",
+                      "John Braham",
+                      "Mac",
+                      "Middle Ages",
+                      "Middle High German",
+                      "Muslims",
+                      "Semitic",
+                      "Welsh"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/67/67a8d81756798f0d24c50149cc52273e4cc2bbd80df2350a9c9046d7a3513cde.md#p1",
+                    "score": 91.58624999999998,
+                    "source": "validation/67/67a8d81756798f0d24c50149cc52273e4cc2bbd80df2350a9c9046d7a3513cde.md",
+                    "title": "Benveniste",
+                    "preview": "Benveniste, is the surname, byname (see below - the origin of the name) in an old, noble, rich, and scholarly Jewish family of Narbonne, France and northern Spain from the 11th century. The family was present in the 11th to the 15th centuries in Provence, France, Barcelona, Arago",
+                    "entities": [
+                      "Alfaquim",
+                      "Americas",
+                      "Aragon",
+                      "Asia",
+                      "Baillie",
+                      "Barcelona",
+                      "Bayle",
+                      "Benveniste",
+                      "Castile",
+                      "Cavalleria",
+                      "Christianity",
+                      "David",
+                      "Don",
+                      "Family",
+                      "Greece",
+                      "Hebrew",
+                      "In Portugal",
+                      "Israel",
+                      "Jewish",
+                      "Jews",
+                      "Mendes",
+                      "Narbonne",
+                      "Nasi",
+                      "North African",
+                      "Portugal",
+                      "Provence",
+                      "Royal Physician",
+                      "Salonica",
+                      "Senior Advisor",
+                      "Spain",
+                      "Tax Officer",
+                      "Templars",
+                      "Today",
+                      "Treasurer",
+                      "Turkish Empire"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/09/09e426d57ea0d9f2be9bd73230ba5fa8010dee69e6b3cbce297404e1d9eed234.md#p1",
+                    "score": 91.04374999999999,
+                    "source": "validation/09/09e426d57ea0d9f2be9bd73230ba5fa8010dee69e6b3cbce297404e1d9eed234.md",
+                    "title": "The Holocaust in France",
+                    "preview": "The Holocaust in France refers to the persecution, deportation, and annihilation of Jews and Roma between 1940 and 1944 in occupied France, metropolitan Vichy, and in Vichy-North Africa, during World War II. The persecution began in 1940, and culminated in deportations of Jews fr",
+                    "entities": [
+                      "Although",
+                      "Europe",
+                      "France",
+                      "French",
+                      "French Vichy",
+                      "Germany",
+                      "Holocaust",
+                      "Jewish",
+                      "Jews",
+                      "July",
+                      "Nazi",
+                      "North Africa",
+                      "Poland",
+                      "Roma",
+                      "Vichy",
+                      "World War II"
+                    ]
+                  }
+                ],
+                "total_candidates": 5
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-16883096-0d38-4b87-991e-01b7c28d57a2",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "b289bdc2-f585-4aa6-ba7c-dc528d1d0fdb",
+      "timestamp": 1796209346.213013
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The question cannot be answered from the retrieved evidence.\n\nThe question cannot be answered from the passages."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 14,
+        "prompt_token_count": 3358,
+        "total_token_count": 3372
+      },
+      "invocation_id": "e-16883096-0d38-4b87-991e-01b7c28d57a2",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "3e12f6ff-960d-4708-b4cc-dce4e47d59df",
+      "timestamp": 1796209487.207478
+    }
+  ]
+}

@@ -1,0 +1,514 @@
+{
+  "question_id": 20,
+  "try": 1,
+  "session_id": "2a616ed0-5c54-435f-9407-2025fb92c002",
+  "latency_s": 142.756,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_sy5c3cqf",
+              "args": {
+                "top_k": "5",
+                "query": "Ellesmere Port Town Football Club are currently members of what English football league whose current principal sponsor is Carlsberg",
+                "entities": "null",
+                "hop": "null",
+                "hops": "null",
+                "depth": "1"
+              },
+              "name": "kg_expand"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 71,
+        "prompt_token_count": 1067,
+        "total_token_count": 1138
+      },
+      "invocation_id": "e-789fcac4-b06b-4186-9983-e58c869b9fb0",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "4f8c8df5-92a2-4b8c-b646-691224ec9486",
+      "timestamp": 1796210225.17194
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_sy5c3cqf",
+              "name": "kg_expand",
+              "response": {
+                "query": "Ellesmere Port Town Football Club are currently members of what English football league whose current principal sponsor is Carlsberg",
+                "requested_entities": [
+                  "null"
+                ],
+                "seed_entities": [
+                  "Null",
+                  "Ellesmere Port Town Football",
+                  "Ellesmere Port Town",
+                  "English Football League",
+                  "Ellesmere Port",
+                  "Football Club",
+                  "English Football",
+                  "Football League",
+                  "Are",
+                  "Carlsberg",
+                  "Club",
+                  "Current",
+                  "Currently",
+                  "Ellesmere",
+                  "English",
+                  "Football",
+                  "League",
+                  "Members",
+                  "PORT",
+                  "Principal",
+                  "Town"
+                ],
+                "hops": 1,
+                "top_k": 5,
+                "expanded_entities": [
+                  {
+                    "entity": "English",
+                    "score": 23.90000000000001,
+                    "frequency": 3327
+                  },
+                  {
+                    "entity": "American",
+                    "score": 20.2,
+                    "frequency": 12888
+                  },
+                  {
+                    "entity": "United States",
+                    "score": 19.150000000000006,
+                    "frequency": 5335
+                  },
+                  {
+                    "entity": "England",
+                    "score": 19.05,
+                    "frequency": 1569
+                  },
+                  {
+                    "entity": "Australian",
+                    "score": 17.75,
+                    "frequency": 1274
+                  },
+                  {
+                    "entity": "London",
+                    "score": 16.8,
+                    "frequency": 1196
+                  },
+                  {
+                    "entity": "French",
+                    "score": 16.500000000000004,
+                    "frequency": 1603
+                  },
+                  {
+                    "entity": "Football League",
+                    "score": 16.150000000000002,
+                    "frequency": 148
+                  },
+                  {
+                    "entity": "His",
+                    "score": 16.050000000000004,
+                    "frequency": 2401
+                  },
+                  {
+                    "entity": "April",
+                    "score": 15.750000000000004,
+                    "frequency": 3244
+                  },
+                  {
+                    "entity": "March",
+                    "score": 15.700000000000003,
+                    "frequency": 3347
+                  },
+                  {
+                    "entity": "May",
+                    "score": 15.200000000000003,
+                    "frequency": 3517
+                  },
+                  {
+                    "entity": "Club",
+                    "score": 15.050000000000004,
+                    "frequency": 158
+                  },
+                  {
+                    "entity": "After",
+                    "score": 14.550000000000002,
+                    "frequency": 2056
+                  },
+                  {
+                    "entity": "January",
+                    "score": 14.050000000000002,
+                    "frequency": 3303
+                  },
+                  {
+                    "entity": "September",
+                    "score": 13.8,
+                    "frequency": 3626
+                  },
+                  {
+                    "entity": "July",
+                    "score": 13.500000000000002,
+                    "frequency": 3095
+                  },
+                  {
+                    "entity": "British",
+                    "score": 13.400000000000002,
+                    "frequency": 2653
+                  },
+                  {
+                    "entity": "November",
+                    "score": 13.200000000000001,
+                    "frequency": 3302
+                  },
+                  {
+                    "entity": "October",
+                    "score": 13.200000000000001,
+                    "frequency": 3362
+                  },
+                  {
+                    "entity": "Premier League",
+                    "score": 13.100000000000003,
+                    "frequency": 133
+                  },
+                  {
+                    "entity": "New York",
+                    "score": 12.9,
+                    "frequency": 1613
+                  },
+                  {
+                    "entity": "June",
+                    "score": 12.350000000000001,
+                    "frequency": 3190
+                  },
+                  {
+                    "entity": "December",
+                    "score": 12.05,
+                    "frequency": 3103
+                  },
+                  {
+                    "entity": "August",
+                    "score": 11.700000000000003,
+                    "frequency": 3049
+                  }
+                ],
+                "candidate_documents": [
+                  {
+                    "source": "validation/02/02418c52d96c41b2423fc4e95ba2326bde0790d5bf7294daf26b79d6580f0b8f.md",
+                    "score": 285.1712500000003,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/0b/0bdbe0cde000e47d41c851c8e2658e032bb34f78b415fc52612ef3eab6d8bcd0.md",
+                    "score": 244.97375000000005,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/04/04242be415f52ddd42356712e3946785c20e54512dd5fb553cdcee23d9df2577.md",
+                    "score": 233.59750000000003,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/02/02ff91834226d72193cf93e914f084b128a8e9a40844d170af2963451efae361.md",
+                    "score": 230.9387499999999,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/03/03858dd2da0565d86894dc04d4a0fea7ad993497a895e94c9e16c3a54baad0e2.md",
+                    "score": 215.565,
+                    "paragraph_hits": 1
+                  }
+                ],
+                "candidate_paragraphs": [
+                  {
+                    "paragraph_id": "validation/02/02418c52d96c41b2423fc4e95ba2326bde0790d5bf7294daf26b79d6580f0b8f.md#p1",
+                    "score": 285.1712500000003,
+                    "source": "validation/02/02418c52d96c41b2423fc4e95ba2326bde0790d5bf7294daf26b79d6580f0b8f.md",
+                    "title": "Levette J. Davidson",
+                    "preview": "Levette J. Davidson was a nationally acclaimed expert in folklore, especially that of Colorado and the West. He was born in Eureka, Illinois May 16, 1894, one of four children. Because his grand uncle was past-President of Eureka College, a Christian seminary, Davidson was \"reare",
+                    "entities": [
+                      "Additionally",
+                      "American Dialect Society",
+                      "American Folklore Society",
+                      "August",
+                      "Because",
+                      "Before",
+                      "Chancellor",
+                      "Christian",
+                      "Colorado",
+                      "Colorado State Historical Society",
+                      "Davidson",
+                      "Denver",
+                      "Denver Posse",
+                      "England",
+                      "English",
+                      "English Department",
+                      "Eureka",
+                      "Eureka College",
+                      "Forty",
+                      "Harvard University",
+                      "His",
+                      "Illinois",
+                      "Illinois May",
+                      "Intelligence",
+                      "Levette",
+                      "Levette Davidson",
+                      "March",
+                      "Mary",
+                      "May",
+                      "Michigan",
+                      "Modern Languages Association",
+                      "Once",
+                      "Phi Beta Kappa",
+                      "President",
+                      "Rocky Mountain Tales",
+                      "Shakespeare",
+                      "Shakespeare Quarterly",
+                      "Sixth Division",
+                      "Tenth Infantry",
+                      "There",
+                      "University",
+                      "University Lecturer",
+                      "University Senate",
+                      "West",
+                      "Western",
+                      "Western American",
+                      "Westerners",
+                      "World War"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/0b/0bdbe0cde000e47d41c851c8e2658e032bb34f78b415fc52612ef3eab6d8bcd0.md#p1",
+                    "score": 244.97375000000005,
+                    "source": "validation/0b/0bdbe0cde000e47d41c851c8e2658e032bb34f78b415fc52612ef3eab6d8bcd0.md",
+                    "title": "Billy Dennis (English footballer)",
+                    "preview": "William \"Billy\" Dennis (21 September 1896 – 1952) was an English footballer. His regular position was at full back. He was born in Mossley, Lancashire. He played for Ashton PSA and Denton before joining the army during World War I during which time he also featured for Birkenhead",
+                    "entities": [
+                      "After",
+                      "Aged",
+                      "Ashton PSA",
+                      "Billy",
+                      "Birkenhead Comets",
+                      "Cheshire League",
+                      "Chesterfield",
+                      "Dennis",
+                      "Denton",
+                      "English",
+                      "Ewood Park",
+                      "First Division",
+                      "First Division Blackburn Rovers",
+                      "Football League",
+                      "His",
+                      "Hurst",
+                      "Lancashire",
+                      "League",
+                      "Linfield",
+                      "Macclesfield",
+                      "Manchester United",
+                      "Mossley",
+                      "Post",
+                      "September",
+                      "Stalybridge",
+                      "Stalybridge Celtic",
+                      "Tranmere Rovers",
+                      "Wigan Borough",
+                      "William",
+                      "World War"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/04/04242be415f52ddd42356712e3946785c20e54512dd5fb553cdcee23d9df2577.md#p1",
+                    "score": 233.59750000000003,
+                    "source": "validation/04/04242be415f52ddd42356712e3946785c20e54512dd5fb553cdcee23d9df2577.md",
+                    "title": "Days of Wonder",
+                    "preview": "Days of Wonder is a board game publisher owned by Asmodee Group since 2014. Founded in 2002, Days of Wonder distributes its games to 25 countries. It specialises in German-style board games and have branched out to include some online games. Days of Wonder has published games in ",
+                    "entities": [
+                      "Asmodee Group",
+                      "Creative Director",
+                      "Cyrille Daujean",
+                      "Czech",
+                      "Danish",
+                      "Days",
+                      "Dutch",
+                      "English",
+                      "Eric Hautemont",
+                      "Finnish",
+                      "Founded",
+                      "French",
+                      "German",
+                      "Greek",
+                      "Hungarian",
+                      "Italian",
+                      "Japanese",
+                      "Korean",
+                      "Mark Kaufman",
+                      "Norwegian",
+                      "Pierre Gaubil",
+                      "Polish",
+                      "Portuguese",
+                      "Russian",
+                      "Spanish",
+                      "Swedish",
+                      "Under",
+                      "Wonder",
+                      "Yann Corno"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/02/02ff91834226d72193cf93e914f084b128a8e9a40844d170af2963451efae361.md#p1",
+                    "score": 230.9387499999999,
+                    "source": "validation/02/02ff91834226d72193cf93e914f084b128a8e9a40844d170af2963451efae361.md",
+                    "title": "R. Nicholas Burns",
+                    "preview": "R. Nicholas Burns (born January 28, 1956) is a university professor, columnist, lecturer and former American diplomat. He is currently Professor of the Practice of Diplomacy and International Politics at Harvard's John F. Kennedy School of Government and a member of the Board of ",
+                    "entities": [
+                      "American",
+                      "Appeal",
+                      "April",
+                      "Board",
+                      "Burns",
+                      "Bush",
+                      "Center",
+                      "Congress",
+                      "Council",
+                      "Department",
+                      "Director",
+                      "Directors",
+                      "During",
+                      "Future",
+                      "Government",
+                      "Harvard",
+                      "In July",
+                      "Inc",
+                      "India",
+                      "January",
+                      "John",
+                      "March",
+                      "Middle East",
+                      "Practice",
+                      "President George",
+                      "Professor",
+                      "Royal Institute",
+                      "Science",
+                      "Secretary",
+                      "Senate",
+                      "South Asia",
+                      "Special Olympics",
+                      "State",
+                      "Study",
+                      "United States Department",
+                      "Washington"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/03/03858dd2da0565d86894dc04d4a0fea7ad993497a895e94c9e16c3a54baad0e2.md#p1",
+                    "score": 215.565,
+                    "source": "validation/03/03858dd2da0565d86894dc04d4a0fea7ad993497a895e94c9e16c3a54baad0e2.md",
+                    "title": "Kevin Ayers",
+                    "preview": "Kevin Ayers (16 August 1944 – 18 February 2013) was an English singer-songwriter who was a major influential force in the English psychedelic movement. Ayers was a founding member of the pioneering psychedelic band Soft Machine in the mid-1960s, and was closely associated with th",
+                    "entities": [
+                      "After",
+                      "Andy Summers",
+                      "August",
+                      "Ayers",
+                      "Brian Eno",
+                      "Bridget St John",
+                      "British",
+                      "Canterbury",
+                      "Elton John",
+                      "English",
+                      "Everything",
+                      "February",
+                      "France",
+                      "His",
+                      "John Cale",
+                      "Kevin Ayers",
+                      "London",
+                      "Majorca",
+                      "Mike Oldfield",
+                      "New York City",
+                      "Nick Kent",
+                      "Nico",
+                      "Ollie Halsall",
+                      "Robert Wyatt",
+                      "Soft Machine",
+                      "Syd Barrett",
+                      "Tucson",
+                      "Unfairground",
+                      "United Kingdom"
+                    ]
+                  }
+                ],
+                "total_candidates": 5
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-789fcac4-b06b-4186-9983-e58c869b9fb0",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "1b3c4801-d0bd-48be-86c7-b016625381db",
+      "timestamp": 1796210234.6452632
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The question cannot be answered from the retrieved evidence.\n\nThe question cannot be answered from the passages."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 29,
+        "prompt_token_count": 3233,
+        "total_token_count": 3262
+      },
+      "invocation_id": "e-789fcac4-b06b-4186-9983-e58c869b9fb0",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "db3336ab-d88b-49bb-a545-6b1507cb26cf",
+      "timestamp": 1796210318.093127
+    }
+  ]
+}

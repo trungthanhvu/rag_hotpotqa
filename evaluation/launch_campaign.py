@@ -35,7 +35,20 @@ DEFAULT_CONCURRENCY = 8
 DEFAULT_TRACK_LEVEL = "full"
 DEFAULT_SYNC_EVERY = 1
 TRANSIENT_TIMEOUT_RETRIES = 1
+TRANSIENT_TIMEOUT_DELAY_SECONDS = 2.0
 logger = logging.getLogger(__name__)
+
+
+def _is_timeout_failure(error: Exception) -> bool:
+    """Detect timeout failures from ADK/LiteLLM/Ollama error wrappers."""
+    message = str(error).casefold()
+    return any(marker in message for marker in (
+        "timeouterror",
+        " timed out",
+        "read timed out",
+        "litellm.timeout",
+        "agent error timeout",
+    ))
 
 
 def load_questions(path: Path) -> list[dict[str, Any]]:
@@ -148,13 +161,13 @@ async def run_question(runner: InMemoryRunner, question: dict[str, Any]) -> dict
             result["status"] = "completed"
             break
         except Exception as error:
-            timeout_error = "TimeoutError: timed out" in str(error)
+            timeout_error = _is_timeout_failure(error)
             if timeout_error and transient_retry < TRANSIENT_TIMEOUT_RETRIES:
                 logger.warning(
-                    "Question %s timed out; retrying transiently (%s/%s)",
-                    question["id"], transient_retry + 1, TRANSIENT_TIMEOUT_RETRIES
+                    "Question %s timed out (%s); retrying transiently (%s/%s)",
+                    question["id"], error, transient_retry + 1, TRANSIENT_TIMEOUT_RETRIES
                 )
-                await asyncio.sleep(1.0)
+                await asyncio.sleep(TRANSIENT_TIMEOUT_DELAY_SECONDS)
                 continue
             logger.exception("Question %s failed", question["id"])
             result["answer"] = None
@@ -189,7 +202,11 @@ async def run_campaign(
         "status": "in_progress",
         "started_at": datetime.now(timezone.utc).isoformat(),
         "corpus": str(PROJECT_ROOT / "data/corpus/prepared"),
-        "index": os.environ.get("SEMANTIC_INDEX_DIR", "data/vector_store") if preset != "lexical_only" else None,
+        "index": (
+            os.environ.get("SEMANTIC_INDEX_DIR", "data/vector_store")
+            if not preset.startswith("lexical_only")
+            else None
+        ),
         "dataset": {"file": str(question_file), "sha256": hashlib.sha256(question_file.read_bytes()).hexdigest(),
                 "reference": str(reference_file), "reference_sha256": hashlib.sha256(reference_file.read_bytes()).hexdigest(),
                 "question_count": len(questions)},

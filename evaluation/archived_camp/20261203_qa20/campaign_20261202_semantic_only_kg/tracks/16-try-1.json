@@ -1,0 +1,360 @@
+{
+  "question_id": 16,
+  "try": 1,
+  "session_id": "e6a67359-8cda-4bce-a251-74f025e18991",
+  "latency_s": 232.297,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_xu0zjox6",
+              "args": {
+                "hop": "null",
+                "hops": "null",
+                "top_k": "5",
+                "query": "Aichryson or Polypodium",
+                "entities": "null"
+              },
+              "name": "kg_expand"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 50,
+        "prompt_token_count": 1057,
+        "total_token_count": 1107
+      },
+      "invocation_id": "e-fdf400d7-f91b-42bb-9b58-6eb6513187a1",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "f1712155-b21c-4dc3-9f7d-251004a4413a",
+      "timestamp": 1796210021.895838
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_xu0zjox6",
+              "name": "kg_expand",
+              "response": {
+                "query": "Aichryson or Polypodium",
+                "requested_entities": [
+                  "null"
+                ],
+                "seed_entities": [
+                  "Null",
+                  "Aichryson",
+                  "Polypodium"
+                ],
+                "hops": 1,
+                "top_k": 5,
+                "expanded_entities": [
+                  {
+                    "entity": "Davidson",
+                    "score": 1.6500000000000001,
+                    "frequency": 20
+                  },
+                  {
+                    "entity": "Americas",
+                    "score": 1.25,
+                    "frequency": 114
+                  },
+                  {
+                    "entity": "Polypodiaceae",
+                    "score": 1.25,
+                    "frequency": 4
+                  },
+                  {
+                    "entity": "Luke Null",
+                    "score": 1.15,
+                    "frequency": 1
+                  },
+                  {
+                    "entity": "North America",
+                    "score": 1.15,
+                    "frequency": 634
+                  },
+                  {
+                    "entity": "Appalachian",
+                    "score": 1.1,
+                    "frequency": 16
+                  },
+                  {
+                    "entity": "British",
+                    "score": 1.1,
+                    "frequency": 2653
+                  },
+                  {
+                    "entity": "Canary Islands",
+                    "score": 1.1,
+                    "frequency": 27
+                  },
+                  {
+                    "entity": "Greek",
+                    "score": 1.1,
+                    "frequency": 408
+                  },
+                  {
+                    "entity": "July",
+                    "score": 1.1,
+                    "frequency": 3095
+                  },
+                  {
+                    "entity": "Prior",
+                    "score": 1.1,
+                    "frequency": 439
+                  },
+                  {
+                    "entity": "SNL",
+                    "score": 1.1,
+                    "frequency": 12
+                  },
+                  {
+                    "entity": "Theater",
+                    "score": 1.1,
+                    "frequency": 33
+                  },
+                  {
+                    "entity": "Welsh",
+                    "score": 1.1,
+                    "frequency": 155
+                  },
+                  {
+                    "entity": "Aichryson",
+                    "score": 1.0,
+                    "frequency": 1
+                  },
+                  {
+                    "entity": "Null",
+                    "score": 1.0,
+                    "frequency": 1
+                  },
+                  {
+                    "entity": "Polypodium",
+                    "score": 1.0,
+                    "frequency": 9
+                  },
+                  {
+                    "entity": "Ecuador",
+                    "score": 0.6,
+                    "frequency": 32
+                  },
+                  {
+                    "entity": "Europe",
+                    "score": 0.6,
+                    "frequency": 1070
+                  },
+                  {
+                    "entity": "Phlebodium",
+                    "score": 0.6,
+                    "frequency": 2
+                  },
+                  {
+                    "entity": "Africa",
+                    "score": 0.55,
+                    "frequency": 293
+                  },
+                  {
+                    "entity": "American",
+                    "score": 0.55,
+                    "frequency": 12888
+                  },
+                  {
+                    "entity": "Ancient Greek",
+                    "score": 0.55,
+                    "frequency": 36
+                  },
+                  {
+                    "entity": "Australe",
+                    "score": 0.55,
+                    "frequency": 1
+                  },
+                  {
+                    "entity": "Azores",
+                    "score": 0.55,
+                    "frequency": 8
+                  }
+                ],
+                "candidate_documents": [
+                  {
+                    "source": "validation/9a/9a1ac232af70992692a652ede7c319d54265bb8b01d21c4109686e77a1989392.md",
+                    "score": 10.274999999999999,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/ed/ed78f3b2a3839850bf23b036d3d320606fdad76271774045ac15b740c88e5884.md",
+                    "score": 9.9725,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/18/18400abd89553b6abd92dbdc880af8f6451157bbc7b77eda6e7afa06a7f76c04.md",
+                    "score": 5.85,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/7a/7a4617bf69286df08d08a7b4b35cc6d7ba2811a78ba7ac502b92b005dc085f1b.md",
+                    "score": 5.65875,
+                    "paragraph_hits": 1
+                  },
+                  {
+                    "source": "validation/6b/6b2e629e0e82acddf2a35e33465c8e33215f0413619377ebe3068e246a7130c4.md",
+                    "score": 5.405,
+                    "paragraph_hits": 1
+                  }
+                ],
+                "candidate_paragraphs": [
+                  {
+                    "paragraph_id": "validation/9a/9a1ac232af70992692a652ede7c319d54265bb8b01d21c4109686e77a1989392.md#p1",
+                    "score": 10.274999999999999,
+                    "source": "validation/9a/9a1ac232af70992692a652ede7c319d54265bb8b01d21c4109686e77a1989392.md",
+                    "title": "Phlebodium aureum",
+                    "preview": "Phlebodium aureum (golden polypody, golden serpent fern, cabbage palm fern, gold-foot fern, hare-foot fern; syn. \"Polypodium aureum\", \"Polypodium leucatomos\") is an epiphytic fern native to tropical and subtropical regions of the Americas. It is confined to the eastern side of th",
+                    "entities": [
+                      "Americas",
+                      "Bahamas",
+                      "Caribbean",
+                      "Hawaiian",
+                      "Lesser Antilles",
+                      "Paraguay",
+                      "Phlebodium",
+                      "Polypodium",
+                      "Portuguese",
+                      "Puerto Rico",
+                      "South America"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/ed/ed78f3b2a3839850bf23b036d3d320606fdad76271774045ac15b740c88e5884.md#p1",
+                    "score": 9.9725,
+                    "source": "validation/ed/ed78f3b2a3839850bf23b036d3d320606fdad76271774045ac15b740c88e5884.md",
+                    "title": "Luke Null",
+                    "preview": "Luke Null (born July 7, 1990 in Cincinnati, Ohio) is an American actor, comedian, and singer, who currently works as a cast member on \"Saturday Night Live\", having joined the show at the start of its forty-third season. Prior to joining the show, Null was known for performing at ",
+                    "entities": [
+                      "Cincinnati",
+                      "Davidson",
+                      "Luke Null",
+                      "Null",
+                      "Pete Davidson",
+                      "Saturday Night Live",
+                      "SNL",
+                      "Theater"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/18/18400abd89553b6abd92dbdc880af8f6451157bbc7b77eda6e7afa06a7f76c04.md#p1",
+                    "score": 5.85,
+                    "source": "validation/18/18400abd89553b6abd92dbdc880af8f6451157bbc7b77eda6e7afa06a7f76c04.md",
+                    "title": "Global Warming Tour",
+                    "preview": "The Global Warming Tour was a concert tour by American hard rock band Aerosmith that included 67 concert performances across North America, Oceania, Asia and Latin America. Prior to the first leg of the tour, the band played a private event for Walmart shareholders. The first leg",
+                    "entities": [
+                      "Davidson",
+                      "North America",
+                      "Prior"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/7a/7a4617bf69286df08d08a7b4b35cc6d7ba2811a78ba7ac502b92b005dc085f1b.md#p1",
+                    "score": 5.65875,
+                    "source": "validation/7a/7a4617bf69286df08d08a7b4b35cc6d7ba2811a78ba7ac502b92b005dc085f1b.md",
+                    "title": "Aichryson",
+                    "preview": "Aichryson is a genus of about 15 species of succulent, subtropical plants, mostly native to the Canary Islands, with a few in the Azores, Madeira and Morocco, and one in Portugal.",
+                    "entities": [
+                      "Aichryson",
+                      "Azores",
+                      "Canary Islands",
+                      "Madeira",
+                      "Morocco",
+                      "Portugal"
+                    ]
+                  },
+                  {
+                    "paragraph_id": "validation/6b/6b2e629e0e82acddf2a35e33465c8e33215f0413619377ebe3068e246a7130c4.md#p1",
+                    "score": 5.405,
+                    "source": "validation/6b/6b2e629e0e82acddf2a35e33465c8e33215f0413619377ebe3068e246a7130c4.md",
+                    "title": "Polypodium australe",
+                    "preview": "Polypodium is derived from the Greek \"Polus\", many, and \"podion\", small foot, since the rhizome bears numerous roots. \"Australe\" comes from the Latin \"auter\", wind of the south, for in Europe, this species grows more particularly in southern France. The common polypody is medicin",
+                    "entities": [
+                      "Australe",
+                      "Dioscorides",
+                      "Greek",
+                      "Latin",
+                      "Polus",
+                      "Polypodium"
+                    ]
+                  }
+                ],
+                "total_candidates": 5,
+                "input_warnings": [
+                  "hops value 'null' was invalid; using default 1. Valid range is 1..4."
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-fdf400d7-f91b-42bb-9b58-6eb6513187a1",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "49f981d8-4d64-42bd-ab4d-c86158aecb7b",
+      "timestamp": 1796210022.0008042
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The question cannot be answered from the passages.\n\nThere is no information about the number of species in Aichryson or Polypodium in the provided passages."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 47,
+        "prompt_token_count": 2527,
+        "total_token_count": 2574
+      },
+      "invocation_id": "e-fdf400d7-f91b-42bb-9b58-6eb6513187a1",
+      "author": "semantic_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "semantic_search_agent@1"
+      },
+      "id": "fd2a920a-ff5b-4001-8339-d93cff4702ee",
+      "timestamp": 1796210176.0380201
+    }
+  ]
+}

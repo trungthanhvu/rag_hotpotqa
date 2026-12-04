@@ -1,0 +1,798 @@
+{
+  "question_id": 15,
+  "try": 1,
+  "session_id": "3a02b55d-eae0-419b-bc3e-7a21a20c7699",
+  "latency_s": 856.908,
+  "status": "completed",
+  "events": [
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_k80enydr",
+              "args": {
+                "prompt": "Orlando Maturana had to compete with what other Colombian retired footballer for the national football team"
+              },
+              "name": "key_word"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 36,
+        "prompt_token_count": 1455,
+        "total_token_count": 1491
+      },
+      "invocation_id": "e-9bb2a332-c488-4e30-b5b2-e010db75ba97",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "64bb78fa-eff8-41f1-99ac-758126b5b0f6",
+      "timestamp": 1796117329.7947662
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_k80enydr",
+              "name": "key_word",
+              "response": {
+                "result": [
+                  "Orlando",
+                  "Maturana",
+                  "Colombian",
+                  "footballer",
+                  "national",
+                  "team"
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-9bb2a332-c488-4e30-b5b2-e010db75ba97",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "d5967095-437a-428b-9f3f-d4e33ec62c9b",
+      "timestamp": 1796117409.747294
+    },
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_52edocly",
+              "args": {
+                "query": "Colombian footballer national team striker position",
+                "keywords": "['Orlando', 'Maturana', 'Colombian', 'footballer', 'national', 'team']"
+              },
+              "name": "read_catalog"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 54,
+        "prompt_token_count": 683,
+        "total_token_count": 737
+      },
+      "invocation_id": "e-9bb2a332-c488-4e30-b5b2-e010db75ba97",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "613f25a5-5e3d-43d4-afb6-1d1228c1e39f",
+      "timestamp": 1796117593.8897321
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_52edocly",
+              "name": "read_catalog",
+              "response": {
+                "mode": "query",
+                "file_path": null,
+                "query": "Colombian footballer national team striker position",
+                "part_count_scanned": 3,
+                "result_count": 0,
+                "results": []
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-9bb2a332-c488-4e30-b5b2-e010db75ba97",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "7a71c9c5-de1f-4580-b61c-f4186d45fb57",
+      "timestamp": 1796117614.925055
+    },
+    {
+      "model_version": "ollama_chat/llama3.1:8b",
+      "content": {
+        "parts": [
+          {
+            "function_call": {
+              "id": "call_95tscuw3",
+              "args": {
+                "keywords": "['Orlando', 'Maturana', 'Colombian', 'footballer', 'national', 'team']"
+              },
+              "name": "ranked_keyword_search"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "finish_reason": "STOP",
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 42,
+        "prompt_token_count": 791,
+        "total_token_count": 833
+      },
+      "invocation_id": "e-9bb2a332-c488-4e30-b5b2-e010db75ba97",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "long_running_tool_ids": [],
+      "id": "0fb0e16f-a656-4e4a-a9bb-bb5d8f45d9bd",
+      "timestamp": 1796117709.1520278
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "function_response": {
+              "id": "call_95tscuw3",
+              "name": "ranked_keyword_search",
+              "response": {
+                "matches": {
+                  "Orlando": [
+                    {
+                      "path": "validation/95/95e8ffac3098d828ba4410b184c7695c89e750e8140d860ea9aa0920450a9785.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Orlando Maturana",
+                      "snippets": [
+                        "Maturana made several appearances for the senior Colombia national football team, including four matches at the 1993 Copa América. He officially represented the Colombian national football team in 6 occasions. He also made several appearances for the Colombian national team in unofficial games, most notably in 1993 against Bayern Munich and Palmeiras. Orlando Maturana was a prolific and creative goal scorer who earn a reputation as a poacher. His success in the national team was hampered by the availability of several more successful strikers such as Iván Valenciano, Antony de Ávila, John Jairo Trellez, Víctor Aristizábal, Luis Zuleta, Faustino Asprilla, Adolfo Valencia, and several other members of what is known today as the Colombian dream generation."
+                      ]
+                    },
+                    {
+                      "path": "validation/df/df0d4dd53a92cf7780fb730d37f0682a0b1de53879795b353036629b8e45e839.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "List of Orlando Magic seasons",
+                      "snippets": [
+                        "This is a list of seasons completed by the Orlando Magic. The Orlando Magic are an American professional basketball team based in Orlando, Florida. They play in the Southeast Division of the Eastern Conference of the National Basketball Association (NBA). The team was established in 1989. The Magic have not won an NBA title, but have appeared in the NBA Finals twice, in 1995 and 2009. The best record posted by the Magic was 60–22, in the 1995–96 season, and their worst record was 18–64, in the team's inaugural season."
+                      ]
+                    },
+                    {
+                      "path": "validation/83/83977fdd0ad7989b3a8dbbbbee92f8b8e621126f3f33bbab43cf06f087ea45ff.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Mario Hezonja",
+                      "snippets": [
+                        "Mario Hezonja (; born 25 February 1995) is a Croatian professional basketball player for the Orlando Magic of the National Basketball Association (NBA). He also represents the Croatian national team internationally. He primarily plays at the shooting guard position, but he can also play as a small forward. He was selected with the fifth overall pick in the 2015 NBA draft by the Orlando Magic."
+                      ]
+                    },
+                    {
+                      "path": "validation/96/96e187b184a5a87fbaa75f8d05f83689a997431a31bbd50beca7205e78f4889d.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "2009–10 Atlanta Hawks season",
+                      "snippets": [
+                        "The 2009–10 Atlanta Hawks season was the 60th season of the Atlanta Hawks in the National Basketball Association (NBA). The team was eliminated in the second round of the 2010 NBA Playoffs on May 10 by the Orlando Magic."
+                      ]
+                    },
+                    {
+                      "path": "validation/76/767d1bb2d4e7ada49be08b5aeee6dea25fe829d54cf90cddd8f93b7a17ac37ed.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "2012 NBA All-Star Game",
+                      "snippets": [
+                        "The 2012 NBA All-Star Game was an exhibition basketball game which was played on February 26, 2012 at 7:30 p.m. EST at the Amway Center in Orlando, Florida, home of the Orlando Magic. This game was the 61st edition of the National Basketball Association (NBA) All-Star Game and was played during the 2011–12 NBA season. The Orlando Magic were awarded the All-Star Game in an announcement by commissioner David Stern on May 4, 2010. This was also the second time that Orlando has hosted the All-Star Game; the city had previously hosted the event in 1992 in the Orlando Arena, the Magic's previous home arena. This game also marked the first time an Eastern Conference city hosted an All-Star game since Atlanta in 2003. Despite the 2011 NBA lockout, which reduced the regular season to sixty-six games on a condensed schedule, the All-Star Game took place as scheduled. The Western Conference team defeated the Eastern Conference team 152–149."
+                      ]
+                    },
+                    {
+                      "path": "validation/4f/4f8f4a6b8a6c5d43b8386aca6d062e165b074c3458b96f7a47d10e3a351cba54.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Orlando Health/Amtrak station",
+                      "snippets": [
+                        "Orlando Health/Amtrak station, also known as Orlando station, is a train station in Orlando, Florida. It is served by Amtrak, the national railroad passenger system of the United States, and SunRail, the commuter rail service of Greater Orlando, as well as local and intercity buses. It serves Amtrak's \"Silver Meteor\" and \"Silver Star\" lines. Built in 1926, the historic station is located approximately one mile south of Downtown Orlando near the campus of Orlando Health. Serving 160,442 passengers at last measure in 2013, The station is Amtrak's fifth busiest in the Southeastern United States; it is the second busiest Amtrak station in Florida, behind the Sanford station of the Auto Train."
+                      ]
+                    },
+                    {
+                      "path": "validation/db/dbb184ad7c93f760ded18405231575ac63795567dee870f84037ce5a033e666e.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Miles Joseph",
+                      "snippets": [
+                        "Miles Joseph (born May 2, 1974) is an American soccer manager and retired U.S. soccer player who earned three caps with the United States national soccer team. He spent six seasons in Major League Soccer and the part of one season in Major Indoor Soccer League. He was also a member of the U.S. soccer team at the 1996 Summer Olympics. He is currently an assistant coach for Orlando City SC in Major League Soccer."
+                      ]
+                    },
+                    {
+                      "path": "validation/d0/d00550dacf02949732a769c0e0ae55a5faae1afcdc4a1d5ce38375ff3a8390f3.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Trinity Lutheran School (Orlando, Florida)",
+                      "snippets": [
+                        "Trinity Lutheran School is a Lutheran school in Orlando, Florida caring for children from infancy through 8th grade. The school is a ministry of Trinity Lutheran Church and has served the community in Downtown Orlando since 1953. Trinity Lutheran School is a fully accredited school as recognized by the National Lutheran School Accreditation of the Lutheran Church–Missouri Synod. and Southern Association of Colleges and Schools."
+                      ]
+                    },
+                    {
+                      "path": "validation/00/001f94219d28f59017426aa09476825d87486c33efe4c1d74d886d69b1039000.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Victor Oladipo",
+                      "snippets": [
+                        "Kehinde Babatunde Victor Oladipo (born May 4, 1992) is an American professional basketball player for the Indiana Pacers of the National Basketball Association (NBA). He played college basketball for the Indiana Hoosiers where he was named the \"Sporting News\" Men's College Basketball Player of the Year, the National Co-Defensive Player of the Year, and a first-team All-American by the USBWA and \"Sporting News\". That same year, he was also named the winner of the Adolph Rupp Trophy, given annually to the top player in men's NCAA Division I basketball. Oladipo was drafted with the second overall pick in the 2013 NBA draft by the Orlando Magic and went on to be named to the NBA All-Rookie first team."
+                      ]
+                    },
+                    {
+                      "path": "validation/03/0351b4c802c8d4aedff6a25400f006f25f0da1144ca713e8f0348615a6cd4cd1.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "2017 NBA Summer League",
+                      "snippets": [
+                        "The 2017 NBA Summer League consisted of three pro basketball leagues organized by the National Basketball Association (NBA): the Orlando Pro Summer League, Utah Jazz Summer League, and Las Vegas Summer League."
+                      ]
+                    }
+                  ],
+                  "Maturana": [
+                    {
+                      "path": "validation/95/95e8ffac3098d828ba4410b184c7695c89e750e8140d860ea9aa0920450a9785.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Orlando Maturana",
+                      "snippets": [
+                        "Maturana made several appearances for the senior Colombia national football team, including four matches at the 1993 Copa América. He officially represented the Colombian national football team in 6 occasions. He also made several appearances for the Colombian national team in unofficial games, most notably in 1993 against Bayern Munich and Palmeiras. Orlando Maturana was a prolific and creative goal scorer who earn a reputation as a poacher. His success in the national team was hampered by the availability of several more successful strikers such as Iván Valenciano, Antony de Ávila, John Jairo Trellez, Víctor Aristizábal, Luis Zuleta, Faustino Asprilla, Adolfo Valencia, and several other members of what is known today as the Colombian dream generation."
+                      ]
+                    },
+                    {
+                      "path": "validation/25/25e5e76e40b48daddf1c65b398eaed46852e2f1887e3f8aba542933567c7d8d4.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Francisco Maturana",
+                      "snippets": [
+                        "Francisco Antonio Maturana García, also known as \"Pacho\" Maturana (born February 15, 1949) is a Colombian ex-football player and football manager. During his time managing most noticeably Atletico Nacional and the Colombian national football team, he achieved success marking an era in Colombian football by leading Nacional to be the first Colombian team to win the Copa Libertadores in 1989, while winning Colombia's first ever national title: the Copa America in 2001."
+                      ]
+                    }
+                  ],
+                  "Colombian": [
+                    {
+                      "path": "validation/95/95e8ffac3098d828ba4410b184c7695c89e750e8140d860ea9aa0920450a9785.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Orlando Maturana",
+                      "snippets": [
+                        "Maturana made several appearances for the senior Colombia national football team, including four matches at the 1993 Copa América. He officially represented the Colombian national football team in 6 occasions. He also made several appearances for the Colombian national team in unofficial games, most notably in 1993 against Bayern Munich and Palmeiras. Orlando Maturana was a prolific and creative goal scorer who earn a reputation as a poacher. His success in the national team was hampered by the availability of several more successful strikers such as Iván Valenciano, Antony de Ávila, John Jairo Trellez, Víctor Aristizábal, Luis Zuleta, Faustino Asprilla, Adolfo Valencia, and several other members of what is known today as the Colombian dream generation."
+                      ]
+                    },
+                    {
+                      "path": "validation/25/25e5e76e40b48daddf1c65b398eaed46852e2f1887e3f8aba542933567c7d8d4.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Francisco Maturana",
+                      "snippets": [
+                        "Francisco Antonio Maturana García, also known as \"Pacho\" Maturana (born February 15, 1949) is a Colombian ex-football player and football manager. During his time managing most noticeably Atletico Nacional and the Colombian national football team, he achieved success marking an era in Colombian football by leading Nacional to be the first Colombian team to win the Copa Libertadores in 1989, while winning Colombia's first ever national title: the Copa America in 2001."
+                      ]
+                    },
+                    {
+                      "path": "validation/61/61fef492480ca8f7add664f17bb00e4d83f5c272f3721a8b5ca34bca736aea85.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Adolfo Valencia",
+                      "snippets": [
+                        "Adolfo José Valencia Mosquera (born 6 February 1968) is a Colombian retired footballer who played as a striker."
+                      ]
+                    },
+                    {
+                      "path": "validation/0e/0ed61ced461d8ddce0876521e3b924b76f1990167f1cd481c6aa99296fa201d3.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Edwin Congo",
+                      "snippets": [
+                        "Edwin Arturo Congo Murillo (born 7 October 1976 in Bogotá) is a Colombian retired footballer who played as a striker."
+                      ]
+                    },
+                    {
+                      "path": "validation/b5/b5843d141dc139775203fba6a4d4ef118a7acdf441deebbde4e637f508a0ab3a.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Víctor Aristizábal",
+                      "snippets": [
+                        "Víctor Hugo Aristizábal Posada (born 9 December 1971 in Medellín, Antioquia) is a Colombian retired football striker. Aristizábal scored 15 goals in 66 games for the Colombia national team between 1993 and 2003."
+                      ]
+                    },
+                    {
+                      "path": "validation/3e/3ef8387a31d2fda9a6f995468c81b13ccc03369188707faff2db2b102d3c32f2.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Robinson Rentería",
+                      "snippets": [
+                        "Luis Robinson Rentería Cuesta is a Colombian retired footballer who played as striker. Best known for his prolific goal tally of 19 goals in the 2006-07 Venezuelan Primera División season."
+                      ]
+                    },
+                    {
+                      "path": "validation/a5/a54f1fe49fad45423971ac913cb187a966a4777a25239d7f86c72e6551481a83.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Giovanni Moreno",
+                      "snippets": [
+                        "Giovanni Andrés Moreno Cardona (born 1 July 1986) is a Colombian footballer who plays for and captains Chinese Super League club Shanghai Greenland Shenhua where he primarily operates as an attacking midfielder."
+                      ]
+                    },
+                    {
+                      "path": "validation/73/739b595ce0d36250b0098aecb1bb7b1e88a18d30e34f68a80e33c1d2ab434042.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Fredy Guarín",
+                      "snippets": [
+                        "Fredy Alejandro Guarín Vásquez (] ; born 30 June 1986) is a Colombian professional footballer who plays for Chinese club Shanghai Greenland Shenhua FC. A versatile player, he is comfortable as a central, defensive or right midfielder."
+                      ]
+                    },
+                    {
+                      "path": "validation/8c/8c622cf43cb1012a9bd2652ff3168e0e46a5819607a47c6125b056842784c90a.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Kelis Peduzine",
+                      "snippets": [
+                        "Kelis Johana Peduzine Vargas (born 21 April 1983) is a Colombian retired football defender who played for the Colombia women's national football team. She competed at the 2011 FIFA Women's World Cup and the 2012 Summer Olympics. At the club level, she played for CD Eba."
+                      ]
+                    },
+                    {
+                      "path": "validation/1c/1c0d47e8c419b694d124333f9e67ee5da4b165634813a187cc3ce977da66dfc0.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "National symbols of Colombia",
+                      "snippets": [
+                        "The National symbols of Colombia are the symbols which represent the national identity of the Republic of Colombia as a sovereign state. The national symbols intend to represent the Colombian identity by creating visual, verbal cultural iconic representations of the national people, values, goals, and history."
+                      ]
+                    }
+                  ],
+                  "footballer": [
+                    {
+                      "path": "validation/61/61fef492480ca8f7add664f17bb00e4d83f5c272f3721a8b5ca34bca736aea85.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Adolfo Valencia",
+                      "snippets": [
+                        "Adolfo José Valencia Mosquera (born 6 February 1968) is a Colombian retired footballer who played as a striker."
+                      ]
+                    },
+                    {
+                      "path": "validation/0e/0ed61ced461d8ddce0876521e3b924b76f1990167f1cd481c6aa99296fa201d3.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Edwin Congo",
+                      "snippets": [
+                        "Edwin Arturo Congo Murillo (born 7 October 1976 in Bogotá) is a Colombian retired footballer who played as a striker."
+                      ]
+                    },
+                    {
+                      "path": "validation/3e/3ef8387a31d2fda9a6f995468c81b13ccc03369188707faff2db2b102d3c32f2.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Robinson Rentería",
+                      "snippets": [
+                        "Luis Robinson Rentería Cuesta is a Colombian retired footballer who played as striker. Best known for his prolific goal tally of 19 goals in the 2006-07 Venezuelan Primera División season."
+                      ]
+                    },
+                    {
+                      "path": "validation/a5/a54f1fe49fad45423971ac913cb187a966a4777a25239d7f86c72e6551481a83.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Giovanni Moreno",
+                      "snippets": [
+                        "Giovanni Andrés Moreno Cardona (born 1 July 1986) is a Colombian footballer who plays for and captains Chinese Super League club Shanghai Greenland Shenhua where he primarily operates as an attacking midfielder."
+                      ]
+                    },
+                    {
+                      "path": "validation/51/51977d39591c8ad0657ccfa690486a168d5c4f7f4d9f5e8697c852ae3e59f850.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Lai Shiu Wing",
+                      "snippets": [
+                        "Lai Shiu Wing (, 1917–26 July 1988) was a former professional footballer. He was a member of China national team. He was the head coach of Hong Kong national football team."
+                      ]
+                    },
+                    {
+                      "path": "validation/73/739b595ce0d36250b0098aecb1bb7b1e88a18d30e34f68a80e33c1d2ab434042.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Fredy Guarín",
+                      "snippets": [
+                        "Fredy Alejandro Guarín Vásquez (] ; born 30 June 1986) is a Colombian professional footballer who plays for Chinese club Shanghai Greenland Shenhua FC. A versatile player, he is comfortable as a central, defensive or right midfielder."
+                      ]
+                    },
+                    {
+                      "path": "validation/9a/9a5af596cdd7b17dd5a6e9e553b37962cd4f9310ffab2ca9c36b45243f9c75b8.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Piet Ouderland",
+                      "snippets": [
+                        "Piet Ouderland (17 March 1933 – 3 September 2017) was a Dutch footballer and basketball player. As a footballer, he played as a striker for Ajax, AZ Alkmaar and the Netherlands national team. For Ajax, he made 261 total appearances with the club between 1955 and 1964, becoming a member of Club van 100. He also made seven appearances with the national team in 1962 and 1963. As a basketball player, he also played for the national team, making him the first Dutchman to play for the national sides of football and basketball."
+                      ]
+                    },
+                    {
+                      "path": "validation/d8/d8208fd404ae3083d0bc3c77295af57b7d20cc3f1589d50344729d6f04a87da2.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Kasper Lorentzen",
+                      "snippets": [
+                        "Kasper Wellemberg Lorentzen (born November 19, 1985) is a Danish retired professional footballer, who played as a midfielder or forward. He has represented various Danish youth national football teams, most recently the Danish under-21 national team, playing a combined 58 youth national team matches and scoring 20 goals."
+                      ]
+                    },
+                    {
+                      "path": "validation/bb/bb474445903c45cc1f87a1df0b04bf3ca36435e5a30aefc9169f6b6c40dede99.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Mariano Amaro",
+                      "snippets": [
+                        "Mariano Rodrigues Amaro (7 August 1914 – 23 May 1978), was a Portuguese footballer who played midfielder for Belenenses and the Portugal national team."
+                      ]
+                    },
+                    {
+                      "path": "validation/ee/ee3bc877f94b797e93c09a0d1144a575e522e47d1c4c50e4fba2421439d1b202.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Than Than Htwe",
+                      "snippets": [
+                        "Than Than Htwe was a retired footballer from Myanmar who played for the Myanmar women's national football team as a midfielder. She played for the Myanmar women's national football team for about 15 years and retired in 2015 due to her age and injury. She was well known for her accurate long shots. She scored her last goal for Myanmar women's national football team in the match against Chinese Taipei women's national football team on 22 September 2015 in the 2015–16 AFC Women's Olympic Qualifying Tournament. Than Than Htwe along with a Myanmar footballer Kyaw Ko Ko are part of the ‘Protect the Goal’ for Myanmar athletes to raise awareness in Burma on HIV/AIDS and prevention."
+                      ]
+                    }
+                  ],
+                  "national": [
+                    {
+                      "path": "validation/95/95e8ffac3098d828ba4410b184c7695c89e750e8140d860ea9aa0920450a9785.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Orlando Maturana",
+                      "snippets": [
+                        "Maturana made several appearances for the senior Colombia national football team, including four matches at the 1993 Copa América. He officially represented the Colombian national football team in 6 occasions. He also made several appearances for the Colombian national team in unofficial games, most notably in 1993 against Bayern Munich and Palmeiras. Orlando Maturana was a prolific and creative goal scorer who earn a reputation as a poacher. His success in the national team was hampered by the availability of several more successful strikers such as Iván Valenciano, Antony de Ávila, John Jairo Trellez, Víctor Aristizábal, Luis Zuleta, Faustino Asprilla, Adolfo Valencia, and several other members of what is known today as the Colombian dream generation."
+                      ]
+                    },
+                    {
+                      "path": "validation/25/25e5e76e40b48daddf1c65b398eaed46852e2f1887e3f8aba542933567c7d8d4.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Francisco Maturana",
+                      "snippets": [
+                        "Francisco Antonio Maturana García, also known as \"Pacho\" Maturana (born February 15, 1949) is a Colombian ex-football player and football manager. During his time managing most noticeably Atletico Nacional and the Colombian national football team, he achieved success marking an era in Colombian football by leading Nacional to be the first Colombian team to win the Copa Libertadores in 1989, while winning Colombia's first ever national title: the Copa America in 2001."
+                      ]
+                    },
+                    {
+                      "path": "validation/b5/b5843d141dc139775203fba6a4d4ef118a7acdf441deebbde4e637f508a0ab3a.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Víctor Aristizábal",
+                      "snippets": [
+                        "Víctor Hugo Aristizábal Posada (born 9 December 1971 in Medellín, Antioquia) is a Colombian retired football striker. Aristizábal scored 15 goals in 66 games for the Colombia national team between 1993 and 2003."
+                      ]
+                    },
+                    {
+                      "path": "validation/df/df0d4dd53a92cf7780fb730d37f0682a0b1de53879795b353036629b8e45e839.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "List of Orlando Magic seasons",
+                      "snippets": [
+                        "This is a list of seasons completed by the Orlando Magic. The Orlando Magic are an American professional basketball team based in Orlando, Florida. They play in the Southeast Division of the Eastern Conference of the National Basketball Association (NBA). The team was established in 1989. The Magic have not won an NBA title, but have appeared in the NBA Finals twice, in 1995 and 2009. The best record posted by the Magic was 60–22, in the 1995–96 season, and their worst record was 18–64, in the team's inaugural season."
+                      ]
+                    },
+                    {
+                      "path": "validation/83/83977fdd0ad7989b3a8dbbbbee92f8b8e621126f3f33bbab43cf06f087ea45ff.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Mario Hezonja",
+                      "snippets": [
+                        "Mario Hezonja (; born 25 February 1995) is a Croatian professional basketball player for the Orlando Magic of the National Basketball Association (NBA). He also represents the Croatian national team internationally. He primarily plays at the shooting guard position, but he can also play as a small forward. He was selected with the fifth overall pick in the 2015 NBA draft by the Orlando Magic."
+                      ]
+                    },
+                    {
+                      "path": "validation/51/51977d39591c8ad0657ccfa690486a168d5c4f7f4d9f5e8697c852ae3e59f850.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Lai Shiu Wing",
+                      "snippets": [
+                        "Lai Shiu Wing (, 1917–26 July 1988) was a former professional footballer. He was a member of China national team. He was the head coach of Hong Kong national football team."
+                      ]
+                    },
+                    {
+                      "path": "validation/9a/9a5af596cdd7b17dd5a6e9e553b37962cd4f9310ffab2ca9c36b45243f9c75b8.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Piet Ouderland",
+                      "snippets": [
+                        "Piet Ouderland (17 March 1933 – 3 September 2017) was a Dutch footballer and basketball player. As a footballer, he played as a striker for Ajax, AZ Alkmaar and the Netherlands national team. For Ajax, he made 261 total appearances with the club between 1955 and 1964, becoming a member of Club van 100. He also made seven appearances with the national team in 1962 and 1963. As a basketball player, he also played for the national team, making him the first Dutchman to play for the national sides of football and basketball."
+                      ]
+                    },
+                    {
+                      "path": "validation/8c/8c622cf43cb1012a9bd2652ff3168e0e46a5819607a47c6125b056842784c90a.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Kelis Peduzine",
+                      "snippets": [
+                        "Kelis Johana Peduzine Vargas (born 21 April 1983) is a Colombian retired football defender who played for the Colombia women's national football team. She competed at the 2011 FIFA Women's World Cup and the 2012 Summer Olympics. At the club level, she played for CD Eba."
+                      ]
+                    },
+                    {
+                      "path": "validation/d8/d8208fd404ae3083d0bc3c77295af57b7d20cc3f1589d50344729d6f04a87da2.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Kasper Lorentzen",
+                      "snippets": [
+                        "Kasper Wellemberg Lorentzen (born November 19, 1985) is a Danish retired professional footballer, who played as a midfielder or forward. He has represented various Danish youth national football teams, most recently the Danish under-21 national team, playing a combined 58 youth national team matches and scoring 20 goals."
+                      ]
+                    },
+                    {
+                      "path": "validation/96/96e187b184a5a87fbaa75f8d05f83689a997431a31bbd50beca7205e78f4889d.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "2009–10 Atlanta Hawks season",
+                      "snippets": [
+                        "The 2009–10 Atlanta Hawks season was the 60th season of the Atlanta Hawks in the National Basketball Association (NBA). The team was eliminated in the second round of the 2010 NBA Playoffs on May 10 by the Orlando Magic."
+                      ]
+                    }
+                  ],
+                  "team": [
+                    {
+                      "path": "validation/95/95e8ffac3098d828ba4410b184c7695c89e750e8140d860ea9aa0920450a9785.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Orlando Maturana",
+                      "snippets": [
+                        "Maturana made several appearances for the senior Colombia national football team, including four matches at the 1993 Copa América. He officially represented the Colombian national football team in 6 occasions. He also made several appearances for the Colombian national team in unofficial games, most notably in 1993 against Bayern Munich and Palmeiras. Orlando Maturana was a prolific and creative goal scorer who earn a reputation as a poacher. His success in the national team was hampered by the availability of several more successful strikers such as Iván Valenciano, Antony de Ávila, John Jairo Trellez, Víctor Aristizábal, Luis Zuleta, Faustino Asprilla, Adolfo Valencia, and several other members of what is known today as the Colombian dream generation."
+                      ]
+                    },
+                    {
+                      "path": "validation/25/25e5e76e40b48daddf1c65b398eaed46852e2f1887e3f8aba542933567c7d8d4.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Francisco Maturana",
+                      "snippets": [
+                        "Francisco Antonio Maturana García, also known as \"Pacho\" Maturana (born February 15, 1949) is a Colombian ex-football player and football manager. During his time managing most noticeably Atletico Nacional and the Colombian national football team, he achieved success marking an era in Colombian football by leading Nacional to be the first Colombian team to win the Copa Libertadores in 1989, while winning Colombia's first ever national title: the Copa America in 2001."
+                      ]
+                    },
+                    {
+                      "path": "validation/b5/b5843d141dc139775203fba6a4d4ef118a7acdf441deebbde4e637f508a0ab3a.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Víctor Aristizábal",
+                      "snippets": [
+                        "Víctor Hugo Aristizábal Posada (born 9 December 1971 in Medellín, Antioquia) is a Colombian retired football striker. Aristizábal scored 15 goals in 66 games for the Colombia national team between 1993 and 2003."
+                      ]
+                    },
+                    {
+                      "path": "validation/df/df0d4dd53a92cf7780fb730d37f0682a0b1de53879795b353036629b8e45e839.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "List of Orlando Magic seasons",
+                      "snippets": [
+                        "This is a list of seasons completed by the Orlando Magic. The Orlando Magic are an American professional basketball team based in Orlando, Florida. They play in the Southeast Division of the Eastern Conference of the National Basketball Association (NBA). The team was established in 1989. The Magic have not won an NBA title, but have appeared in the NBA Finals twice, in 1995 and 2009. The best record posted by the Magic was 60–22, in the 1995–96 season, and their worst record was 18–64, in the team's inaugural season."
+                      ]
+                    },
+                    {
+                      "path": "validation/83/83977fdd0ad7989b3a8dbbbbee92f8b8e621126f3f33bbab43cf06f087ea45ff.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Mario Hezonja",
+                      "snippets": [
+                        "Mario Hezonja (; born 25 February 1995) is a Croatian professional basketball player for the Orlando Magic of the National Basketball Association (NBA). He also represents the Croatian national team internationally. He primarily plays at the shooting guard position, but he can also play as a small forward. He was selected with the fifth overall pick in the 2015 NBA draft by the Orlando Magic."
+                      ]
+                    },
+                    {
+                      "path": "validation/51/51977d39591c8ad0657ccfa690486a168d5c4f7f4d9f5e8697c852ae3e59f850.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Lai Shiu Wing",
+                      "snippets": [
+                        "Lai Shiu Wing (, 1917–26 July 1988) was a former professional footballer. He was a member of China national team. He was the head coach of Hong Kong national football team."
+                      ]
+                    },
+                    {
+                      "path": "validation/9a/9a5af596cdd7b17dd5a6e9e553b37962cd4f9310ffab2ca9c36b45243f9c75b8.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Piet Ouderland",
+                      "snippets": [
+                        "Piet Ouderland (17 March 1933 – 3 September 2017) was a Dutch footballer and basketball player. As a footballer, he played as a striker for Ajax, AZ Alkmaar and the Netherlands national team. For Ajax, he made 261 total appearances with the club between 1955 and 1964, becoming a member of Club van 100. He also made seven appearances with the national team in 1962 and 1963. As a basketball player, he also played for the national team, making him the first Dutchman to play for the national sides of football and basketball."
+                      ]
+                    },
+                    {
+                      "path": "validation/8c/8c622cf43cb1012a9bd2652ff3168e0e46a5819607a47c6125b056842784c90a.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Kelis Peduzine",
+                      "snippets": [
+                        "Kelis Johana Peduzine Vargas (born 21 April 1983) is a Colombian retired football defender who played for the Colombia women's national football team. She competed at the 2011 FIFA Women's World Cup and the 2012 Summer Olympics. At the club level, she played for CD Eba."
+                      ]
+                    },
+                    {
+                      "path": "validation/d8/d8208fd404ae3083d0bc3c77295af57b7d20cc3f1589d50344729d6f04a87da2.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "Kasper Lorentzen",
+                      "snippets": [
+                        "Kasper Wellemberg Lorentzen (born November 19, 1985) is a Danish retired professional footballer, who played as a midfielder or forward. He has represented various Danish youth national football teams, most recently the Danish under-21 national team, playing a combined 58 youth national team matches and scoring 20 goals."
+                      ]
+                    },
+                    {
+                      "path": "validation/96/96e187b184a5a87fbaa75f8d05f83689a997431a31bbd50beca7205e78f4889d.md",
+                      "lines": [
+                        3
+                      ],
+                      "title": "2009–10 Atlanta Hawks season",
+                      "snippets": [
+                        "The 2009–10 Atlanta Hawks season was the 60th season of the Atlanta Hawks in the National Basketball Association (NBA). The team was eliminated in the second round of the 2010 NBA Playoffs on May 10 by the Orlando Magic."
+                      ]
+                    }
+                  ]
+                },
+                "total_matches": {
+                  "Orlando": 178,
+                  "Maturana": 2,
+                  "Colombian": 69,
+                  "footballer": 656,
+                  "national": 5688,
+                  "team": 3834
+                },
+                "next_offset": 10
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocation_id": "e-9bb2a332-c488-4e30-b5b2-e010db75ba97",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "39026ea8-ae87-4390-8e6e-5d5532d561dc",
+      "timestamp": 1796117747.81474
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "sufficient\n\nThe passage at id 1 states that Orlando Maturana had to compete with several more successful strikers for the national football team's striker position, including Iván Valenciano, Antony de Ávila, John Jairo Trellez, Víctor Aristizábal, Luis Zuleta, Faustino Asprilla, Adolfo Valencia, and several other members of what is known today as the Colombian dream generation. [1, text: \"His success in the national team was hampered by the availability of several more successful strikers such as Iván Valenciano, Antony de Ávila, John Jairo Trellez, Víctor Aristizábal, Luis Zuleta, Faustino Asprilla, Adolfo Valencia, and several other members of what is known today as the Colombian dream generation.\"]\n\nSources:\n- Orlando Maturana — validation/95/95e8ffac3098d828ba4410b184c7695c89e750e8140d860ea9aa0920450a9785.md\n  \"His success in the national team was hampered by the availability of several more successful strikers such as Iván Valenciano, Antony de Ávila, John Jairo Trellez, Víctor Aristizábal, Luis Zuleta, Faustino Asprilla, Adolfo Valencia, and several other members of what is known today as the Colombian dream generation.\"\n  Paragraph:\n    Maturana made several appearances for the senior Colombia national football team, including four matches at the 1993 Copa América. He officially represented the Colombian national football team in 6 occasions. He also made several appearances for the Colombian national team in unofficial games, most notably in 1993 against Bayern Munich and Palmeiras. Orlando Maturana was a prolific and creative goal scorer who earn a reputation as a poacher. His success in the national team was hampered by the availability of several more successful strikers such as Iván Valenciano, Antony de Ávila, John Jairo Trellez, Víctor Aristizábal, Luis Zuleta, Faustino Asprilla, Adolfo Valencia, and several other members of what is known today as the Colombian dream generation."
+          }
+        ],
+        "role": "model"
+      },
+      "partial": false,
+      "usage_metadata": {
+        "cached_content_token_count": 0,
+        "candidates_token_count": 72,
+        "prompt_token_count": 2050,
+        "total_token_count": 2122
+      },
+      "invocation_id": "e-9bb2a332-c488-4e30-b5b2-e010db75ba97",
+      "author": "lexical_search_agent",
+      "actions": {
+        "state_delta": {},
+        "artifact_delta": {},
+        "requested_auth_configs": {},
+        "requested_tool_confirmations": {}
+      },
+      "node_info": {
+        "path": "lexical_search_agent@1"
+      },
+      "id": "8367b4ed-0cb9-41d1-9f50-1f80ba141fc6",
+      "timestamp": 1796118086.18918
+    }
+  ]
+}

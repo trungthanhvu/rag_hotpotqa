@@ -7,7 +7,7 @@ from pathlib import Path
 
 import yaml
 
-from evaluation.analyze_campagns import _campaign_summary, _report_markdown
+from evaluation.analyze_campaigns import _campaign_summary, _report_markdown
 
 
 def _write_campaign(path: Path, *, with_judge: bool) -> None:

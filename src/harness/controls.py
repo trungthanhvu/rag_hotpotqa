@@ -2,6 +2,7 @@
 
 import ast
 import logging
+from pathlib import Path
 from threading import Lock
 from typing import Any
 
@@ -51,9 +52,44 @@ def normalize_read_arguments(
                 return False
         return True
 
-    if "document" in args and valid_keyword_lines(args.get("keyword_lines")):
-        return None
     matches = _search_matches(tool_context)
+
+    def resolve_match_path(raw_path: str) -> str | None:
+        normalized = raw_path.strip()
+        if not matches or not normalized:
+            return None
+        candidate_paths: set[str] = set()
+        by_title: dict[str, set[str]] = {}
+        by_basename: dict[str, set[str]] = {}
+        for group in matches.values():
+            for match in group:
+                path = match.get("path")
+                if not isinstance(path, str) or not path:
+                    continue
+                candidate_paths.add(path)
+                title = match.get("title")
+                if isinstance(title, str) and title.strip():
+                    by_title.setdefault(title.strip(), set()).add(path)
+                by_basename.setdefault(Path(path).name, set()).add(path)
+
+        if normalized in candidate_paths:
+            return normalized
+        if " — " in normalized:
+            right = normalized.rsplit(" — ", 1)[1].strip()
+            if right in candidate_paths:
+                return right
+        if normalized in by_title and len(by_title[normalized]) == 1:
+            return next(iter(by_title[normalized]))
+        if normalized in by_basename and len(by_basename[normalized]) == 1:
+            return next(iter(by_basename[normalized]))
+        return None
+
+    if "document" in args and valid_keyword_lines(args.get("keyword_lines")):
+        if isinstance(args.get("document"), str):
+            resolved = resolve_match_path(args["document"])
+            if resolved:
+                args["document"] = resolved
+        return None
     if not matches:
         return None
     path, lines = args.get("path"), args.get("lines")
@@ -73,6 +109,9 @@ def normalize_read_arguments(
                 path = first
     if not isinstance(path, str):
         return None
+    resolved = resolve_match_path(path)
+    if resolved:
+        path = resolved
     if isinstance(lines, str):
         try:
             lines = ast.literal_eval(lines)
