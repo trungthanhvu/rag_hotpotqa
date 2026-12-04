@@ -52,14 +52,12 @@ class CitationTests(unittest.IsolatedAsyncioTestCase):
 
     async def test_ranked_search_snippets_can_be_cited_without_read_document(self):
         self.guard.after_tool(self.ranked, {}, self.context, {
-            "matches": {
-                "tower": [{
+            "matches": [{
                     "path": "tower.md",
                     "title": "Tower",
                     "lines": [3],
                     "snippets": ["The tower is in Paris."],
-                }]
-            }
+            }]
         })
         with patch("harness.citations._ollama_json", return_value={
             "answer": "Paris.", "sufficient": True,
@@ -75,14 +73,12 @@ class CitationTests(unittest.IsolatedAsyncioTestCase):
     async def test_evidence_payload_is_capped_before_generation(self):
         for index in range(40):
             self.guard.after_tool(self.ranked, {}, self.context, {
-                "matches": {
-                    f"k{index}": [{
+                "matches": [{
                         "path": f"doc-{index}.md",
                         "title": f"Doc {index}",
                         "lines": [3],
                         "snippets": [f"Paragraph {index}. " + ("x" * 1200)],
-                    }]
-                }
+                }]
             })
         with patch("harness.citations._ollama_json", return_value={
             "answer": "Paris.", "sufficient": True,
@@ -151,14 +147,12 @@ class CitationTests(unittest.IsolatedAsyncioTestCase):
 
     async def test_context_overflow_retries_with_smaller_passages(self):
         self.guard.after_tool(self.ranked, {}, self.context, {
-            "matches": {
-                "tower": [{
+            "matches": [{
                     "path": "tower.md",
                     "title": "Tower",
                     "lines": [3],
                     "snippets": ["x" * 3000],
-                }],
-            }
+            }],
         })
         valid = {
             "answer": "Paris.",

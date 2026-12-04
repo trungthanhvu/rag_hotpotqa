@@ -11,11 +11,9 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_CONFIG = PROJECT_ROOT / "src/harness/configs/lexical_only.yaml"
 SearchMode = Literal["lexical", "semantic", "lexical_semantic"]
 LEXICAL_TOOLS = {
-    "key_word",
     "ranked_keyword_search",
     "read_document",
     "rephrase_prompt",
-    "similar_word",
     "cross_encoder_rerank",
 }
 SEMANTIC_TOOLS = {"semantic_search", "cross_encoder_rerank"}

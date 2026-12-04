@@ -15,11 +15,9 @@ from .controls import (
     report_lexical_input_error,
 )
 from .lexical_tools import (
-    key_word,
     ranked_keyword_search,
     read_document,
     rephrase_prompt,
-    similar_word,
 )
 from .reranker import DEFAULT_RERANK_TOP_K, cross_encoder_rerank
 from .prompt import (
@@ -38,11 +36,9 @@ instructions = {
     "lexical_semantic": LEXICAL_SEMANTIC_INSTRUCTIONS,
 }
 tool_registry: dict[str, ToolUnion] = {
-    "key_word": key_word,
     "ranked_keyword_search": ranked_keyword_search,
     "read_document": read_document,
     "rephrase_prompt": rephrase_prompt,
-    "similar_word": similar_word,
     "semantic_search": semantic_search,
     "cross_encoder_rerank": cross_encoder_rerank,
 }

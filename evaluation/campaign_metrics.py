@@ -48,9 +48,10 @@ def document_recall(expected: list[str], events: list[dict[str, Any]], answer: s
                 continue
             name, response = tool.get("name"), tool.get("response") or {}
             if name == "ranked_keyword_search":
-                for matches in response.get("matches", {}).values():
+                matches = response.get("matches", [])
+                if isinstance(matches, list):
                     for match in matches:
-                        if isinstance(match.get("path"), str):
+                        if isinstance(match, dict) and isinstance(match.get("path"), str):
                             returned.add(canonical_path(match["path"]))
             elif name == "semantic_search":
                 for result in response.get("result", []):

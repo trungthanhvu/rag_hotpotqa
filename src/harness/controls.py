@@ -13,12 +13,12 @@ from .lexical_tools.lexical_tools import LexicalInputError
 
 logger = logging.getLogger(__name__)
 HYBRID_MAX_SEMANTIC_TOP_K = 3
-HYBRID_MAX_KEYWORDS = 4
+HYBRID_MAX_QUERY_TOKENS = 24
 
 
-def _search_matches(tool_context: ToolContext) -> dict[str, list[dict[str, Any]]]:
+def _search_matches(tool_context: ToolContext) -> list[dict[str, Any]]:
     """Return lexical matches produced during this invocation."""
-    matches: dict[str, list[dict[str, Any]]] = {}
+    matches: list[dict[str, Any]] = []
     for event in tool_context.session.events:
         if event.invocation_id != tool_context.invocation_id or not event.content:
             continue
@@ -26,15 +26,10 @@ def _search_matches(tool_context: ToolContext) -> dict[str, list[dict[str, Any]]
             response = part.function_response
             if not response or response.name != "ranked_keyword_search":
                 continue
-            groups = response.response.get("matches", {})
-            if not isinstance(groups, dict):
+            entries = response.response.get("matches", [])
+            if not isinstance(entries, list):
                 continue
-            for keyword, group in groups.items():
-                if not isinstance(keyword, str) or not isinstance(group, list):
-                    continue
-                valid_group = [match for match in group if isinstance(match, dict)]
-                if valid_group:
-                    matches[keyword] = valid_group
+            matches.extend(item for item in entries if isinstance(item, dict))
     return matches
 
 
@@ -64,16 +59,15 @@ def normalize_read_arguments(
         candidate_paths: set[str] = set()
         by_title: dict[str, set[str]] = {}
         by_basename: dict[str, set[str]] = {}
-        for group in matches.values():
-            for match in group:
-                path = match.get("path")
-                if not isinstance(path, str) or not path:
-                    continue
-                candidate_paths.add(path)
-                title = match.get("title")
-                if isinstance(title, str) and title.strip():
-                    by_title.setdefault(title.strip(), set()).add(path)
-                by_basename.setdefault(Path(path).name, set()).add(path)
+        for match in matches:
+            path = match.get("path")
+            if not isinstance(path, str) or not path:
+                continue
+            candidate_paths.add(path)
+            title = match.get("title")
+            if isinstance(title, str) and title.strip():
+                by_title.setdefault(title.strip(), set()).add(path)
+            by_basename.setdefault(Path(path).name, set()).add(path)
 
         if normalized in candidate_paths:
             return normalized
@@ -131,11 +125,16 @@ def normalize_read_arguments(
 
     if isinstance(lines, list):
         requested = set(lines)
-        for keyword, group in matches.items():
-            for match in group:
-                if match.get("path") != path or not isinstance(match.get("lines"), list):
+        for match in matches:
+            if match.get("path") != path or not isinstance(match.get("keyword_lines"), dict):
+                continue
+            for keyword, found_lines in match["keyword_lines"].items():
+                if not isinstance(keyword, str) or not isinstance(found_lines, list):
                     continue
-                valid_lines = {line for line in match["lines"] if isinstance(line, int) and not isinstance(line, bool)}
+                valid_lines = {
+                    line for line in found_lines
+                    if isinstance(line, int) and not isinstance(line, bool)
+                }
                 matched = requested & valid_lines
                 if matched:
                     selected.setdefault(keyword, set()).update(matched)
@@ -145,11 +144,16 @@ def normalize_read_arguments(
             return None
 
     if not selected:
-        for keyword, group in matches.items():
-            for match in group:
-                if match.get("path") != path or not isinstance(match.get("lines"), list):
+        for match in matches:
+            if match.get("path") != path or not isinstance(match.get("keyword_lines"), dict):
+                continue
+            for keyword, found_lines in match["keyword_lines"].items():
+                if not isinstance(keyword, str) or not isinstance(found_lines, list):
                     continue
-                valid_lines = {line for line in match["lines"] if isinstance(line, int) and not isinstance(line, bool)}
+                valid_lines = {
+                    line for line in found_lines
+                    if isinstance(line, int) and not isinstance(line, bool)
+                }
                 if valid_lines:
                     selected.setdefault(keyword, set()).update(valid_lines)
 
@@ -178,34 +182,23 @@ def normalize_hybrid_arguments(
         return None
     if tool.name != "ranked_keyword_search":
         return None
-    for key in ("keywords", "q", "query"):
-        value = args.get(key)
-        if isinstance(value, str):
-            try:
-                parsed = ast.literal_eval(value)
-            except (ValueError, SyntaxError):
-                continue
-            if isinstance(parsed, list):
-                value = parsed
-            else:
-                continue
-        if not isinstance(value, list):
-            continue
-        limited: list[str] = []
-        seen: set[str] = set()
-        for item in value:
-            if not isinstance(item, str):
-                continue
-            normalized = item.casefold()
-            if normalized in seen:
-                continue
-            limited.append(item)
-            seen.add(normalized)
-            if len(limited) >= HYBRID_MAX_KEYWORDS:
-                break
-        if limited:
-            args[key] = limited
-            break
+    value = args.get("query")
+    if not isinstance(value, str):
+        alt = args.get("q")
+        if isinstance(alt, str):
+            value = alt
+        elif isinstance(args.get("keywords"), list):
+            value = " ".join(
+                item.strip() for item in args["keywords"]
+                if isinstance(item, str) and item.strip()
+            )
+    if not isinstance(value, str):
+        return None
+    tokens = value.split()
+    if len(tokens) > HYBRID_MAX_QUERY_TOKENS:
+        args["query"] = " ".join(tokens[:HYBRID_MAX_QUERY_TOKENS])
+        args.pop("q", None)
+        args.pop("keywords", None)
     return None
 
 

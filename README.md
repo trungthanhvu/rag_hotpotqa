@@ -84,7 +84,7 @@ rag_hotpotqa/
 │   ├── golden_qa1000.yaml
 │   ├── launch_campaign.py
 │   ├── campaign_metrics.py
-│   └── analyze_campagns.py
+│   └── analyze_campaigns.py
 ├── judge/
 │   └── judge.py
 └── tests/
@@ -143,7 +143,7 @@ If mode is omitted, `.env` `AGENT_CONFIG` is used.
 ### 6) (Optional) Run tests
 
 ```bash
-./.venv_rag_hotpotqa/bin/python -m pytest
+PYTHONPATH=src ./.venv_rag_hotpotqa/bin/python -m pytest
 ```
 
 ---
@@ -157,28 +157,23 @@ If mode is omitted, `.env` `AGENT_CONFIG` is used.
 
 This mode relies on exact lexical evidence and paragraph-level grounding.
 
-1. **Keyword extraction**
-   - Calls `key_word` on the user question.
-   - Produces literal terms (entities, nouns, key anchors) to drive exact matching.
-2. **Ranked lexical retrieval**
-   - Calls `ranked_keyword_search` with those keywords.
-   - Ranks matching documents with BM25 (`rank_bm25.BM25Okapi`) per keyword.
-   - Returns, for each keyword:
-     - documents containing it
-     - matching line numbers
+1. **Ranked lexical retrieval**
+   - Calls `ranked_keyword_search` with the full user query.
+   - Ranks matching documents with BM25 (`rank_bm25.BM25Okapi`) using full-query vs document lexical similarity.
+   - Returns ranked documents with:
+     - BM25 score
+     - `keyword_lines` extracted from query terms
      - snippet candidates
    - Pagination uses `next_offset` when more matches are needed.
-3. **Paragraph grounding**
+2. **Paragraph grounding**
    - Calls `read_document(document, keyword_lines)` on selected matches.
-   - Converts line hits into full paragraphs that truly contain the keyword.
-4. **Sufficiency decision**
+   - Converts line hits into full paragraphs that truly contain the query terms.
+3. **Sufficiency decision**
    - If grounded paragraphs are enough, answer directly with citations.
    - If not, perform one expansion pass:
      - `rephrase_prompt` once
-     - `key_word` on the rephrased prompt
-     - `similar_word` for each initial keyword
-     - rerun lexical retrieval/reading with combined terms.
-5. **Optional disambiguation**
+     - rerun BM25 lexical retrieval/reading with the rephrased query.
+4. **Optional disambiguation**
    - `cross_encoder_rerank` can reorder competing lexical paragraphs before final answering.
 
 **Strengths:** precise entity matching, high traceability to exact text.  
@@ -207,9 +202,8 @@ This mode uses dense retrieval from the semantic index.
 This is the hybrid mode: semantic recall + lexical precision + forced context compression.
 
 1. **Parallel evidence collection (sequential tool calls)**
-   - Extract keywords (`key_word`).
    - Retrieve semantic candidates (`semantic_search`, capped to top_k ≤ 3 in hybrid mode).
-   - Retrieve lexical matches (`ranked_keyword_search`) ranked per keyword by BM25 (`rank_bm25.BM25Okapi`) and read grounded paragraphs (`read_document`).
+   - Retrieve lexical matches (`ranked_keyword_search`) ranked by full-query BM25 (`rank_bm25.BM25Okapi`) and read grounded paragraphs (`read_document`).
 2. **Candidate pooling**
    - Build one candidate set from:
      - semantic passages
@@ -219,9 +213,7 @@ This is the hybrid mode: semantic recall + lexical precision + forced context co
 4. **Expansion pass when needed**
    - If insufficient evidence:
      - `rephrase_prompt` once
-     - `key_word` on rephrased question
-     - `similar_word` for each initial keyword
-     - one additional lexical retrieval/reading pass
+     - one additional lexical BM25 retrieval/reading pass with the rephrased query
 5. **Rerank gate**
    - Reranking is optional and should be used when candidate competition is high or ambiguous:
      - call `cross_encoder_rerank` when needed
@@ -312,14 +304,16 @@ Examples:
 
 ### Judge a campaign
 
+If you run Python entrypoints directly (instead of shell wrappers), set `PYTHONPATH=src`:
+
 ```bash
-./.venv_rag_hotpotqa/bin/python judge/judge.py evaluation/campaign/<campaign_folder>
+PYTHONPATH=src ./.venv_rag_hotpotqa/bin/python judge/judge.py evaluation/campaign/<campaign_folder>
 ```
 
 ### Compare campaigns
 
 ```bash
-./.venv_rag_hotpotqa/bin/python evaluation/analyze_campagns.py \
+PYTHONPATH=src ./.venv_rag_hotpotqa/bin/python evaluation/analyze_campaigns.py \
   evaluation/campaign/<campaign_a> \
   evaluation/campaign/<campaign_b>
 ```

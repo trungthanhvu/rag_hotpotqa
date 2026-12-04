@@ -71,7 +71,7 @@ class CampaignTests(unittest.TestCase):
         events = [
             {"content": {"parts": [{"function_response": {
                 "name": "ranked_keyword_search", "response": {
-                    "matches": {"a": [{"path": "validation/a.md"}]}
+                    "matches": [{"path": "validation/a.md"}]
                 }}}]}},
             {"content": {"parts": [{"function_response": {
                 "name": "semantic_search", "response": {"result": [
@@ -139,7 +139,7 @@ class CampaignTests(unittest.TestCase):
     def test_returned_does_not_imply_read_and_duplicates_are_deduplicated(self):
         events = [{"content": {"parts": [{"function_response": {
             "name": "ranked_keyword_search", "response": {
-                "matches": {"a": [{"path": "validation/a.md"}]}
+                "matches": [{"path": "validation/a.md"}]
             }}}]}}]
         score = document_recall(["validation/a.md", "validation/a.md"], events, None)
         self.assertEqual(score["retrieved_recall"], 1.0)

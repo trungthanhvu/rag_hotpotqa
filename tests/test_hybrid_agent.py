@@ -20,8 +20,7 @@ class HybridAgentTests(unittest.IsolatedAsyncioTestCase):
 
         model = ScriptedModel(model="test", responses=[
             tool_call("semantic_search", {"query": "Where is the tower?", "top_k": "5"}),
-            tool_call("key_word", {"prompt": "Where is the tower?"}),
-            tool_call("ranked_keyword_search", {"keywords": ["tower"]}),
+            tool_call("ranked_keyword_search", {"query": "Where is the tower?"}),
             tool_call("read_document", {"document": "tower.md", "keyword_lines": {"tower": [3]}}),
             types.Part(text="The tower is in Paris, supported by both passages."),
         ])
@@ -38,8 +37,6 @@ class HybridAgentTests(unittest.IsolatedAsyncioTestCase):
                         app_name=runner.app_name, user_id="test"
                     )
                     with patch("harness.lexical_tools.lexical_tools.CORPUS_DIR", corpus), \
-                            patch("harness.lexical_tools.lexical_tools._ollama_json",
-                                  return_value={"keywords": ["tower"]}), \
                             patch("harness.semantic_tools.retrieve._read_manifest",
                                   return_value={"embedding_model": "bge-m3"}), \
                             patch("harness.semantic_tools.retrieve.embed_texts", return_value=[[1.0]]), \
@@ -70,7 +67,7 @@ class HybridAgentTests(unittest.IsolatedAsyncioTestCase):
             part.function_call.name for event in events if event.content and event.content.parts
             for part in event.content.parts if part.function_call
         ]
-        self.assertEqual(calls, ["semantic_search", "key_word", "ranked_keyword_search", "read_document"])
+        self.assertEqual(calls, ["semantic_search", "ranked_keyword_search", "read_document"])
         responses = [
             part.function_response.response for event in events if event.content and event.content.parts
             for part in event.content.parts if part.function_response

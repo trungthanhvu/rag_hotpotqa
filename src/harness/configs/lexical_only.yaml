@@ -3,9 +3,7 @@ description: Lexical search over prepared documents without a vector index
 search_mode: lexical
 max_tool_calls: 16          # Maximum tool calls per user question
 tools:
-  - key_word
   - ranked_keyword_search
   - read_document
   - rephrase_prompt
-  - similar_word
   - cross_encoder_rerank

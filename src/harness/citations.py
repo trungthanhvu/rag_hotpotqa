@@ -60,20 +60,17 @@ def _passages_from_tool(tool_name: str, response: Any) -> list[dict[str, str]]:
     passages = []
     if tool_name == "ranked_keyword_search" and isinstance(response, dict):
         matches = response.get("matches")
-        if isinstance(matches, dict):
-            for group in matches.values():
-                if not isinstance(group, list):
+        if isinstance(matches, list):
+            for match in matches:
+                if not isinstance(match, dict):
                     continue
-                for match in group:
-                    if not isinstance(match, dict):
-                        continue
-                    path, title, snippets = match.get("path"), match.get("title"), match.get("snippets")
-                    if not (isinstance(path, str) and path.strip() and isinstance(title, str) and title.strip()):
-                        continue
-                    if isinstance(snippets, list):
-                        for text in snippets:
-                            if isinstance(text, str) and text.strip():
-                                passages.append({"path": path, "title": title, "text": text})
+                path, title, snippets = match.get("path"), match.get("title"), match.get("snippets")
+                if not (isinstance(path, str) and path.strip() and isinstance(title, str) and title.strip()):
+                    continue
+                if isinstance(snippets, list):
+                    for text in snippets:
+                        if isinstance(text, str) and text.strip():
+                            passages.append({"path": path, "title": title, "text": text})
 
     if tool_name == "semantic_search" and isinstance(response, list):
         for result in response:
